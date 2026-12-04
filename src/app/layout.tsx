@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import React from "react";
 import "./globals.css";
 import { AppProvider } from "@/context/app-context";
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: "%s | ProTreinamentos",
   },
   description:
-    "Plataforma de treinamentos técnicos industriais, gestão de riscos operacionais e matriz de competências da ProTreinamentos Soluções Industriais",
+    "Plataforma de treinamentos técnicos industriais, gestão de riscos operacionais e matriz de competências da ProTreinamentos",
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },

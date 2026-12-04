@@ -1,4 +1,4 @@
-﻿import { CourseDemonstration } from "@/types";
+import { CourseDemonstration } from "@/types";
 
 export const nr12CourseData: CourseDemonstration = {
   id: "c-nr12-seguranca-maquinas-equipamentos",
@@ -14,7 +14,7 @@ export const nr12CourseData: CourseDemonstration = {
     "es": "Capacitación en NR-12: fundamentos normativos, mapas de riesgos mecánicos, resguardos fijos y móviles con enclavamiento, procedimientos de retiro seguro, permisos de trabajo (PT), bloqueo LOTO y primeros auxilios industriales.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de NR-12 da ProTreinamentos Soluções Industriais estabelece os princípios fundamentais e as medidas de proteção mandatórias para resguardar a saúde e a integridade física dos trabalhadores em todas as fases de vida de máquinas e equipamentos industriais, incluindo fabricação, transporte, instalação, operação, ajuste, manutenção e desmonte. Alinhado às operações de alta criticidade da ProTreinamentos em clientes como a CMPC, o curso aborda a física dos perigos mecânicos (esmagamento, cisalhamento, aprisionamento e projeção), categorias de segurança de sistemas de comando, redundância e intertravamento de segurança, critérios restritos de acesso e remoção de barreiras, emissão formal de Permissão de Trabalho (PT), isolamento de energias perigosas pelo método LOTO e resposta técnica imediata em primeiros socorros.",
+    "pt-BR": "O treinamento de NR-12 da ProTreinamentos estabelece os princípios fundamentais e as medidas de proteção mandatórias para resguardar a saúde e a integridade física dos trabalhadores em todas as fases de vida de máquinas e equipamentos industriais, incluindo fabricação, transporte, instalação, operação, ajuste, manutenção e desmonte. Alinhado às operações de alta criticidade da ProTreinamentos em clientes como a CMPC, o curso aborda a física dos perigos mecânicos (esmagamento, cisalhamento, aprisionamento e projeção), categorias de segurança de sistemas de comando, redundância e intertravamento de segurança, critérios restritos de acesso e remoção de barreiras, emissão formal de Permissão de Trabalho (PT), isolamento de energias perigosas pelo método LOTO e resposta técnica imediata em primeiros socorros.",
     "en": "The ProTreinamentos NR-12 training delivers essential safety standards and mandatory protection measures to preserve workers' health across all machinery lifecycles in critical industrial sites. Covers mechanical hazard physics, control safety categories, interlocks, strict guard removal protocols, work permit authorization, hazardous energy isolation (LOTO), and rapid emergency response.",
     "es": "El curso de NR-12 de ProTreinamentos establece las directrices fundamentales para prevenir accidentes en maquinaria industrial. Abarca resguardos físicos, sistemas de enclavamiento, procedimientos seguros de mantenimiento, permisos de trabajo, bloqueo de fuentes de energía (LOTO) y primeros auxilios.",
   },

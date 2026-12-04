@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 
 import { T } from "@/components/tr";
@@ -150,7 +150,7 @@ export default function CertificateModal({
               </div>
               <div>
                 <h3 className="font-extrabold text-base tracking-tight text-slate-900">
-                  <T>ProTreinamentos Soluções Industriais</T>
+                  <T>ProTreinamentos</T>
                 </h3>
                 <p className="text-xs text-slate-500 font-medium">
                   <T>Portal Corporativo de Treinamentos Técnicos e Segurança Operacional</T>

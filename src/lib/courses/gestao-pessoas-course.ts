@@ -1,4 +1,4 @@
-﻿import { CourseDemonstration } from "@/types";
+import { CourseDemonstration } from "@/types";
 
 export const gestaoPessoasCourseData: CourseDemonstration = {
   id: "c-gestao-de-pessoas",
@@ -37,7 +37,7 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
     "Técnico de Segurança do Trabalho",
   ],
   targetAudience: {
-    "pt-BR": "Líderes de equipe, encarregados, supervisores industriais, engenheiros de campo, coordenadores de contratos e profissionais de gestão de pessoas da ProTreinamentos Soluções Industriais.",
+    "pt-BR": "Líderes de equipe, encarregados, supervisores industriais, engenheiros de campo, coordenadores de contratos e profissionais de gestão de pessoas da ProTreinamentos.",
     "en": "Team leads, foremen, industrial supervisors, project engineers, contract coordinators, and HR professionals at ProTreinamentos Industrial Solutions.",
     "es": "Jefes de equipo, supervisores industriales, ingenieros de campo y líderes de contrato de ProTreinamentos Soluciones Industriales.",
   },

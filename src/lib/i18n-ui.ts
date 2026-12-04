@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Dicionário centralizado de textos de interface secundários.
  * Chave: texto original em pt-BR (idioma padrão). Valor: [en, es].
  */
@@ -151,7 +151,7 @@ export const uiTranslations: Record<string, [string, string]> = {
   "Senha de Acesso": ["Password", "Contraseña"],
   "Seu certificado oficial de conclusão do conteúdo teórico da ProTreinamentos está pronto para emissão e validação com o seu nome cadastrado.": ["Your official ProTreinamentos theory completion certificate is ready to be issued and validated with your registered name.", "Tu certificado oficial de conclusión del contenido teórico de ProTreinamentos está listo para emitirse y validarse con tu nombre registrado."],
   "Seus treinamentos iniciados aguardando conclusão": ["Your started trainings awaiting completion", "Tus capacitaciones iniciadas pendientes de conclusión"],
-  "Soluções Industriais": ["Industrial Solutions", "Soluciones Industriales"],
+  "Treinamentos Corporativos": ["Industrial Solutions", "Soluciones Industriales"],
   "Suas anotações são salvas automaticamente vinculadas a esta aula para consultas e revisões durante o trabalho de campo.": ["Your notes are saved automatically to this lesson for reference and review during field work.", "Tus notas se guardan automáticamente vinculadas a esta clase para consultas y revisiones durante el trabajo de campo."],
   "Tempo Restante": ["Time Remaining", "Tiempo Restante"],
   "Tentar Novamente": ["Try Again", "Intentar de Nuevo"],
@@ -180,7 +180,7 @@ export const uiTranslations: Record<string, [string, string]> = {
   "Verificar Código": ["Verify Code", "Verificar Código"],
   "Visualizar / PDF": ["View / PDF", "Ver / PDF"],
   "Visualizar Certificado Completo": ["View Full Certificate", "Ver Certificado Completo"],
-  "Vitrine Corporativa • ProTreinamentos Soluções Industriais": ["Corporate Showcase • ProTreinamentos Soluções Industriais", "Vitrina Corporativa • ProTreinamentos Soluções Industriais"],
+  "Vitrine Corporativa • ProTreinamentos": ["Corporate Showcase • ProTreinamentos", "Vitrina Corporativa • ProTreinamentos"],
   "Você ainda não favoritou nenhum curso": ["You haven't favorited any course yet", "Aún no has marcado ningún curso como favorito"],
   "Você concluiu 100% das aulas deste treinamento!": ["You completed 100% of this training's lessons!", "¡Completaste el 100% de las clases de esta capacitación!"],
   "Voltar para Detalhes do Curso": ["Back to Course Details", "Volver a Detalles del Curso"],

@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 
 import { T, translateUi } from "@/components/tr";
@@ -168,7 +168,7 @@ export function AppShell({ children }: AppShellProps) {
                   </span>
                 </div>
                 <span className="text-[10px] text-slate-400 uppercase font-medium tracking-wider -mt-0.5 truncate">
-                  <T>Soluções Industriais</T>
+                  <T>Treinamentos Corporativos</T>
                 </span>
               </div>
             </Link>
@@ -319,7 +319,7 @@ export function AppShell({ children }: AppShellProps) {
             {/* Identificação Institucional Desktop */}
             <div className="hidden lg:flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 font-medium">
               <span className="font-semibold text-slate-900 dark:text-white">
-                <T>ProTreinamentos Soluções Industriais</T>
+                <T>ProTreinamentos</T>
               </span>
               <span>•</span>
               <span><T>Plataforma Corporativa de Capacitação</T></span>

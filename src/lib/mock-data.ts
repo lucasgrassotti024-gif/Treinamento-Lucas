@@ -1,4 +1,4 @@
-﻿import { CourseDemonstration, SchoolCategory, UserDemonstration } from "@/types";
+import { CourseDemonstration, SchoolCategory, UserDemonstration } from "@/types";
 import { nr11CourseData } from "./courses/nr11-course";
 import { excelCourseData } from "./courses/excel-course";
 import { gestaoPessoasCourseData } from "./courses/gestao-pessoas-course";
@@ -16,7 +16,7 @@ import { nr20CourseData } from "./courses/nr20-course";
 import { tubulacoesCourseData } from "./courses/tubulacoes-course";
 
 /**
- * Escolas Oficiais Ativas da ProTreinamentos Soluções Industriais
+ * Escolas Oficiais Ativas da ProTreinamentos
  * Apenas escolas com cursos reais cadastrados são exibidas no catálogo.
  */
 export const DEMO_SCHOOLS: SchoolCategory[] = [
@@ -4341,7 +4341,7 @@ export const DEMO_COURSES: CourseDemonstration[] = [
                 "es": "Comprender los objetivos de la NR-6, definición legal de EPP y jerarquía de controles de riesgo.",
               },
               introduction: {
-                "pt-BR": "A Norma Regulamentadora nº 06 (NR-6) estabelece os requisitos para seleção, fornecimento, uso, guarda, higienização, manutenção e descarte dos Equipamentos de Proteção Individual. Na ProTreinamentos Soluções Industriais, a segurança é inegociável em todas as frentes de trabalho.",
+                "pt-BR": "A Norma Regulamentadora nº 06 (NR-6) estabelece os requisitos para seleção, fornecimento, uso, guarda, higienização, manutenção e descarte dos Equipamentos de Proteção Individual. Na ProTreinamentos, a segurança é inegociável em todas as frentes de trabalho.",
                 "en": "Regulatory Standard NR-6 specifies requirements for personal protective equipment selection, supply, use, and inspection in industrial environments.",
                 "es": "La Norma Reguladora NR-6 establece los requisitos para el suministro, uso e inspección de los Equipos de Protección Individual.",
               },
@@ -4614,7 +4614,7 @@ export const DEMO_COURSES: CourseDemonstration[] = [
                     "es": "Cultura del Cuidado Activo: Me Cuido, Te Cuido y Dejo que Me Cuides",
                   },
                   body: {
-                    "pt-BR": "Na ProTreinamentos Soluções Industriais, todo colaborador tem o direito de recusa e o dever de intervir caso observe um colega sem o EPI adequado. Intervir para proteger um companheiro de equipe não é dedo-duro: é um ato de respeito e preservação da vida.",
+                    "pt-BR": "Na ProTreinamentos, todo colaborador tem o direito de recusa e o dever de intervir caso observe um colega sem o EPI adequado. Intervir para proteger um companheiro de equipe não é dedo-duro: é um ato de respeito e preservação da vida.",
                     "en": "At ProTreinamentos, every employee has stop-work authority and the duty to intervene if a peer is unprotected.",
                     "es": "En ProTreinamentos, todo colaborador tiene la autoridad y el deber de intervenir si observa a un compañero sin EPP.",
                   },

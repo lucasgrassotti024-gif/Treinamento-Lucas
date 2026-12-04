@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 
 import { T } from "@/components/tr";
@@ -60,7 +60,7 @@ export function Header() {
               </span>
             </div>
             <span className="text-[10px] text-muted-foreground uppercase font-medium tracking-wider -mt-1">
-              <T>Soluções Industriais</T>
+              <T>Treinamentos Corporativos</T>
             </span>
           </div>
         </Link>

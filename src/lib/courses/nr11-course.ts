@@ -1,4 +1,4 @@
-﻿import { CourseDemonstration } from "@/types";
+import { CourseDemonstration } from "@/types";
 
 export const nr11CourseData: CourseDemonstration = {
   id: "c-nr11-transporte-movimentacao-materiais",
@@ -14,7 +14,7 @@ export const nr11CourseData: CourseDemonstration = {
     "es": "Capacitación en NR-11: seguridad en la operación de carretillas elevadoras, puentes grúa y equipos de elevación, tablas de carga, inspección preoperacional y maniobras seguras.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de NR-11 da ProTreinamentos Soluções Industriais estabelece os padrões técnicos e normativos mandatórios para operações seguras de transporte, movimentação, içamento, manuseio e armazenagem de materiais e cargas pesadas em plantas fabris de alta criticidade (como CMPC) e frentes operacionais externas. O programa aborda a física do equilíbrio mecânico (triângulo de estabilidade, centro de gravidade e momento de tombamento), limites de carga de trabalho (WLL/CMT), inspeção e descarte de cabos de aço, cintas têxteis e manilhas, regras de tráfego de equipamentos autopropelidos, sinalização manual padronizada e os procedimentos de isolamento de área e plano de içamento (Plano de Rigging simplificado).",
+    "pt-BR": "O treinamento de NR-11 da ProTreinamentos estabelece os padrões técnicos e normativos mandatórios para operações seguras de transporte, movimentação, içamento, manuseio e armazenagem de materiais e cargas pesadas em plantas fabris de alta criticidade (como CMPC) e frentes operacionais externas. O programa aborda a física do equilíbrio mecânico (triângulo de estabilidade, centro de gravidade e momento de tombamento), limites de carga de trabalho (WLL/CMT), inspeção e descarte de cabos de aço, cintas têxteis e manilhas, regras de tráfego de equipamentos autopropelidos, sinalização manual padronizada e os procedimentos de isolamento de área e plano de içamento (Plano de Rigging simplificado).",
     "en": "The ProTreinamentos NR-11 training establishes mandatory safety standards for moving, lifting, and storing heavy materials across high-criticality industrial plants and external jobsites. Covers load stability physics, capacity charts, pre-use checklists, rigging gear inspection (slings, shackles, wire ropes), pedestrian segregation, standardized signaling, and safe stacking practices.",
     "es": "El curso de NR-11 de ProTreinamentos establece las directrices de seguridad para transporte, izaje y almacenamiento de cargas industriales en operaciones críticas. Incluye cálculo de carga, inspección de eslingas y grilletes, estabilidad de montacargas y señalización normalizada.",
   },

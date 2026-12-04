@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 
 import { T } from "@/components/tr";
@@ -83,7 +83,7 @@ export default function FieldGuideModal({
                   {title}
                 </h1>
                 <p className="text-xs text-slate-600 font-medium">
-                  <T>ProTreinamentos Soluções Industriais • Operações Industriais Críticas</T>
+                  <T>ProTreinamentos • Operações Industriais Críticas</T>
                 </p>
               </div>
             </div>

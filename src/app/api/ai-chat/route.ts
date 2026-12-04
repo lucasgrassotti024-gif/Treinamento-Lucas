@@ -1,4 +1,4 @@
-﻿import { NextRequest, NextResponse } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 import { getLocalAIResponse } from "@/lib/ai-assistant-data";
 import { DEMO_COURSES, DEMO_MBAS, DEMO_SCHOOLS } from "@/lib/mock-data";
 
@@ -45,7 +45,7 @@ export async function POST(req: NextRequest) {
     // Se houver GEMINI_API_KEY configurada, podemos chamar o modelo Gemini
     if (geminiApiKey) {
       try {
-        const systemPrompt = `Você é o Copiloto inteligente da plataforma "ProTreinamentos" (ProTreinamentos Soluções Industriais).
+        const systemPrompt = `Você é o Copiloto inteligente da plataforma "ProTreinamentos" (ProTreinamentos).
 
 IDIOMA OBRIGATÓRIO:
 - Você DEVE responder no idioma: ${targetLanguage}.

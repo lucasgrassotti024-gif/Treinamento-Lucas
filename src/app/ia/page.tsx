@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React, { useState, useRef, useEffect } from "react";
 import Link from "next/link";
@@ -474,7 +474,7 @@ export default function AssistantPage() {
   };
 
   return (
-    <div className="flex h-[calc(100vh-3.5rem)] w-full overflow-hidden bg-[#0d1117] text-slate-100">
+    <div className="flex h-[calc(100vh-3.5rem)] w-full overflow-hidden bg-slate-50 dark:bg-[#0d1117] text-slate-900 dark:text-slate-100">
       {/* Backdrop Mobile para a barra de conversas */}
       {sidebarOpen && (
         <div
@@ -487,14 +487,14 @@ export default function AssistantPage() {
       <aside
         className={`
           fixed md:relative top-0 bottom-0 left-0 z-40
-          w-64 bg-[#161b22]
-          border-r border-slate-800
+          w-64 bg-white dark:bg-[#161b22]
+          border-r border-slate-200 dark:border-slate-800
           flex flex-col justify-between transition-transform duration-200 ease-in-out
           ${sidebarOpen ? "translate-x-0" : "-translate-x-full md:translate-x-0"}
         `}
       >
         {/* Topo: Nova Conversa */}
-        <div className="p-3 border-b border-slate-800 flex items-center justify-between gap-2">
+        <div className="p-3 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2">
           <button
             onClick={handleNewChat}
             className="flex-1 flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-xs transition-colors cursor-pointer"
@@ -505,7 +505,7 @@ export default function AssistantPage() {
 
           <button
             onClick={() => setSidebarOpen(false)}
-            className="md:hidden p-2 rounded-lg text-slate-400 hover:bg-slate-800"
+            className="md:hidden p-2 rounded-lg text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:bg-slate-800"
           >
             <X className="w-4 h-4" />
           </button>
@@ -513,7 +513,7 @@ export default function AssistantPage() {
 
         {/* Lista de Conversas Anteriores */}
         <div className="flex-1 overflow-y-auto p-2 space-y-1">
-          <div className="px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-slate-400">
+          <div className="px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
             {aiT.history}
           </div>
           {sessions.map((s) => {
@@ -527,8 +527,8 @@ export default function AssistantPage() {
                 }}
                 className={`group flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-xs font-medium cursor-pointer transition-colors ${
                   isActive
-                    ? "bg-slate-800 text-white shadow-xs border border-slate-700"
-                    : "text-slate-400 hover:bg-slate-800/60 hover:text-slate-200"
+                    ? "bg-slate-200 dark:bg-slate-800 text-white shadow-xs border border-slate-300 dark:border-slate-700"
+                    : "text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:bg-slate-800/60 hover:text-slate-800 dark:text-slate-200"
                 }`}
               >
                 <div className="flex items-center gap-2.5 min-w-0">
@@ -549,10 +549,10 @@ export default function AssistantPage() {
         </div>
 
         {/* Rodapé da Sidebar */}
-        <div className="p-3 border-t border-slate-800 text-[11px] text-slate-400 flex items-center justify-between">
+        <div className="p-3 border-t border-slate-200 dark:border-slate-800 text-[11px] text-slate-500 dark:text-slate-400 flex items-center justify-between">
           <Link
             href="/"
-            className="flex items-center gap-1.5 hover:text-slate-200 transition-colors"
+            className="flex items-center gap-1.5 hover:text-slate-800 dark:text-slate-200 transition-colors"
           >
             <ChevronLeft className="w-3.5 h-3.5" />
             <span>{aiT.backToSite}</span>
@@ -567,16 +567,16 @@ export default function AssistantPage() {
       {/* Área Principal de Conversa (Design Limpo e Focado estilo ChatGPT) */}
       <div className="flex-1 flex flex-col min-w-0 h-full relative bg-[#0d1117]">
         {/* Barra Superior Discreta com Seletor de Idioma e Nova Conversa */}
-        <div className="h-11 px-4 border-b border-slate-800/80 flex items-center justify-between bg-[#161b22]/90 backdrop-blur-xs">
+        <div className="h-11 px-4 border-b border-slate-200 dark:border-slate-800/80 flex items-center justify-between bg-white dark:bg-[#161b22]/90 backdrop-blur-xs">
           <div className="flex items-center gap-2">
             <button
               onClick={() => setSidebarOpen(true)}
-              className="md:hidden p-1.5 rounded-lg text-slate-400 hover:bg-slate-800"
+              className="md:hidden p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:bg-slate-800"
               title="Menu"
             >
               <Menu className="w-4 h-4" />
             </button>
-            <span className="text-xs font-bold text-slate-200 truncate max-w-[140px] sm:max-w-md">
+            <span className="text-xs font-bold text-slate-800 dark:text-slate-200 truncate max-w-[140px] sm:max-w-md">
               {activeSession?.title || aiT.title}
             </span>
           </div>
@@ -588,15 +588,15 @@ export default function AssistantPage() {
             {(!activeSession?.messages || activeSession.messages.length === 0) && (
               <div className="text-center py-12 my-auto animate-fade-in">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-emerald-600 to-amber-500 p-0.5 mx-auto mb-4 shadow-md">
-                  <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center">
+                  <div className="w-full h-full bg-white dark:bg-slate-950 rounded-[14px] flex items-center justify-center">
                     <Bot className="w-6 h-6 text-amber-400" />
                   </div>
                 </div>
 
-                <h2 className="text-xl font-bold text-slate-100">
+                <h2 className="text-xl font-bold text-slate-900 dark:text-slate-100">
                   {aiT.emptyStateTitle}
                 </h2>
-                <p className="text-xs text-slate-400 mt-1 max-w-sm mx-auto">
+                <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 max-w-sm mx-auto">
                   {aiT.emptyStateSubtitle}
                 </p>
 
@@ -604,36 +604,36 @@ export default function AssistantPage() {
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 mt-8 max-w-xl mx-auto">
                   <button
                     onClick={() => handleSendMessage(aiT.prompts.lotoQuery)}
-                    className="p-3 rounded-xl border border-slate-800 bg-[#161b22] hover:border-emerald-500 text-left transition-all group cursor-pointer shadow-2xs"
+                    className="p-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#161b22] hover:border-emerald-500 text-left transition-all group cursor-pointer shadow-2xs"
                   >
-                    <span className="text-xs font-semibold text-slate-200 group-hover:text-emerald-400 block">
+                    <span className="text-xs font-semibold text-slate-800 dark:text-slate-200 group-hover:text-emerald-400 block">
                       {aiT.prompts.lotoTitle}
                     </span>
-                    <span className="text-[11px] text-slate-400 line-clamp-1 mt-0.5">
+                    <span className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">
                       {aiT.prompts.lotoDesc}
                     </span>
                   </button>
 
                   <button
                     onClick={() => handleSendMessage(aiT.prompts.confinedQuery)}
-                    className="p-3 rounded-xl border border-slate-800 bg-[#161b22] hover:border-emerald-500 text-left transition-all group cursor-pointer shadow-2xs"
+                    className="p-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#161b22] hover:border-emerald-500 text-left transition-all group cursor-pointer shadow-2xs"
                   >
-                    <span className="text-xs font-semibold text-slate-200 group-hover:text-emerald-400 block">
+                    <span className="text-xs font-semibold text-slate-800 dark:text-slate-200 group-hover:text-emerald-400 block">
                       {aiT.prompts.confinedTitle}
                     </span>
-                    <span className="text-[11px] text-slate-400 line-clamp-1 mt-0.5">
+                    <span className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">
                       {aiT.prompts.confinedDesc}
                     </span>
                   </button>
 
                   <button
                     onClick={() => handleSendMessage(aiT.prompts.certQuery)}
-                    className="p-3 rounded-xl border border-slate-800 bg-[#161b22] hover:border-emerald-500 text-left transition-all group cursor-pointer shadow-2xs"
+                    className="p-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#161b22] hover:border-emerald-500 text-left transition-all group cursor-pointer shadow-2xs"
                   >
-                    <span className="text-xs font-semibold text-slate-200 group-hover:text-emerald-400 block">
+                    <span className="text-xs font-semibold text-slate-800 dark:text-slate-200 group-hover:text-emerald-400 block">
                       {aiT.prompts.certTitle}
                     </span>
-                    <span className="text-[11px] text-slate-400 line-clamp-1 mt-0.5">
+                    <span className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">
                       {aiT.prompts.certDesc}
                     </span>
                   </button>
@@ -657,7 +657,7 @@ export default function AssistantPage() {
                       </div>
                     ) : (
                       <div className="w-7 h-7 rounded-full bg-gradient-to-tr from-emerald-700 to-amber-500 p-0.5 shadow-xs">
-                        <div className="w-full h-full bg-slate-950 rounded-full flex items-center justify-center">
+                        <div className="w-full h-full bg-white dark:bg-slate-950 rounded-full flex items-center justify-center">
                           <Bot className="w-3.5 h-3.5 text-amber-400" />
                         </div>
                       </div>
@@ -666,11 +666,11 @@ export default function AssistantPage() {
 
                   {/* Conteúdo limpo (sem balões rígidos em volta) */}
                   <div className="flex-1 min-w-0 space-y-1.5 text-sm leading-relaxed">
-                    <div className="font-semibold text-xs text-slate-400">
+                    <div className="font-semibold text-xs text-slate-500 dark:text-slate-400">
                       {isUser ? "Você" : "Copiloto ProTreinamentos"}
                     </div>
 
-                    <div className="whitespace-pre-wrap break-words text-slate-100 text-sm leading-relaxed">
+                    <div className="whitespace-pre-wrap break-words text-slate-900 dark:text-slate-100 text-sm leading-relaxed">
                       {/* Remove asteriscos e crases crus para deixar o texto 100% natural e limpo */}
                       {msg.text
                         .replace(/\*\*(.*?)\*\*/g, "$1")
@@ -685,7 +685,7 @@ export default function AssistantPage() {
                           <Link
                             key={card.id}
                             href={card.href}
-                            className="flex items-center justify-between p-3 rounded-xl border border-slate-700/80 bg-[#161b22] hover:border-emerald-500/80 hover:bg-slate-800/60 transition-all group"
+                            className="flex items-center justify-between p-3 rounded-xl border border-slate-300 dark:border-slate-700/80 bg-white dark:bg-[#161b22] hover:border-emerald-500/80 hover:bg-slate-200 dark:bg-slate-800/60 transition-all group"
                           >
                             <div className="flex items-center gap-3 min-w-0">
                               <div className="w-8 h-8 rounded-lg bg-emerald-600/90 text-white flex items-center justify-center shrink-0 shadow-xs">
@@ -696,7 +696,7 @@ export default function AssistantPage() {
                               </div>
                               <div className="min-w-0">
                                 <div className="flex items-center gap-2">
-                                  <span className="text-xs font-bold text-slate-100 truncate group-hover:text-emerald-400">
+                                  <span className="text-xs font-bold text-slate-900 dark:text-slate-100 truncate group-hover:text-emerald-400">
                                     {card.title}
                                   </span>
                                   {card.badge && (
@@ -706,12 +706,12 @@ export default function AssistantPage() {
                                   )}
                                 </div>
                                 {card.description && (
-                                  <p className="text-[11px] text-slate-400 line-clamp-1 mt-0.5">
+                                  <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">
                                     {card.description}
                                   </p>
                                 )}
                                 {card.meta && (
-                                  <p className="text-[10px] text-slate-400 mt-0.5 font-medium">
+                                  <p className="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5 font-medium">
                                     {card.meta}
                                   </p>
                                 )}
@@ -731,10 +731,10 @@ export default function AssistantPage() {
             {/* Loading ao responder */}
             {isLoading && (
               <div className="py-3 flex gap-4 w-full items-center">
-                <div className="w-7 h-7 rounded-full bg-slate-900 text-amber-400 flex items-center justify-center shrink-0">
+                <div className="w-7 h-7 rounded-full bg-slate-100 dark:bg-slate-900 text-amber-400 flex items-center justify-center shrink-0">
                   <Bot className="w-4 h-4 animate-spin" />
                 </div>
-                <div className="text-xs text-slate-400 flex items-center gap-1.5">
+                <div className="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-bounce" />
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-bounce [animation-delay:0.2s]" />
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-bounce [animation-delay:0.4s]" />
@@ -754,7 +754,7 @@ export default function AssistantPage() {
               e.preventDefault();
               handleSendMessage();
             }}
-            className="max-w-3xl mx-auto relative flex items-center rounded-2xl bg-[#161b22] border border-slate-700/80 focus-within:border-emerald-500 focus-within:ring-1 focus-within:ring-emerald-500 transition-all shadow-lg"
+            className="max-w-3xl mx-auto relative flex items-center rounded-2xl bg-white dark:bg-[#161b22] border border-slate-300 dark:border-slate-700/80 focus-within:border-emerald-500 focus-within:ring-1 focus-within:ring-emerald-500 transition-all shadow-lg"
           >
             <input
               ref={inputRef}
@@ -762,20 +762,20 @@ export default function AssistantPage() {
               value={inputValue}
               onChange={(e) => setInputValue(e.target.value)}
               placeholder={aiT.inputPlaceholder}
-              className="flex-1 bg-transparent px-4 py-3.5 text-sm outline-hidden text-slate-100 placeholder-slate-400"
+              className="flex-1 bg-transparent px-4 py-3.5 text-sm outline-hidden text-slate-900 dark:text-slate-100 placeholder-slate-400"
             />
 
             <button
               type="submit"
               disabled={!inputValue.trim() || isLoading}
-              className="mr-2 p-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 disabled:bg-slate-800 text-white disabled:text-slate-500 transition-colors cursor-pointer disabled:cursor-not-allowed"
+              className="mr-2 p-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 disabled:bg-slate-200 dark:bg-slate-800 text-white disabled:text-slate-500 transition-colors cursor-pointer disabled:cursor-not-allowed"
               title="Enviar"
             >
               <Send className="w-4 h-4" />
             </button>
           </form>
 
-          <p className="max-w-3xl mx-auto text-center text-[10px] text-slate-400 mt-2">
+          <p className="max-w-3xl mx-auto text-center text-[10px] text-slate-500 dark:text-slate-400 mt-2">
             {aiT.footerDisclaimer}
           </p>
         </div>

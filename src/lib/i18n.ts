@@ -1,8 +1,8 @@
-﻿export const translations = {
+export const translations = {
   "pt-BR": {
     common: {
       appName: "ProTreinamentos",
-      companyName: "ProTreinamentos Soluções Industriais",
+      companyName: "ProTreinamentos",
       demoNotice: "AMBIENTE DE DEMONSTRAÇÃO — DADOS ESTRITAMENTE FICTÍCIOS",
       demoBadge: "Modo Demonstrativo",
       loading: "Carregando...",
@@ -50,7 +50,7 @@
     home: {
       heroTitle: "Capacitação Técnica e Gestão de Conformidade Industrial",
       heroSubtitle:
-        "Plataforma corporativa de treinamentos técnicos, gestão de riscos operacionais e matriz de competências da ProTreinamentos Soluções Industriais",
+        "Plataforma corporativa de treinamentos técnicos, gestão de riscos operacionais e matriz de competências da ProTreinamentos",
       ctaCatalog: "Explorar Catálogo",
       ctaLogin: "Acessar Portal",
       ctaDashboard: "Ir para Meu Painel",
@@ -67,7 +67,7 @@
     },
     login: {
       title: "Acesso à Plataforma",
-      subtitle: "Insira suas credenciais corporativas da ProTreinamentos Soluções Industriais",
+      subtitle: "Insira suas credenciais corporativas da ProTreinamentos",
       emailLabel: "E-mail Corporativo ou Matrícula",
       emailPlaceholder: "ex: seu.nome@ProTreinamentos.com.br",
       passwordLabel: "Senha",

@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 
 import { T, translateUi } from "@/components/tr";
@@ -201,7 +201,7 @@ export default function CatalogPage() {
       <div className="space-y-1.5">
         <div className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950/60 text-emerald-900 dark:text-emerald-300 text-xs font-bold">
           <ShieldCheck className="w-3.5 h-3.5 text-amber-500" />
-          <span><T>Vitrine Corporativa • ProTreinamentos Soluções Industriais</T></span>
+          <span><T>Vitrine Corporativa • ProTreinamentos</T></span>
         </div>
         <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
           {t.catalog.title}

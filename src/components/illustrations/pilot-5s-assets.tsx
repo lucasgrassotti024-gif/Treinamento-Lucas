@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 
 interface IllustrationProps {
   className?: string;
@@ -225,7 +225,7 @@ export function DiagramBeforeAfter({ className = "w-full max-w-lg mx-auto" }: Il
           <text x="18" y="115" fill="#fecaca" fontSize="10">• Cabos soltos pelo chão da oficina</text>
         </g>
 
-        {/* Lado Direito: PADRÃO RSS3 */}
+        {/* Lado Direito: PADRÃO ProTreinamentos */}
         <g transform="translate(265, 45)">
           <rect width="205" height="135" rx="8" fill="#064e3b" stroke="#10b981" strokeWidth="2" />
           <circle cx="25" cy="22" r="10" fill="#10b981" />

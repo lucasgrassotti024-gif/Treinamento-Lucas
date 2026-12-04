@@ -1,4 +1,4 @@
-import { CourseDemonstration, SchoolCategory, UserDemonstration } from "@/types";
+﻿import { CourseDemonstration, SchoolCategory, UserDemonstration } from "@/types";
 import { nr11CourseData } from "./courses/nr11-course";
 import { excelCourseData } from "./courses/excel-course";
 import { gestaoPessoasCourseData } from "./courses/gestao-pessoas-course";
@@ -16,7 +16,7 @@ import { nr20CourseData } from "./courses/nr20-course";
 import { tubulacoesCourseData } from "./courses/tubulacoes-course";
 
 /**
- * Escolas Oficiais Ativas da RSS3 Soluções Industriais
+ * Escolas Oficiais Ativas da ProTreinamentos Soluções Industriais
  * Apenas escolas com cursos reais cadastrados são exibidas no catálogo.
  */
 export const DEMO_SCHOOLS: SchoolCategory[] = [
@@ -119,7 +119,7 @@ export const DEMO_SCHOOLS: SchoolCategory[] = [
 ];
 
 /**
- * Catálogo Oficial de Cursos da RSS3 Treinamentos
+ * Catálogo Oficial de Cursos da ProTreinamentos
  * Contém exclusivamente o treinamento operacional real de Hidrojateamento de Alta Pressão.
  */
 export const DEMO_COURSES: CourseDemonstration[] = [
@@ -160,7 +160,7 @@ export const DEMO_COURSES: CourseDemonstration[] = [
     },
     modulesCount: 2,
     lessonsCount: 5,
-    thumbnailGradient: "from-cyan-700 to-blue-950",
+    thumbnailGradient: "from-cyan-700 to-emerald-950",
     coverImage: "/images/courses/hidrojato.jpg",
     categories: ["conhecimento-operacional", "nr-regulamentar"],
     badgeCode: "HJ-UAP",
@@ -1433,7 +1433,7 @@ export const DEMO_COURSES: CourseDemonstration[] = [
     },
     modulesCount: 4,
     lessonsCount: 10,
-    thumbnailGradient: "from-amber-600 to-orange-950",
+    thumbnailGradient: "from-amber-600 to-amber-950",
     coverImage: "/images/courses/pintura.jpg",
     categories: ["conhecimento-operacional", "qualidade-processos"],
     badgeCode: "PINT-IND",
@@ -4211,7 +4211,7 @@ export const DEMO_COURSES: CourseDemonstration[] = [
           id: "q-and-10",
           order: 10,
           question: {
-            "pt-BR": "A aprovação e conclusão deste curso EAD de Montagem e Segurança em Andaimes no portal RSS3 Treinamentos confere habilitação formal imediata para o colaborador atuar como montador de andaimes em campo na CMPC ou outras plantas?",
+            "pt-BR": "A aprovação e conclusão deste curso EAD de Montagem e Segurança em Andaimes no portal ProTreinamentos confere habilitação formal imediata para o colaborador atuar como montador de andaimes em campo na CMPC ou outras plantas?",
             "en": "Does completing this online Scaffolding Safety course immediately confer formal legal qualification to work as a field scaffold erector at CMPC or other plants?",
             "es": "¿La aprobación de este curso online habilita de inmediato formalmente al trabajador para desempeñarse como montador de andamios en planta?",
           },
@@ -4302,13 +4302,13 @@ export const DEMO_COURSES: CourseDemonstration[] = [
     isMandatory: true,
     mandatoryFor: ["Todos os Colaboradores Operacionais", "Operador Industrial", "Líder de Frente"],
     targetAudience: {
-      "pt-BR": "Colaboradores operacionais da RSS3, encarregados, operadores e técnicos que atuam em plantas industriais e paradas de manutenção.",
-      "en": "RSS3 operational personnel, foremen, operators, and safety technicians working on industrial sites.",
-      "es": "Personal operativo de RSS3, encargados y técnicos que operan en plantas industriales.",
+      "pt-BR": "Colaboradores operacionais da ProTreinamentos, encarregados, operadores e técnicos que atuam em plantas industriais e paradas de manutenção.",
+      "en": "ProTreinamentos operational personnel, foremen, operators, and safety technicians working on industrial sites.",
+      "es": "Personal operativo de ProTreinamentos, encargados y técnicos que operan en plantas industriales.",
     },
     modulesCount: 2,
     lessonsCount: 5,
-    thumbnailGradient: "from-blue-700 to-indigo-950",
+    thumbnailGradient: "from-emerald-700 to-indigo-950",
     coverImage: "/images/courses/nr6.jpg",
     categories: ["nr-regulamentar"],
     badgeCode: "NR-06",
@@ -4341,7 +4341,7 @@ export const DEMO_COURSES: CourseDemonstration[] = [
                 "es": "Comprender los objetivos de la NR-6, definición legal de EPP y jerarquía de controles de riesgo.",
               },
               introduction: {
-                "pt-BR": "A Norma Regulamentadora nº 06 (NR-6) estabelece os requisitos para seleção, fornecimento, uso, guarda, higienização, manutenção e descarte dos Equipamentos de Proteção Individual. Na RSS3 Soluções Industriais, a segurança é inegociável em todas as frentes de trabalho.",
+                "pt-BR": "A Norma Regulamentadora nº 06 (NR-6) estabelece os requisitos para seleção, fornecimento, uso, guarda, higienização, manutenção e descarte dos Equipamentos de Proteção Individual. Na ProTreinamentos Soluções Industriais, a segurança é inegociável em todas as frentes de trabalho.",
                 "en": "Regulatory Standard NR-6 specifies requirements for personal protective equipment selection, supply, use, and inspection in industrial environments.",
                 "es": "La Norma Reguladora NR-6 establece los requisitos para el suministro, uso e inspección de los Equipos de Protección Individual.",
               },
@@ -4398,7 +4398,7 @@ export const DEMO_COURSES: CourseDemonstration[] = [
             videoUrl: "SLepcCP5qbE",
             contentDetail: {
               objective: {
-                "pt-BR": "Conhecer com clareza os deveres legais da empresa (RSS3) e os deveres do colaborador no recebimento e utilização do EPI.",
+                "pt-BR": "Conhecer com clareza os deveres legais da empresa (ProTreinamentos) e os deveres do colaborador no recebimento e utilização do EPI.",
                 "en": "Understand corporate employer legal duties and employee obligations regarding PPE usage.",
                 "es": "Conocer las obligaciones legales de la empresa y del trabajador respecto al EPP.",
               },
@@ -4546,7 +4546,7 @@ export const DEMO_COURSES: CourseDemonstration[] = [
                     "es": "Criterios de Desecho e Inutilización",
                   },
                   body: {
-                    "pt-BR": "Quando um EPI atinge o fim de sua vida útil, sofre deformação plástica, rasgo, trinca ou contaminação severa, ele deve ser imediatamente inutilizado (cortado ou descaracterizado) para evitar reuso acidental por terceiros e descartado conforme o plano de gerenciamento de resíduos industriais da RSS3 / CMPC.",
+                    "pt-BR": "Quando um EPI atinge o fim de sua vida útil, sofre deformação plástica, rasgo, trinca ou contaminação severa, ele deve ser imediatamente inutilizado (cortado ou descaracterizado) para evitar reuso acidental por terceiros e descartado conforme o plano de gerenciamento de resíduos industriais da ProTreinamentos / CMPC.",
                     "en": "Damaged PPE must be decommissioned, physically rendered unusable, and disposed of according to environmental rules.",
                     "es": "El EPP dañado debe ser inutilizado físicamente para evitar su reutilización accidental y desechado formalmente.",
                   },
@@ -4614,9 +4614,9 @@ export const DEMO_COURSES: CourseDemonstration[] = [
                     "es": "Cultura del Cuidado Activo: Me Cuido, Te Cuido y Dejo que Me Cuides",
                   },
                   body: {
-                    "pt-BR": "Na RSS3 Soluções Industriais, todo colaborador tem o direito de recusa e o dever de intervir caso observe um colega sem o EPI adequado. Intervir para proteger um companheiro de equipe não é dedo-duro: é um ato de respeito e preservação da vida.",
-                    "en": "At RSS3, every employee has stop-work authority and the duty to intervene if a peer is unprotected.",
-                    "es": "En RSS3, todo colaborador tiene la autoridad y el deber de intervenir si observa a un compañero sin EPP.",
+                    "pt-BR": "Na ProTreinamentos Soluções Industriais, todo colaborador tem o direito de recusa e o dever de intervir caso observe um colega sem o EPI adequado. Intervir para proteger um companheiro de equipe não é dedo-duro: é um ato de respeito e preservação da vida.",
+                    "en": "At ProTreinamentos, every employee has stop-work authority and the duty to intervene if a peer is unprotected.",
+                    "es": "En ProTreinamentos, todo colaborador tiene la autoridad y el deber de intervenir si observa a un compañero sin EPP.",
                   },
                 },
               ],
@@ -5283,9 +5283,9 @@ export const DEMO_COURSES: CourseDemonstration[] = [
               },
               isCorrect: false,
               explanation: {
-                "pt-BR": "Falso e expressamente proibido pela legislação de segurança e diretrizes permanentes da RSS3.",
-                "en": "False and illegal under occupational safety regulations and RSS3 compliance bylaws.",
-                "es": "Falso y contrario a la ley y directrices de seguridad de RSS3.",
+                "pt-BR": "Falso e expressamente proibido pela legislação de segurança e diretrizes permanentes da ProTreinamentos.",
+                "en": "False and illegal under occupational safety regulations and ProTreinamentos compliance bylaws.",
+                "es": "Falso y contrario a la ley y directrices de seguridad de ProTreinamentos.",
               },
             },
             {
@@ -5360,9 +5360,9 @@ export const DEMO_COURSES: CourseDemonstration[] = [
     isMandatory: true,
     mandatoryFor: ["Montador de Andaime", "Operador de Hidrojato", "Pintor Industrial", "Líder de Frente", "Fiscal de Segurança"],
     targetAudience: {
-      "pt-BR": "Trabalhadores, técnicos, operadores e encarregados da RSS3 que realizam ou supervisionam trabalhos com diferença de nível superior a 2,00 metros em plantas industriais e paradas de manutenção.",
-      "en": "RSS3 frontline operators, technicians, and foremen performing or supervising tasks at heights exceeding 2.0 meters.",
-      "es": "Trabajadores y supervisores de RSS3 que realizan labores con diferencia de nivel superior a 2 metros.",
+      "pt-BR": "Trabalhadores, técnicos, operadores e encarregados da ProTreinamentos que realizam ou supervisionam trabalhos com diferença de nível superior a 2,00 metros em plantas industriais e paradas de manutenção.",
+      "en": "ProTreinamentos frontline operators, technicians, and foremen performing or supervising tasks at heights exceeding 2.0 meters.",
+      "es": "Trabajadores y supervisores de ProTreinamentos que realizan labores con diferencia de nivel superior a 2 metros.",
     },
     modulesCount: 2,
     lessonsCount: 6,
@@ -5610,7 +5610,7 @@ export const DEMO_COURSES: CourseDemonstration[] = [
                     "es": "Conectores y Mosquetones",
                   },
                   body: {
-                    "pt-BR": "Todos os mosquetões utilizados na RSS3 devem possuir sistema de trava de segurança com abertura em no mínimo 2 movimentos voluntários e independentes (ex: girar e abrir). Mosquetões sem rosca ou com trava simples não são permitidos em operações de risco.",
+                    "pt-BR": "Todos os mosquetões utilizados na ProTreinamentos devem possuir sistema de trava de segurança com abertura em no mínimo 2 movimentos voluntários e independentes (ex: girar e abrir). Mosquetões sem rosca ou com trava simples não são permitidos em operações de risco.",
                     "en": "Carabiners must feature automatic double-action locking mechanisms to prevent accidental rollout.",
                     "es": "Los mosquetones deben contar con cierre automático de doble movimiento independiente.",
                   },
@@ -5737,9 +5737,9 @@ export const DEMO_COURSES: CourseDemonstration[] = [
                   "es": "El tiempo de rescate de un trabajador suspendido no debe superar los 15 minutos.",
                 },
                 {
-                  "pt-BR": "A RSS3 prioriza técnicas de resgate que possam ser realizadas a partir do solo ou por plano rígido sem expor os socorristas a riscos desnecessários.",
-                  "en": "RSS3 prioritizes rescue protocols executed from ground or stable platforms without endangering rescuers.",
-                  "es": "RSS3 prioriza técnicas de rescate seguras sin exponer a los rescatistas.",
+                  "pt-BR": "A ProTreinamentos prioriza técnicas de resgate que possam ser realizadas a partir do solo ou por plano rígido sem expor os socorristas a riscos desnecessários.",
+                  "en": "ProTreinamentos prioritizes rescue protocols executed from ground or stable platforms without endangering rescuers.",
+                  "es": "ProTreinamentos prioriza técnicas de rescate seguras sin exponer a los rescatistas.",
                 },
               ],
             },
@@ -6363,9 +6363,9 @@ export const DEMO_COURSES: CourseDemonstration[] = [
           id: "q-nr35-10",
           order: 10,
           question: {
-            "pt-BR": "A conclusão com aprovação neste curso EAD de NR-35 confere autorização e habilitação legal imediata para o colaborador realizar trabalhos em altura nas dependências industriais da RSS3 ou de clientes como a CMPC?",
-            "en": "Does passing this online NR-35 course grant immediate legal certification to perform work at height at RSS3 operations or client facilities like CMPC?",
-            "es": "¿La aprobación de este curso online de NR-35 autoriza de inmediato a realizar trabajos en altura en instalaciones de RSS3 o clientes como CMPC?",
+            "pt-BR": "A conclusão com aprovação neste curso EAD de NR-35 confere autorização e habilitação legal imediata para o colaborador realizar trabalhos em altura nas dependências industriais da ProTreinamentos ou de clientes como a CMPC?",
+            "en": "Does passing this online NR-35 course grant immediate legal certification to perform work at height at ProTreinamentos operations or client facilities like CMPC?",
+            "es": "¿La aprobación de este curso online de NR-35 autoriza de inmediato a realizar trabajos en altura en instalaciones de ProTreinamentos o clientes como CMPC?",
           },
           options: [
             {
@@ -6454,9 +6454,9 @@ export const DEMO_COURSES: CourseDemonstration[] = [
     isMandatory: true,
     mandatoryFor: ["Operador de Hidrojato", "Pintor Industrial", "Técnico de Segurança", "Líder de Frente"],
     targetAudience: {
-      "pt-BR": "Trabalhadores operacionais, operadores de hidrojateamento, pintores industriais, mecânicos e supervisores da RSS3 expostos a ruído, vibração, névoas e compostos químicos em plantas industriais.",
-      "en": "RSS3 operational personnel, hydroblasters, industrial painters, and safety leads exposed to noise, vibrations, and airborne contaminants.",
-      "es": "Personal operativo de RSS3 expuesto a ruido, vibraciones y contaminantes químicos.",
+      "pt-BR": "Trabalhadores operacionais, operadores de hidrojateamento, pintores industriais, mecânicos e supervisores da ProTreinamentos expostos a ruído, vibração, névoas e compostos químicos em plantas industriais.",
+      "en": "ProTreinamentos operational personnel, hydroblasters, industrial painters, and safety leads exposed to noise, vibrations, and airborne contaminants.",
+      "es": "Personal operativo de ProTreinamentos expuesto a ruido, vibraciones y contaminantes químicos.",
     },
     modulesCount: 2,
     lessonsCount: 2,
@@ -6505,7 +6505,7 @@ export const DEMO_COURSES: CourseDemonstration[] = [
                     "es": "Rol de la NR-09 y Articulación con la NR-01 (GRO/PGR)",
                   },
                   body: {
-                    "pt-BR": "A NR-09 fornece os parâmetros técnicos e critérios de medição para:\n1. Identificação preliminar dos perigos nos ambientes de trabalho da RSS3;\n2. Avaliação das exposições ocupacionais aos agentes ambientais;\n3. Implantação de medidas preventivas antes que os limites de exposição sejam atingidos (nível de ação);\n4. Acompanhamento sistemático da eficácia dos controles adotados nas frentes operacionais.",
+                    "pt-BR": "A NR-09 fornece os parâmetros técnicos e critérios de medição para:\n1. Identificação preliminar dos perigos nos ambientes de trabalho da ProTreinamentos;\n2. Avaliação das exposições ocupacionais aos agentes ambientais;\n3. Implantação de medidas preventivas antes que os limites de exposição sejam atingidos (nível de ação);\n4. Acompanhamento sistemático da eficácia dos controles adotados nas frentes operacionais.",
                     "en": "NR-09 establishes technical criteria for preliminary hazard identification, exposure quantification, action levels, and control effectiveness monitoring.",
                     "es": "La NR-09 define parámetros técnicos para identificar peligros, evaluar exposiciones y verificar la eficacia de los controles.",
                   },
@@ -6566,9 +6566,9 @@ export const DEMO_COURSES: CourseDemonstration[] = [
                 "es": "Diferenciar agentes físicos, químicos y biológicos, comprender el Nivel de Acción y aplicar controles.",
               },
               introduction: {
-                "pt-BR": "Nas operações industriais da RSS3 (como hidrojateamento, tratamento de superfícies e manutenção em fábricas de celulose), os colaboradores interagem com ruído contínuo de motobombas, névoas de solventes, vapores de tintas epóxi e particulados respiráveis. Saber identificar esses riscos e respeitar os limites de exposição salva a saúde a curto e longo prazo.",
-                "en": "In RSS3 heavy industrial operations, personnel face motor pump noise, solvent mists, epoxy vapors, and respirable dust. Understanding exposure thresholds prevents occupational diseases.",
-                "es": "En las operaciones industriales de RSS3, los trabajadores enfrentan ruido, nieblas de solventes y polvos químicos.",
+                "pt-BR": "Nas operações industriais da ProTreinamentos (como hidrojateamento, tratamento de superfícies e manutenção em fábricas de celulose), os colaboradores interagem com ruído contínuo de motobombas, névoas de solventes, vapores de tintas epóxi e particulados respiráveis. Saber identificar esses riscos e respeitar os limites de exposição salva a saúde a curto e longo prazo.",
+                "en": "In ProTreinamentos heavy industrial operations, personnel face motor pump noise, solvent mists, epoxy vapors, and respirable dust. Understanding exposure thresholds prevents occupational diseases.",
+                "es": "En las operaciones industriales de ProTreinamentos, los trabajadores enfrentan ruido, nieblas de solventes y polvos químicos.",
               },
               sections: [
                 {
@@ -6590,7 +6590,7 @@ export const DEMO_COURSES: CourseDemonstration[] = [
                     "es": "Límite de Tolerancia vs. Nivel de Acción",
                   },
                   body: {
-                    "pt-BR": "• Limite de Tolerância (LT): Concentração ou intensidade máxima do agente que a maioria dos trabalhadores pode estar exposta sem sofrer danos à saúde durante sua vida laboral (conforme NR-15 e ACGIH);\n• Nível de Ação (NA): Valor a partir do qual devem ser iniciadas ações preventivas para minimizar a probabilidade de que as exposições ultrapassem os limites de tolerância. Regra geral: corresponde a 50% da dose/concentração do limite de tolerância (ou 80 dB(A) para ruído, onde a dose diária atinge 50%). Ao atingir o Nível de Ação, a RSS3 inicia monitoramento periódico, exames médicos e controles preventivos.",
+                    "pt-BR": "• Limite de Tolerância (LT): Concentração ou intensidade máxima do agente que a maioria dos trabalhadores pode estar exposta sem sofrer danos à saúde durante sua vida laboral (conforme NR-15 e ACGIH);\n• Nível de Ação (NA): Valor a partir do qual devem ser iniciadas ações preventivas para minimizar a probabilidade de que as exposições ultrapassem os limites de tolerância. Regra geral: corresponde a 50% da dose/concentração do limite de tolerância (ou 80 dB(A) para ruído, onde a dose diária atinge 50%). Ao atingir o Nível de Ação, a ProTreinamentos inicia monitoramento periódico, exames médicos e controles preventivos.",
                     "en": "Threshold Limit is the maximum safe exposure; Action Level triggers preventive actions (monitoring, medical surveillance) at 50% of the threshold limit (e.g. 80 dBA for noise).",
                     "es": "El Límite de Tolerancia es el tope máximo; el Nivel de Acción (50% del límite o 80 dBA) exige iniciar medidas preventivas.",
                   },
@@ -7245,8 +7245,8 @@ finalAssessment: {
           id: "q-nr9-10",
           order: 10,
           question: {
-            "pt-BR": "Conforme a diretriz de conformidade legal e ética do RSS3 Treinamentos (AGENTS.md), este certificado teórico online de NR-09 confere aptidão médica ocupacional ou substitui a obrigatoriedade da realização de dosimetrias de ruído, avaliações quantitativas de poeira e o ASO do colaborador?",
-            "en": "Under RSS3 compliance and integrity bylaws (AGENTS.md), does this online theoretical NR-09 certificate grant medical fitness or waive mandatory field noise dosimetry, dust sampling, and ASO medical exams?",
+            "pt-BR": "Conforme a diretriz de conformidade legal e ética do ProTreinamentos (AGENTS.md), este certificado teórico online de NR-09 confere aptidão médica ocupacional ou substitui a obrigatoriedade da realização de dosimetrias de ruído, avaliações quantitativas de poeira e o ASO do colaborador?",
+            "en": "Under ProTreinamentos compliance and integrity bylaws (AGENTS.md), does this online theoretical NR-09 certificate grant medical fitness or waive mandatory field noise dosimetry, dust sampling, and ASO medical exams?",
             "es": "¿Según el AGENTS.md, este certificado teórico online de NR-09 otorga aptitud médica o exime de realizar dosimetrías de ruido, muestreos de polvo y el examen médico (ASO)?",
           },
           options: [
@@ -7336,8 +7336,8 @@ finalAssessment: {
     isMandatory: true,
     mandatoryFor: ["Eletricista Industrial", "Eletrotécnico", "Instrumentista", "Operador de Hidrojato", "Mecânico Industrial", "Líder de Frente"],
     targetAudience: {
-      "pt-BR": "Eletricistas, instrumentistas, montadores, operadores de hidrojateamento e trabalhadores da RSS3 que interagem direta ou indiretamente com instalações elétricas, subestações e painéis de força.",
-      "en": "RSS3 electricians, instrument technicians, fitters, hydroblasters, and frontline leaders working near energized industrial systems.",
+      "pt-BR": "Eletricistas, instrumentistas, montadores, operadores de hidrojateamento e trabalhadores da ProTreinamentos que interagem direta ou indiretamente com instalações elétricas, subestações e painéis de força.",
+      "en": "ProTreinamentos electricians, instrument technicians, fitters, hydroblasters, and frontline leaders working near energized industrial systems.",
       "es": "Electricistas, técnicos y operarios que interactúan con instalaciones eléctricas industriales y subestaciones.",
     },
     modulesCount: 3,
@@ -7387,7 +7387,7 @@ finalAssessment: {
                     "es": "Campo de Aplicación y Calificación Profesional",
                   },
                   body: {
-                    "pt-BR": "A NR-10 aplica-se às fases de geração, transmissão, distribuição e consumo, incluindo as etapas de projeto, construção, montagem, operação, manutenção das instalações elétricas e quaisquer trabalhos realizados nas suas proximidades.\n• Trabalhador Qualificado: Possui curso específico na área elétrica reconhecido pelo MEC;\n• Trabalhador Habilitado: É qualificado e possui registro no conselho de classe competente (ex: CREA / CRT);\n• Trabalhador Capacitado: Recebe treinamento sob orientação de profissional habilitado e trabalha sob responsabilidade deste;\n• Trabalhador Autorizado: É aquele qualificado ou capacitado e com anuência formal expressa da empresa (RSS3).",
+                    "pt-BR": "A NR-10 aplica-se às fases de geração, transmissão, distribuição e consumo, incluindo as etapas de projeto, construção, montagem, operação, manutenção das instalações elétricas e quaisquer trabalhos realizados nas suas proximidades.\n• Trabalhador Qualificado: Possui curso específico na área elétrica reconhecido pelo MEC;\n• Trabalhador Habilitado: É qualificado e possui registro no conselho de classe competente (ex: CREA / CRT);\n• Trabalhador Capacitado: Recebe treinamento sob orientação de profissional habilitado e trabalha sob responsabilidade deste;\n• Trabalhador Autorizado: É aquele qualificado ou capacitado e com anuência formal expressa da empresa (ProTreinamentos).",
                     "en": "Applies across all electrical phases. Defines Qualified, Accredited, Trained, and Authorized worker legal statuses.",
                     "es": "Aplica a generación, transmisión y consumo. Define trabajador cualificado, habilitado, capacitado y autorizado.",
                   },
@@ -8403,15 +8403,15 @@ finalAssessment: {
           id: "q-nr10-10",
           order: 10,
           question: {
-            "pt-BR": "Em estrita conformidade com a legislação brasileira (Portarias MTE/NR-10) e as diretrizes do AGENTS.md da RSS3 Treinamentos, a conclusão bem-sucedida deste módulo formal teórico em plataforma EAD confere automaticamente ao trabalhador a Habilitação e Autorização para intervir em circuitos elétricos energizados de alta e baixa tensão?",
-            "en": "In strict compliance with Brazilian safety legislation (NR-10) and RSS3 corporate governance (AGENTS.md), does successful completion of this theoretical online EAD course automatically confer legal Licensing and Company Authorization to perform live electrical work?",
-            "es": "¿Conforme a las normas del MTE (NR-10) y AGENTS.md de RSS3 Treinamentos, la aprobación de este curso teórico online confiere automáticamente Habilitación y Autorización para intervenir en circuitos energizados?",
+            "pt-BR": "Em estrita conformidade com a legislação brasileira (Portarias MTE/NR-10) e as diretrizes do AGENTS.md da ProTreinamentos, a conclusão bem-sucedida deste módulo formal teórico em plataforma EAD confere automaticamente ao trabalhador a Habilitação e Autorização para intervir em circuitos elétricos energizados de alta e baixa tensão?",
+            "en": "In strict compliance with Brazilian safety legislation (NR-10) and ProTreinamentos corporate governance (AGENTS.md), does successful completion of this theoretical online EAD course automatically confer legal Licensing and Company Authorization to perform live electrical work?",
+            "es": "¿Conforme a las normas del MTE (NR-10) y AGENTS.md de ProTreinamentos, la aprobación de este curso teórico online confiere automáticamente Habilitación y Autorización para intervenir en circuitos energizados?",
           },
           options: [
             {
               id: "q10-a",
               text: {
-                "pt-BR": "SIM. A aprovação digital no portal dispensa qualquer treinamento prático presencial, exame médico ocupacional (ASO) e anuência formal da diretoria da RSS3.",
+                "pt-BR": "SIM. A aprovação digital no portal dispensa qualquer treinamento prático presencial, exame médico ocupacional (ASO) e anuência formal da diretoria da ProTreinamentos.",
                 "en": "YES. Digital certificate waives all in-person practical training, occupational medical clearance (ASO), and corporate authorization.",
                 "es": "SÍ. La aprobación digital prescinde de entrenamiento práctico presencial, examen médico ASO y autorización formal escrita.",
               },
@@ -8439,9 +8439,9 @@ finalAssessment: {
             {
               id: "q10-c",
               text: {
-                "pt-BR": "NÃO. Este certificado comprova EXCLUSIVAMENTE o cumprimento do Conteúdo Teórico normativo. A atuação operacional real exige: 1) Formação prática presencial validada por instrutor habilitado; 2) Atestado de Saúde Ocupacional (ASO) vigente com indicação expressa de aptidão para trabalhos com eletricidade; e 3) Emissão formal da Autorização por escrito pela RSS3, com crachá de identificação e escopo de atuação definido no prontuário PIE.",
-                "en": "NO. This certificate certifies EXCLUSIVELY theoretical regulatory competence. Practical field operations strictly require: 1) Hands-on practical training validated by an accredited instructor; 2) Valid Medical Clearance (ASO) indicating explicit fitness for electrical hazards; and 3) Formal written Authorization issued by RSS3, with badge and scope documented in the PIE dossier.",
-                "es": "NO. Este certificado avala EXCLUSIVAMENTE el Contenido Teórico normativo. La intervención en planta requiere obligatoriamente: 1) Entrenamiento práctico presencial validado; 2) ASO médico vigente con aptitud expresa para riesgos eléctricos; y 3) Autorización formal escrita emitida por RSS3 con registro en el PIE.",
+                "pt-BR": "NÃO. Este certificado comprova EXCLUSIVAMENTE o cumprimento do Conteúdo Teórico normativo. A atuação operacional real exige: 1) Formação prática presencial validada por instrutor habilitado; 2) Atestado de Saúde Ocupacional (ASO) vigente com indicação expressa de aptidão para trabalhos com eletricidade; e 3) Emissão formal da Autorização por escrito pela ProTreinamentos, com crachá de identificação e escopo de atuação definido no prontuário PIE.",
+                "en": "NO. This certificate certifies EXCLUSIVELY theoretical regulatory competence. Practical field operations strictly require: 1) Hands-on practical training validated by an accredited instructor; 2) Valid Medical Clearance (ASO) indicating explicit fitness for electrical hazards; and 3) Formal written Authorization issued by ProTreinamentos, with badge and scope documented in the PIE dossier.",
+                "es": "NO. Este certificado avala EXCLUSIVAMENTE el Contenido Teórico normativo. La intervención en planta requiere obligatoriamente: 1) Entrenamiento práctico presencial validado; 2) ASO médico vigente con aptitud expresa para riesgos eléctricos; y 3) Autorización formal escrita emitida por ProTreinamentos con registro en el PIE.",
               },
               isCorrect: true,
               explanation: {
@@ -8488,7 +8488,7 @@ finalAssessment: {
 export const DEMO_PERSONAS: UserDemonstration[] = [];
  
  /**
-  * Catálogo Oficial de MBAs Técnicos e Executivos da RSS3 Treinamentos
+  * Catálogo Oficial de MBAs Técnicos e Executivos da ProTreinamentos
   * Estrutura idêntica à esteira de aprendizado integrada (estilo FM2S).
   */
  export const DEMO_MBAS: import("@/types").MbaProgram[] = [
@@ -8515,7 +8515,7 @@ export const DEMO_PERSONAS: UserDemonstration[] = [];
       "en": "Planning & Engineering",
       "es": "Planificación e Ingeniería",
     },
-    accentColor: "#f97316", // Laranja RSS3
+    accentColor: "#f97316", // Laranja ProTreinamentos
     totalHours: 360,
     featured: true,
     courses: [

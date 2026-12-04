@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const nr20CourseData: CourseDemonstration = {
   id: "c-nr20-inflamaveis-combustiveis",
@@ -14,9 +14,9 @@ export const nr20CourseData: CourseDemonstration = {
     "es": "Capacitación en NR-20: propiedades físico-químicas de inflamables y combustibles, puntos de inflamación, control de fuentes de ignición, protección contra incendios, análisis de riesgos, permisos de trabajo (PT), seguridad de procesos y emergencias.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de NR-20 da RSS3 Soluções Industriais estabelece os requisitos mínimos de gestão de segurança e saúde no trabalho contra os fatores de risco de acidentes provenientes das atividades de extração, produção, armazenamento, transferência, manuseio e manipulação de inflamáveis e líquidos combustíveis. Desenvolvido para operações de alto rigor em plantas fabris críticas (como a CMPC) e frentes de hidrojato e pintura industrial, o curso detalha os conceitos termodinâmicos do fogo (flash point, fire point e auto-ignição), controle rigoroso de atmosferas explosivas (áreas classificadas), sistemas preventivos de aterramento e equalização de potencial, metodologias estruturadas de análise de riscos (APR, HAZOP e What-If), emissão e fiscalização de Permissões para Trabalho (PT), diretrizes de Segurança de Processo da Instalação (SPI), Gerenciamento de Mudanças (MOC) e planos táticos de resposta a vazamentos e incêndios.",
-    "en": "The RSS3 NR-20 training defines mandatory occupational safety standards for handling, storing, and transferring flammable and combustible liquids across critical industrial sites. Covers thermodynamic ignition physics, classified hazardous area management, electrostatic bonding, risk assessment methodologies (JHA, HAZOP), hot work permit issuance, Process Safety Management (PSM), Management of Change (MOC), and emergency spill response plans.",
-    "es": "El curso de NR-20 de RSS3 establece las directrices de seguridad para manipulación, trasvase y almacenamiento de inflamables en plantas industriales. Comprende termodinámica del fuego, áreas clasificadas, control de estática, metodologías de análisis de riesgo, permisos de trabajo en caliente y planes de emergencia.",
+    "pt-BR": "O treinamento de NR-20 da ProTreinamentos Soluções Industriais estabelece os requisitos mínimos de gestão de segurança e saúde no trabalho contra os fatores de risco de acidentes provenientes das atividades de extração, produção, armazenamento, transferência, manuseio e manipulação de inflamáveis e líquidos combustíveis. Desenvolvido para operações de alto rigor em plantas fabris críticas (como a CMPC) e frentes de hidrojato e pintura industrial, o curso detalha os conceitos termodinâmicos do fogo (flash point, fire point e auto-ignição), controle rigoroso de atmosferas explosivas (áreas classificadas), sistemas preventivos de aterramento e equalização de potencial, metodologias estruturadas de análise de riscos (APR, HAZOP e What-If), emissão e fiscalização de Permissões para Trabalho (PT), diretrizes de Segurança de Processo da Instalação (SPI), Gerenciamento de Mudanças (MOC) e planos táticos de resposta a vazamentos e incêndios.",
+    "en": "The ProTreinamentos NR-20 training defines mandatory occupational safety standards for handling, storing, and transferring flammable and combustible liquids across critical industrial sites. Covers thermodynamic ignition physics, classified hazardous area management, electrostatic bonding, risk assessment methodologies (JHA, HAZOP), hot work permit issuance, Process Safety Management (PSM), Management of Change (MOC), and emergency spill response plans.",
+    "es": "El curso de NR-20 de ProTreinamentos establece las directrices de seguridad para manipulación, trasvase y almacenamiento de inflamables en plantas industriales. Comprende termodinámica del fuego, áreas clasificadas, control de estática, metodologías de análisis de riesgo, permisos de trabajo en caliente y planes de emergencia.",
   },
   schoolId: "seguranca-epi",
   schoolName: {
@@ -43,13 +43,13 @@ export const nr20CourseData: CourseDemonstration = {
     "es": "Operadores de planta, pintores industriales, mecánicos, soldadores y prevencionistas de riesgos.",
   },
   prerequisites: {
-    "pt-BR": "Maioridade (18+ anos), Atestado de Saúde Ocupacional (ASO) apto para atividade industrial e treinamento de integração de segurança da RSS3.",
-    "en": "18+ years of age, valid medical clearance (ASO), and RSS3 site safety induction.",
+    "pt-BR": "Maioridade (18+ anos), Atestado de Saúde Ocupacional (ASO) apto para atividade industrial e treinamento de integração de segurança da ProTreinamentos.",
+    "en": "18+ years of age, valid medical clearance (ASO), and ProTreinamentos site safety induction.",
     "es": "Mayoría de edad (18+), aptitud médica certificada en el ASO e inducción de seguridad.",
   },
   modulesCount: 4,
   lessonsCount: 15,
-  thumbnailGradient: "from-amber-700 via-orange-800 to-stone-950",
+  thumbnailGradient: "from-amber-700 via-amber-800 to-stone-950",
   coverImage: "/images/courses/nr20.jpg",
   categories: ["nr-regulamentar", "conhecimento-operacional"],
   badgeCode: "NR-20",
@@ -650,9 +650,9 @@ export const nr20CourseData: CourseDemonstration = {
                 "es": "Checklist de verificación de requisitos para liberar permisos de trabajo en caliente.",
               },
               {
-                "pt-BR": "Preparação técnica para o exame formal de certificação teórica da RSS3 Treinamentos.",
-                "en": "Technical readiness for the RSS3 certified theoretical evaluation.",
-                "es": "Preparación para la evaluación teórica final de certificación en RSS3.",
+                "pt-BR": "Preparação técnica para o exame formal de certificação teórica da ProTreinamentos.",
+                "en": "Technical readiness for the ProTreinamentos certified theoretical evaluation.",
+                "es": "Preparación para la evaluación teórica final de certificación en ProTreinamentos.",
               },
             ],
           },
@@ -689,8 +689,8 @@ finalAssessment: {
         id: "q-nr20-1",
         order: 1,
         question: {
-          "pt-BR": "CENÁRIO 1: A equipe da RSS3 foi mobilizada para realizar a sucção por caminhão hidrovácuo e lavagem interna de um tanque de condensado com resíduos de metanol (ponto de fulgor de 11°C, LIE = 6,0% e LSE = 36,0% em volume no ar). Antes de autorizar a entrada dos operadores ou a introdução de mangotes condutivos, o engenheiro de segurança exige a INERTIZAÇÃO do tanque. Qual é o procedimento técnico correto para inertizar esse tanque e qual parâmetro de gás deve ser monitorado continuamente pelo detector multigás?",
-          "en": "SCENARIO 1: RSS3 crew is assigned to vacuum-extract and clean a condensate tank containing methanol residues (Flash point 11°C, LEL = 6.0%, UEL = 36.0% vol in air). Prior to authorizing operator entry or inserting conductive vacuum hoses, the safety engineer mandates INERTING. What is the correct protocol to inert this vessel and which gas parameter must be continuously monitored by the multi-gas detector?",
+          "pt-BR": "CENÁRIO 1: A equipe da ProTreinamentos foi mobilizada para realizar a sucção por caminhão hidrovácuo e lavagem interna de um tanque de condensado com resíduos de metanol (ponto de fulgor de 11°C, LIE = 6,0% e LSE = 36,0% em volume no ar). Antes de autorizar a entrada dos operadores ou a introdução de mangotes condutivos, o engenheiro de segurança exige a INERTIZAÇÃO do tanque. Qual é o procedimento técnico correto para inertizar esse tanque e qual parâmetro de gás deve ser monitorado continuamente pelo detector multigás?",
+          "en": "SCENARIO 1: ProTreinamentos crew is assigned to vacuum-extract and clean a condensate tank containing methanol residues (Flash point 11°C, LEL = 6.0%, UEL = 36.0% vol in air). Prior to authorizing operator entry or inserting conductive vacuum hoses, the safety engineer mandates INERTING. What is the correct protocol to inert this vessel and which gas parameter must be continuously monitored by the multi-gas detector?",
           "es": "ESCENARIO 1: Limpieza por vacío de tanque de condensado con residuos de metanol (Punto de inflamación 11°C, LIE = 6,0%, LSE = 36,0%). Se exige INERTIZACIÓN previa. ¿Cuál es el procedimiento técnico y qué gas debe monitorearse continuamente?",
         },
         options: [
@@ -1292,7 +1292,7 @@ finalAssessment: {
         id: "q-nr20-10",
         order: 10,
         question: {
-          "pt-BR": "CENÁRIO 10: Em relação ao escopo de certificação e conformidade sob a NR-20 (Anexo II - Capacitação) e o AGENTS.md da RSS3 Treinamentos, qual é a validade e a limitação estrita da aprovação neste módulo de curso online de NR-20?",
+          "pt-BR": "CENÁRIO 10: Em relação ao escopo de certificação e conformidade sob a NR-20 (Anexo II - Capacitação) e o AGENTS.md da ProTreinamentos, qual é a validade e a limitação estrita da aprovação neste módulo de curso online de NR-20?",
           "en": "SCENARIO 10: Regarding certification scope and compliance under NR-20 (Annex II - Training) and AGENTS.md guidelines, what is the legal validity and strict operational boundary of passing this online NR-20 course module?",
           "es": "ESCENARIO 10: Respecto al alcance de certificación según la NR-20 y el AGENTS.md, ¿cuál es la validez legal y el límite estricto de este módulo online de NR-20?",
         },

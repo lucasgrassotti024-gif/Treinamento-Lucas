@@ -1,7 +1,7 @@
-import { CourseDemonstration, LessonDemonstration } from "@/types";
+﻿import { CourseDemonstration, LessonDemonstration } from "@/types";
 
-const OFFLINE_COURSES_KEY = "rss3_offline_courses_v1";
-const OFFLINE_EVENT_NAME = "rss3_offline_storage_change";
+const OFFLINE_COURSES_KEY = "pt_offline_courses_v1";
+const OFFLINE_EVENT_NAME = "pt_offline_storage_change";
 
 export interface OfflinePackageMeta {
   courseId: string;
@@ -56,7 +56,7 @@ export function saveCourseForOffline(course: CourseDemonstration): boolean {
       meta: {
         courseId: course.id,
         courseTitle: course.title["pt-BR"] || course.title.en,
-        badgeCode: course.badgeCode || "RSS3",
+        badgeCode: course.badgeCode || "ProTreinamentos",
         workloadHours: course.workloadHours,
         totalLessons: allLessons.length,
         savedAt: new Date().toISOString(),

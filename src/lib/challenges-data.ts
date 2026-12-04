@@ -1,4 +1,4 @@
-import { TechnicalChallengeTrack } from "./challenges-types";
+﻿import { TechnicalChallengeTrack } from "./challenges-types";
 
 export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
   // 1. APLICATIVOS & ANALYTICS (Excel e Power BI)
@@ -6,7 +6,7 @@ export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
     id: "desafio-power-bi-excel",
     slug: "desafio-power-bi-excel-analytics",
     badgeCode: "BI-EXCEL",
-    thumbnailGradient: "from-amber-600 via-emerald-600 to-blue-900",
+    thumbnailGradient: "from-amber-600 via-emerald-600 to-emerald-900",
     coverImage: "/images/courses/powerbi.jpg",
     schoolName: {
       "pt-BR": "Aplicativos & Produtividade",
@@ -299,7 +299,7 @@ export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
     id: "desafio-manutencao-pcm",
     slug: "desafio-manutencao-pcm-mecanica",
     badgeCode: "PCM-MEC",
-    thumbnailGradient: "from-blue-700 via-indigo-800 to-slate-950",
+    thumbnailGradient: "from-emerald-700 via-indigo-800 to-slate-950",
     coverImage: "/images/courses/manutencao.jpg",
     schoolName: {
       "pt-BR": "Engenharia & Mecânica",
@@ -458,7 +458,7 @@ export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
     id: "desafio-seguranca-nr35-nr10",
     slug: "desafio-seguranca-critica-nr35-altura",
     badgeCode: "NR-SEG",
-    thumbnailGradient: "from-red-700 via-orange-600 to-amber-950",
+    thumbnailGradient: "from-red-700 via-amber-600 to-amber-950",
     coverImage: "/images/courses/nr35.jpg",
     schoolName: {
       "pt-BR": "Segurança & Normas Regulamentadoras",
@@ -776,7 +776,7 @@ export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
     id: "desafio-hidrojato-uap",
     slug: "desafio-hidrojato-uap-seguranca-pressao",
     badgeCode: "HIDRO-UAP",
-    thumbnailGradient: "from-cyan-700 via-blue-800 to-slate-950",
+    thumbnailGradient: "from-cyan-700 via-emerald-800 to-slate-950",
     coverImage: "/images/courses/hidrojato.jpg",
     schoolName: {
       "pt-BR": "Hidrojateamento & Hidrovácuo",
@@ -865,7 +865,7 @@ export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
             },
             isCorrect: true,
             explanation: {
-              "pt-BR": "Correto! Pela WJTA e normas da RSS3, o operador suporta no máximo 250 N em lança manual. Mangueiras pressurizadas a 2.500 bar acumulam tremenda energia elástica; sem whip check, o desacoplamento degola ou perfura o operador instantaneamente.",
+              "pt-BR": "Correto! Pela WJTA e normas da ProTreinamentos, o operador suporta no máximo 250 N em lança manual. Mangueiras pressurizadas a 2.500 bar acumulam tremenda energia elástica; sem whip check, o desacoplamento degola ou perfura o operador instantaneamente.",
               "en": "Correct! WJTA limits manual hand lance thrust to 250 N. Whip checks and calibrated rupture discs prevent catastrophic hose whip and pipe rupture.",
               "es": "¡Correcto! El cable whip check y la válvula dump son vitales para evitar latigazos mortales en 2.500 bar.",
             },
@@ -935,7 +935,7 @@ export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
     id: "desafio-pintura-anticorrosao",
     slug: "desafio-pintura-industrial-corrosao-qualidade",
     badgeCode: "PINT-QUAL",
-    thumbnailGradient: "from-orange-600 via-amber-700 to-slate-950",
+    thumbnailGradient: "from-amber-600 via-amber-700 to-slate-950",
     coverImage: "/images/courses/pintura.jpg",
     schoolName: {
       "pt-BR": "Pintura Industrial & Tratamento de Superfície",
@@ -970,7 +970,7 @@ export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
           "es": "El Desprendimiento de Pintura en el Tanque de Celulosa",
         },
         storyNarrative: {
-          "pt-BR": "Durante a pintura externa de um grande tanque de estocagem de licor em fábrica de celulose, o inspetor de pintura contratado pela RSS3 suspendeu a aplicação de tinta epóxi poliamida às 06h30 da manhã.\n\nO psicrômetro e o termômetro de contato com o aço registraram:\n- Temperatura do Ar: 18°C\n- Umidade Relativa do Ar: 84%\n- Ponto de Orvalho (calculado pela carta psicrométrica): 15,2°C\n- Temperatura da Chapa de Aço (substrato): 17,0°C\n\nO mestre de obras reclamou da paralisação, afirmando que a chapa estava seca ao toque e que o atraso geraria penalidades na parada geral.",
+          "pt-BR": "Durante a pintura externa de um grande tanque de estocagem de licor em fábrica de celulose, o inspetor de pintura contratado pela ProTreinamentos suspendeu a aplicação de tinta epóxi poliamida às 06h30 da manhã.\n\nO psicrômetro e o termômetro de contato com o aço registraram:\n- Temperatura do Ar: 18°C\n- Umidade Relativa do Ar: 84%\n- Ponto de Orvalho (calculado pela carta psicrométrica): 15,2°C\n- Temperatura da Chapa de Aço (substrato): 17,0°C\n\nO mestre de obras reclamou da paralisação, afirmando que a chapa estava seca ao toque e que o atraso geraria penalidades na parada geral.",
           "en": "During external epoxy coating of a pulp liquor vessel during a plant turnaround, the certified coating inspector halted spraying at 06:30 AM.\n\nReadings showed: Air Temp = 18°C; RH = 84%; Dew Point = 15.2°C; Steel Substrate Temp = 17.0°C. The site foreman complained that the plate felt dry to the touch.",
           "es": "Durante la aplicación de pintura epóxica en un tanque de celulosa, el inspector detuvo el pintado a las 06:30 AM con datos: Temp Aire = 18°C; Humedad = 84%; Punto de Rocío = 15,2°C; Temp de Chapa = 17,0°C. El capataz alegó que el metal parecía seco.",
         },
@@ -1024,7 +1024,7 @@ export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
             },
             isCorrect: true,
             explanation: {
-              "pt-BR": "Perfeito! A norma ISO 8502-4 e as especificações da RSS3 exigem que a temperatura da chapa esteja no mínimo 3°C ACIMA do ponto de orvalho (15,2 + 3 = 18,2°C mínima permitida). Como estava em 17,0°C, haveria condensação invisível de água sob a tinta, causando empolamento e perda de aderência. E o cálculo de filme úmido é: EPU = EPS / %SV = 150 / 0,75 = 200 µm.",
+              "pt-BR": "Perfeito! A norma ISO 8502-4 e as especificações da ProTreinamentos exigem que a temperatura da chapa esteja no mínimo 3°C ACIMA do ponto de orvalho (15,2 + 3 = 18,2°C mínima permitida). Como estava em 17,0°C, haveria condensação invisível de água sob a tinta, causando empolamento e perda de aderência. E o cálculo de filme úmido é: EPU = EPS / %SV = 150 / 0,75 = 200 µm.",
               "en": "Correct! ISO 8502-4 demands substrate temperature be at least 3°C above dew point (15.2 + 3 = 18.2°C min required). The required WFT is 150 / 0.75 = 200 µm.",
               "es": "¡Correcto! Cumple estrictamente la regla de 3°C sobre punto de rocío y la fórmula EPU = EPS / %SV.",
             },
@@ -1094,7 +1094,7 @@ export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
     id: "desafio-rigging-nr11",
     slug: "desafio-rigging-movimentacao-nr11-cargas",
     badgeCode: "RIG-NR11",
-    thumbnailGradient: "from-amber-700 via-orange-800 to-slate-950",
+    thumbnailGradient: "from-amber-700 via-amber-800 to-slate-950",
     coverImage: "/images/courses/nr11.jpg",
     schoolName: {
       "pt-BR": "Segurança do Trabalho e Movimentação Industrial",
@@ -1129,8 +1129,8 @@ export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
           "es": "La Trampa del Ángulo Abierto al Izar un Reductor de 8 Toneladas",
         },
         storyNarrative: {
-          "pt-BR": "No pátio mecânico da fábrica, a equipe de manutenção precisava içar um redutor de engrenagens de 8.000 kg (8 toneladas) utilizando uma ponte rolante.\n\nO rigger utilizou duas cintas sintéticas tubulares, cada uma com Capacidade Máxima de Carga (CMT) nominal de 5 toneladas (5.000 kgf) em tração vertical pura.\n\nPor falta de espaço vertical abaixo do gancho da ponte, o rigger usou cintas curtas, fazendo com que o ângulo formado entre cada perna da cinta e a linha horizontal da carga ficasse em apenas 30 graus (ou 120 graus entre as duas pernas).\n\nO líder de equipe da RSS3 viu a manobra prestes a iniciar e mandou abortar imediatamente o içamento antes que o operador levantasse o redutor do chão.",
-          "en": "In the heavy mechanical yard, riggers prepared to hoist an 8,000 kg gearbox using an overhead crane.\n\nThe rigger used two synthetic slings, each with 5,000 kgf Working Load Limit (WLL) in vertical pull.\n\nDue to low overhead hook clearance, short slings forced a shallow 30° horizontal sling angle (120° included angle between legs). The RSS3 site supervisor spotted the setup and ordered an immediate stop.",
+          "pt-BR": "No pátio mecânico da fábrica, a equipe de manutenção precisava içar um redutor de engrenagens de 8.000 kg (8 toneladas) utilizando uma ponte rolante.\n\nO rigger utilizou duas cintas sintéticas tubulares, cada uma com Capacidade Máxima de Carga (CMT) nominal de 5 toneladas (5.000 kgf) em tração vertical pura.\n\nPor falta de espaço vertical abaixo do gancho da ponte, o rigger usou cintas curtas, fazendo com que o ângulo formado entre cada perna da cinta e a linha horizontal da carga ficasse em apenas 30 graus (ou 120 graus entre as duas pernas).\n\nO líder de equipe da ProTreinamentos viu a manobra prestes a iniciar e mandou abortar imediatamente o içamento antes que o operador levantasse o redutor do chão.",
+          "en": "In the heavy mechanical yard, riggers prepared to hoist an 8,000 kg gearbox using an overhead crane.\n\nThe rigger used two synthetic slings, each with 5,000 kgf Working Load Limit (WLL) in vertical pull.\n\nDue to low overhead hook clearance, short slings forced a shallow 30° horizontal sling angle (120° included angle between legs). The ProTreinamentos site supervisor spotted the setup and ordered an immediate stop.",
           "es": "En el patio de mantenimiento, el equipo debía izar un reductor de 8.000 kg con puente grúa. El estrobador usó 2 eslingas de 5.000 kgf nominales cada una con ángulo de 30° respecto a la horizontal. El supervisor ordenó abortar la maniobra.",
         },
         questionPrompt: {
@@ -1253,7 +1253,7 @@ export const TECHNICAL_CHALLENGE_TRACKS: TechnicalChallengeTrack[] = [
     id: "desafio-pericia-judicial",
     slug: "desafio-pericia-judicial-insalubridade-laudos",
     badgeCode: "PERIC-JUD",
-    thumbnailGradient: "from-blue-900 via-indigo-950 to-slate-950",
+    thumbnailGradient: "from-emerald-900 via-indigo-950 to-slate-950",
     coverImage: "/images/courses/pericia.jpg",
     schoolName: {
       "pt-BR": "Segurança do Trabalho e Equipamentos de Proteção",

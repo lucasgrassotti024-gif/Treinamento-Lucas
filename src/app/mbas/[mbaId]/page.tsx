@@ -68,7 +68,7 @@ export default function MbaDetailPage() {
 
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
-              <div className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 mb-2">
+              <div className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 mb-2">
                 <GraduationCap className="w-3.5 h-3.5" />
                 <span>{mba.category[locale]}</span>
               </div>
@@ -136,7 +136,7 @@ export default function MbaDetailPage() {
                     </div>
                   </div>
 
-                  {/* Lado Direito do Banner: Título formatado e Logo RSS3 */}
+                  {/* Lado Direito do Banner: Título formatado e Logo ProTreinamentos */}
                   <div className="w-2/3 h-full bg-slate-200/60 dark:bg-slate-800/90 p-4 flex flex-col justify-between">
                     <div>
                       <span className="text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider block mb-1">
@@ -149,8 +149,8 @@ export default function MbaDetailPage() {
 
                     <div className="flex items-center justify-between text-[10px] font-semibold text-slate-500 dark:text-slate-400 pt-2 border-t border-slate-300/40 dark:border-slate-700/60">
                       <span>{item.workloadHours}h</span>
-                      <span className="text-orange-600 dark:text-orange-400 font-bold">
-                        RSS3
+                      <span className="text-amber-600 dark:text-amber-400 font-bold">
+                        ProTreinamentos
                       </span>
                     </div>
                   </div>
@@ -160,7 +160,7 @@ export default function MbaDetailPage() {
                 <div className="p-5 flex-1 flex flex-col justify-between">
                   {/* Título do Curso Centralizado */}
                   <div className="text-center min-h-[44px] flex items-center justify-center">
-                    <h4 className="text-sm font-bold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer line-clamp-2">
+                    <h4 className="text-sm font-bold text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer line-clamp-2">
                       {item.title[locale]}
                     </h4>
                   </div>
@@ -185,7 +185,7 @@ export default function MbaDetailPage() {
                         {item.courseId ? (
                           <Link
                             href={courseTargetUrl}
-                            className="text-sm font-bold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 py-1.5 px-3 rounded-lg hover:bg-blue-50 dark:hover:bg-blue-950/40 transition-colors"
+                            className="text-sm font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 py-1.5 px-3 rounded-lg hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition-colors"
                           >
                             <T>Acessar</T>
                           </Link>
@@ -193,7 +193,7 @@ export default function MbaDetailPage() {
                           <button
                             type="button"
                             onClick={() => alert("Este módulo complementar será disponibilizado nas próximas aulas da grade do MBA.")}
-                            className="text-sm font-bold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 py-1.5 px-3 rounded-lg hover:bg-blue-50 dark:hover:bg-blue-950/40 transition-colors cursor-pointer"
+                            className="text-sm font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 py-1.5 px-3 rounded-lg hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition-colors cursor-pointer"
                           >
                             <T>Acessar</T>
                           </button>
@@ -225,7 +225,7 @@ export default function MbaDetailPage() {
                               </p>
                               <div className="space-y-1 text-[11px] text-slate-500 dark:text-slate-400">
                                 <div className="flex items-center gap-1.5">
-                                  <BookOpen className="w-3 h-3 text-blue-500" />
+                                  <BookOpen className="w-3 h-3 text-emerald-500" />
                                   <span>{item.modulesCount || 2} Módulos Técnicos</span>
                                 </div>
                                 <div className="flex items-center gap-1.5">

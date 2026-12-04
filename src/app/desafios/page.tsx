@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T } from "@/components/tr";
@@ -86,10 +86,10 @@ export default function DesafiosPage() {
     <div className="flex-1 bg-slate-50 dark:bg-slate-950 min-h-screen py-8 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto space-y-8">
         {/* Cabeçalho da Página */}
-        <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white p-6 sm:p-10 shadow-xl border border-blue-900/40">
+        <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-slate-900 via-emerald-950 to-slate-900 text-white p-6 sm:p-10 shadow-xl border border-emerald-900/40">
           <div className="relative z-10 max-w-3xl space-y-3">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-300 border border-blue-400/30">
-              <Flame className="w-4 h-4 text-orange-400 animate-pulse" />
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
+              <Flame className="w-4 h-4 text-amber-400 animate-pulse" />
               <span>
                 {locale === "en"
                   ? "Field Challenges & Course Exams"
@@ -107,14 +107,14 @@ export default function DesafiosPage() {
             </h1>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
               {locale === "en"
-                ? "Every RSS3 course features its complete exam and practical cases here. Read real field scenarios, research externally via recommended channels and Google terms, and validate your competence."
+                ? "Every ProTreinamentos course features its complete exam and practical cases here. Read real field scenarios, research externally via recommended channels and Google terms, and validate your competence."
                 : locale === "es"
-                ? "Cada curso de RSS3 tiene aquí su examen completo y casos prácticos. Lee escenarios reales de campo, investiga afuera con canales recomendados y términos de búsqueda, y valida tu competencia."
-                : "Cada um dos cursos da RSS3 possui sua prova completa e desafios práticos aqui. Leia as histórias e situações reais de campo, pesquise fora se precisar com nossos canais recomendados e termos de busca, e teste seu conhecimento real."}
+                ? "Cada curso de ProTreinamentos tiene aquí su examen completo y casos prácticos. Lee escenarios reales de campo, investiga afuera con canales recomendados y términos de búsqueda, y valida tu competencia."
+                : "Cada um dos cursos da ProTreinamentos possui sua prova completa e desafios práticos aqui. Leia as histórias e situações reais de campo, pesquise fora se precisar com nossos canais recomendados e termos de busca, e teste seu conhecimento real."}
             </p>
           </div>
           <div className="absolute right-0 bottom-0 translate-x-12 translate-y-12 opacity-10 pointer-events-none">
-            <Trophy className="w-80 h-80 text-blue-400" />
+            <Trophy className="w-80 h-80 text-emerald-400" />
           </div>
         </div>
 
@@ -130,7 +130,7 @@ export default function DesafiosPage() {
                 }}
                 className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition-all cursor-pointer shadow-xs border border-slate-300/70 dark:border-slate-700"
               >
-                <ArrowLeft className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                <ArrowLeft className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                 <span>
                   {locale === "en"
                     ? "Back to All Course Cards"
@@ -150,7 +150,7 @@ export default function DesafiosPage() {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white dark:bg-slate-900 p-5 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
               <div className="space-y-1">
                 <div className="flex items-center gap-2">
-                  <span className="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded bg-blue-600 text-white">
+                  <span className="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded bg-emerald-600 text-white">
                     {selectedTrack.badgeCode}
                   </span>
                   <h2 className="text-xl font-bold text-slate-900 dark:text-slate-100">
@@ -163,7 +163,7 @@ export default function DesafiosPage() {
               </div>
 
               <div className="flex items-center gap-3 self-start sm:self-auto shrink-0">
-                <span className="px-3 py-1 text-xs font-semibold rounded-full bg-orange-500/10 text-orange-600 dark:text-orange-400 border border-orange-500/20">
+                <span className="px-3 py-1 text-xs font-semibold rounded-full bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
                   {selectedTrack.difficulty}
                 </span>
                 <span className="inline-flex items-center gap-1 text-xs text-slate-500 dark:text-slate-400">
@@ -174,13 +174,13 @@ export default function DesafiosPage() {
             </div>
 
             {/* Guia de Estudo: Canais e Pesquisa para este Curso */}
-            <div className="p-5 rounded-2xl bg-gradient-to-r from-blue-900/10 via-slate-900/5 to-blue-900/10 border border-blue-200/80 dark:border-blue-900/50 space-y-4">
+            <div className="p-5 rounded-2xl bg-gradient-to-r from-emerald-900/10 via-slate-900/5 to-emerald-900/10 border border-emerald-200/80 dark:border-emerald-900/50 space-y-4">
               <div className="flex items-center justify-between">
-                <div className="flex items-center gap-2 text-sm font-bold text-blue-950 dark:text-blue-200">
+                <div className="flex items-center gap-2 text-sm font-bold text-emerald-950 dark:text-emerald-200">
                   <PlayCircle className="w-5 h-5 text-red-600" />
                   <span><T>Onde Estudar e Pesquisar para este Tema (Canais & Termos)</T></span>
                 </div>
-                <span className="text-xs text-blue-600 dark:text-blue-400 font-medium">
+                <span className="text-xs text-emerald-600 dark:text-emerald-400 font-medium">
                   {selectedTrack.channels.length} canais indicados
                 </span>
               </div>
@@ -209,9 +209,9 @@ export default function DesafiosPage() {
               </div>
 
               {/* Termos de Busca Recomendados no Google / YouTube */}
-              <div className="pt-2 border-t border-blue-200/50 dark:border-blue-900/40 text-xs text-slate-700 dark:text-slate-300">
+              <div className="pt-2 border-t border-emerald-200/50 dark:border-emerald-900/40 text-xs text-slate-700 dark:text-slate-300">
                 <p className="font-semibold flex items-center gap-1.5 mb-1 text-slate-800 dark:text-slate-200">
-                  <Search className="w-3.5 h-3.5 text-blue-500" />
+                  <Search className="w-3.5 h-3.5 text-emerald-500" />
                   <span><T>Termos exatos para pesquisar no Google / YouTube se tiver dúvidas:</T></span>
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -235,7 +235,7 @@ export default function DesafiosPage() {
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-2.5">
                 <span className="text-xs font-bold text-slate-800 dark:text-slate-200">
                   Progresso das Respostas:{" "}
-                  <strong className="text-blue-600 dark:text-blue-400">
+                  <strong className="text-emerald-600 dark:text-emerald-400">
                     {Object.keys(userAnswers).length} de {selectedTrack.questions.length} Respondidas
                   </strong>
                 </span>
@@ -284,7 +284,7 @@ export default function DesafiosPage() {
                     {/* Cabeçalho da Questão */}
                     <div className="space-y-3">
                       <div className="flex items-center justify-between">
-                        <span className="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 px-2.5 py-1 rounded-md">
+                        <span className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-1 rounded-md">
                           Questão {idx + 1} de {selectedTrack.questions.length}
                         </span>
 
@@ -304,7 +304,7 @@ export default function DesafiosPage() {
                       {q.options.map((opt) => {
                         const isSelected = selectedOptId === opt.id;
                         let optionStyle =
-                          "border-slate-200 dark:border-slate-800 hover:border-blue-400 dark:hover:border-blue-600 bg-white dark:bg-slate-900";
+                          "border-slate-200 dark:border-slate-800 hover:border-emerald-400 dark:hover:border-emerald-600 bg-white dark:bg-slate-900";
 
                         if (submitted) {
                           if (opt.isCorrect) {
@@ -315,7 +315,7 @@ export default function DesafiosPage() {
                             optionStyle = "opacity-60 border-slate-200 dark:border-slate-800";
                           }
                         } else if (isSelected) {
-                          optionStyle = "border-blue-600 bg-blue-50/30 dark:bg-blue-950/20 shadow-xs";
+                          optionStyle = "border-emerald-600 bg-emerald-50/30 dark:bg-emerald-950/20 shadow-xs";
                         }
 
                         return (
@@ -328,7 +328,7 @@ export default function DesafiosPage() {
                               <div
                                 className={`w-5 h-5 rounded-full border flex items-center justify-center shrink-0 mt-0.5 ${
                                   isSelected
-                                    ? "border-blue-600 bg-blue-600 text-white"
+                                    ? "border-emerald-600 bg-emerald-600 text-white"
                                     : "border-slate-300 dark:border-slate-700"
                                 }`}
                               >
@@ -388,7 +388,7 @@ export default function DesafiosPage() {
                   <button
                     disabled={Object.keys(userAnswers).length < selectedTrack.questions.length}
                     onClick={() => setSubmitted(true)}
-                    className="w-full sm:w-auto px-6 py-2.5 rounded-xl font-bold bg-blue-600 hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed text-white shadow-sm transition-all cursor-pointer"
+                    className="w-full sm:w-auto px-6 py-2.5 rounded-xl font-bold bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 disabled:cursor-not-allowed text-white shadow-sm transition-all cursor-pointer"
                   >
                     <T>Ver Resultado & Análise Técnica</T>
                   </button>
@@ -412,7 +412,7 @@ export default function DesafiosPage() {
                         </div>
                         <p className="text-xs text-slate-500 dark:text-slate-400">
                           {passed
-                            ? "Sensacional! Você atingiu o critério de aprovação teórica da RSS3 Treinamentos."
+                            ? "Sensacional! Você atingiu o critério de aprovação teórica da ProTreinamentos."
                             : "Diagnóstico finalizado. Revise os canais recomendados e estude os tópicos para tentar novamente!"}
                         </p>
                       </div>
@@ -428,7 +428,7 @@ export default function DesafiosPage() {
                     </button>
                     <Link
                       href={`/catalogo/${selectedTrack.courseId}`}
-                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-blue-600 hover:bg-blue-700 text-white shadow transition-all cursor-pointer"
+                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white shadow transition-all cursor-pointer"
                     >
                       <GraduationCap className="w-3.5 h-3.5" />
                       <span><T>Ir ao Curso</T></span>
@@ -465,8 +465,8 @@ export default function DesafiosPage() {
                   onClick={() => setSelectedCategory(cat.id)}
                   className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                     selectedCategory === cat.id
-                      ? "bg-blue-600 text-white shadow-xs"
-                      : "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-blue-400"
+                      ? "bg-emerald-600 text-white shadow-xs"
+                      : "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-emerald-400"
                   }`}
                 >
                   {cat.label}
@@ -474,7 +474,7 @@ export default function DesafiosPage() {
               ))}
             </div>
 
-            {/* Grid com Cards no Padrão Oficial FM2S / MBAs da RSS3 */}
+            {/* Grid com Cards no Padrão Oficial FM2S / MBAs da ProTreinamentos */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {filteredTracks.map((track) => (
                 <div key={track.courseId} className="h-full">

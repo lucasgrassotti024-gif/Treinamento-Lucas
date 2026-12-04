@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T } from "@/components/tr";
@@ -108,18 +108,18 @@ export default function HomePage() {
     <div className="flex flex-col flex-1 p-6 sm:p-8 lg:p-10 space-y-10 max-w-7xl mx-auto w-full">
       {/* 1. HERO DO ALUNO: Boas-Vindas & Retomada Imediata */}
       <div className="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-xs relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-full bg-gradient-to-l from-orange-500/10 via-blue-500/5 to-transparent pointer-events-none" />
+        <div className="absolute top-0 right-0 w-96 h-full bg-gradient-to-l from-amber-500/10 via-emerald-500/5 to-transparent pointer-events-none" />
 
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 relative z-10">
           <div className="space-y-2 max-w-2xl">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-50 dark:bg-orange-950/60 border border-orange-200 dark:border-orange-900/60 text-orange-700 dark:text-orange-400 text-xs font-bold">
-              <Sparkles className="w-3.5 h-3.5 text-orange-500" />
-              <span><T>Ambiente Oficial de Capacitação RSS3</T></span>
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 dark:bg-amber-950/60 border border-amber-200 dark:border-amber-900/60 text-amber-700 dark:text-amber-400 text-xs font-bold">
+              <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+              <span><T>Ambiente Oficial de Capacitação ProTreinamentos</T></span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
               {currentUser
                 ? `Bem-vindo de volta, ${currentUser.name.split(" ")[0]}!`
-                : "Plataforma de Treinamentos Técnicos RSS3"}
+                : "Plataforma de Treinamentos Técnicos ProTreinamentos"}
             </h1>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
               {currentUser
@@ -134,7 +134,7 @@ export default function HomePage() {
             {primaryInProgress ? (
               <Link
                 href={`/aprender/${primaryInProgress.course.id}/${primaryInProgress.metrics.resumeLessonId}`}
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-xs sm:text-sm font-bold transition-all shadow-md hover:shadow-orange-500/25 active:scale-95 cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-xs sm:text-sm font-bold transition-all shadow-md hover:shadow-amber-500/25 active:scale-95 cursor-pointer"
               >
                 <PlayCircle className="w-4 h-4" />
                 <span>Continuar {primaryInProgress.course.title[locale].split(" ")[0]}...</span>
@@ -142,7 +142,7 @@ export default function HomePage() {
             ) : (
               <Link
                 href="/catalogo"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-blue-900 hover:bg-blue-800 text-white text-xs sm:text-sm font-bold transition-all shadow-md active:scale-95 cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white text-xs sm:text-sm font-bold transition-all shadow-md active:scale-95 cursor-pointer"
               >
                 <BookOpen className="w-4 h-4" />
                 <span><T>Explorar Cursos</T></span>
@@ -292,8 +292,8 @@ export default function HomePage() {
       <div className="space-y-4 pt-4 border-t">
         <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
           <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-orange-600 dark:text-orange-400">
-              GRADE DE ESPECIALIZAÇÃO RSS3
+            <span className="text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
+              GRADE DE ESPECIALIZAÇÃO ProTreinamentos
             </span>
             <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-1">
               <T>Explorar Treinamentos</T>
@@ -301,7 +301,7 @@ export default function HomePage() {
           </div>
           <Link
             href="/catalogo"
-            className="text-xs sm:text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-orange-500 inline-flex items-center gap-1.5 transition-colors cursor-pointer"
+            className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400 hover:text-amber-500 inline-flex items-center gap-1.5 transition-colors cursor-pointer"
           >
             <span><T>Ir para o Catálogo com Filtros Avançados</T></span>
             <ArrowRight className="w-4 h-4" />

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T } from "@/components/tr";
@@ -70,16 +70,16 @@ export function ResumeLearningBanner({ locale }: ResumeLearningBannerProps) {
     : `/catalogo/${course.id}`;
 
   return (
-    <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-blue-950 via-slate-900 to-slate-900 border border-blue-800/50 p-4 sm:p-5 shadow-sm mb-6">
+    <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-emerald-950 via-slate-900 to-slate-900 border border-emerald-800/50 p-4 sm:p-5 shadow-sm mb-6">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 relative z-10">
         <div className="flex items-center gap-3.5">
-          <div className="w-11 h-11 rounded-xl bg-blue-600/20 border border-blue-500/30 flex items-center justify-center text-blue-400 shrink-0">
-            <PlayCircle className="w-6 h-6 text-orange-400" />
+          <div className="w-11 h-11 rounded-xl bg-emerald-600/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
+            <PlayCircle className="w-6 h-6 text-amber-400" />
           </div>
 
           <div className="space-y-1">
             <div className="flex items-center gap-2">
-              <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-orange-500/20 text-orange-300 border border-orange-500/30 flex items-center gap-1">
+              <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 flex items-center gap-1">
                 <Sparkles className="w-3 h-3" />
                 <T>Continuar de Onde Parou</T>
               </span>
@@ -96,7 +96,7 @@ export function ResumeLearningBanner({ locale }: ResumeLearningBannerProps) {
 
         <Link
           href={targetUrl}
-          className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-xs sm:text-sm font-bold transition-all shadow-md shrink-0 cursor-pointer self-start sm:self-auto group"
+          className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-xs sm:text-sm font-bold transition-all shadow-md shrink-0 cursor-pointer self-start sm:self-auto group"
         >
           <span><T>Retomar Treinamento</T></span>
           <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -106,7 +106,7 @@ export function ResumeLearningBanner({ locale }: ResumeLearningBannerProps) {
       {/* Barra de Progresso Fina no Rodapé do Banner */}
       <div className="absolute bottom-0 left-0 right-0 h-1 bg-slate-800">
         <div
-          className="h-full bg-gradient-to-r from-orange-500 to-blue-500 transition-all duration-300"
+          className="h-full bg-gradient-to-r from-amber-500 to-emerald-500 transition-all duration-300"
           style={{ width: `${metrics.progressPercent}%` }}
         />
       </div>

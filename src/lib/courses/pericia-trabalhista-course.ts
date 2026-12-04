@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const periciaTrabalhistaCourseData: CourseDemonstration = {
   id: "c-pericia-judicial-trabalhista",
@@ -14,8 +14,8 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
     "es": "Capacitación en peritajes laborales: procedimiento judicial, roles del perito y asistente técnico, acreditación en el sistema PJe, equipos de medición ambiental, redacción de dictámenes (NR-15 y NR-16) y muestreo de agentes químicos.",
   },
   longDescription: {
-    "pt-BR": "O curso de Perícia Judicial Trabalhista da RSS3 Treinamentos foi estruturado para capacitar engenheiros de segurança do trabalho, médicos do trabalho, técnicos e assistentes operacionais a atuarem com excelência no âmbito da Justiça do Trabalho e na defesa técnica de contratos industriais críticos. O programa detalha desde os fundamentos processuais do Art. 195 da CLT e Código de Processo Civil (CPC), conduta ética e postura na diligência pericial, credenciamento no Processo Judicial Eletrônico (PJe), tomada de decisão entre compra ou locação de equipamentos de higiene ocupacional calibrados, metodologia de confecção de laudos conclusivos e impugnações técnicas fundamentadas, até a caracterização técnica aprofundada de riscos químicos severos, com ênfase na poeira mineral de sílica livre cristalizada.",
-    "en": "The RSS3 Labor Judicial Expertise course qualifies occupational safety engineers, occupational physicians, and safety technicians to act as court-appointed experts or party-appointed technical assistants. Covers procedural labor law, forensic etiquette during site inspections, PJe court platform management, industrial hygiene instrumentation, drafting comprehensive NR-15/NR-16 technical opinions, and specialized hazard assessment for crystalline silica dust.",
+    "pt-BR": "O curso de Perícia Judicial Trabalhista da ProTreinamentos foi estruturado para capacitar engenheiros de segurança do trabalho, médicos do trabalho, técnicos e assistentes operacionais a atuarem com excelência no âmbito da Justiça do Trabalho e na defesa técnica de contratos industriais críticos. O programa detalha desde os fundamentos processuais do Art. 195 da CLT e Código de Processo Civil (CPC), conduta ética e postura na diligência pericial, credenciamento no Processo Judicial Eletrônico (PJe), tomada de decisão entre compra ou locação de equipamentos de higiene ocupacional calibrados, metodologia de confecção de laudos conclusivos e impugnações técnicas fundamentadas, até a caracterização técnica aprofundada de riscos químicos severos, com ênfase na poeira mineral de sílica livre cristalizada.",
+    "en": "The ProTreinamentos Labor Judicial Expertise course qualifies occupational safety engineers, occupational physicians, and safety technicians to act as court-appointed experts or party-appointed technical assistants. Covers procedural labor law, forensic etiquette during site inspections, PJe court platform management, industrial hygiene instrumentation, drafting comprehensive NR-15/NR-16 technical opinions, and specialized hazard assessment for crystalline silica dust.",
     "es": "Capacitación especializada para peritos y asistentes técnicos en inspecciones laborales. Comprende el marco legal de la CLT, acreditación en PJe, instrumentación de higiene industrial, elaboración de informes periciales y evaluación técnica de sílice cristalina.",
   },
   schoolId: "seguranca-epi",
@@ -37,7 +37,7 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
     "Perito e Assistente Técnico",
   ],
   targetAudience: {
-    "pt-BR": "Engenheiros de segurança do trabalho, médicos do trabalho, técnicos em segurança, advogados trabalhistas, gerentes de contratos industriais e profissionais que desejam atuar como peritos da Justiça do Trabalho ou assistentes técnicos da RSS3.",
+    "pt-BR": "Engenheiros de segurança do trabalho, médicos do trabalho, técnicos em segurança, advogados trabalhistas, gerentes de contratos industriais e profissionais que desejam atuar como peritos da Justiça do Trabalho ou assistentes técnicos da ProTreinamentos.",
     "en": "Safety engineers, occupational physicians, safety technicians, labor attorneys, industrial contract managers, and aspiring forensic technical experts.",
     "es": "Ingenieros de seguridad laboral, médicos del trabajo, técnicos prevencionistas, abogados laborales y peritos judiciales.",
   },
@@ -48,7 +48,7 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
   },
   modulesCount: 3,
   lessonsCount: 7,
-  thumbnailGradient: "from-blue-900 via-indigo-950 to-slate-950",
+  thumbnailGradient: "from-emerald-900 via-indigo-950 to-slate-950",
   coverImage: "/images/courses/pericia.jpg",
   categories: ["nr-regulamentar", "qualidade-processos"],
   badgeCode: "PERICIA-TRAB",
@@ -451,9 +451,9 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
         id: "q-pericia-2",
         order: 2,
         question: {
-          "pt-BR": "Cenário Operacional: Nomeado pelo juízo para atuar em uma perícia sobre adicional de periculosidade por eletricidade e inflamáveis na RSS3, o perito judicial mantém estreita amizade íntima e sociedade comercial em outro empreendimento com o advogado do reclamante. Sob as regras do Código de Processo Civil (CPC, arts. 144 a 148 e art. 467), como o assistente técnico e o departamento jurídico da RSS3 devem proceder?",
-          "en": "Operational Scenario: Appointed by the court to evaluate electrical and flammables hazard pay at RSS3, the court expert maintains a close personal friendship and joint commercial partnership with the claimant's attorney. Under the Civil Procedure Code (CPC arts. 144-148 & 467), how must RSS3 legal and technical assistance proceed?",
-          "es": "Escenario Operativo: Designado por el juez para evaluar peligrosidad por electricidad e inflamables en RSS3, el perito judicial mantiene estrecha amistad íntima y negocios comerciales con el abogado del demandante. Según el CPC (arts. 144 a 148 y 467), ¿cómo debe proceder RSS3?",
+          "pt-BR": "Cenário Operacional: Nomeado pelo juízo para atuar em uma perícia sobre adicional de periculosidade por eletricidade e inflamáveis na ProTreinamentos, o perito judicial mantém estreita amizade íntima e sociedade comercial em outro empreendimento com o advogado do reclamante. Sob as regras do Código de Processo Civil (CPC, arts. 144 a 148 e art. 467), como o assistente técnico e o departamento jurídico da ProTreinamentos devem proceder?",
+          "en": "Operational Scenario: Appointed by the court to evaluate electrical and flammables hazard pay at ProTreinamentos, the court expert maintains a close personal friendship and joint commercial partnership with the claimant's attorney. Under the Civil Procedure Code (CPC arts. 144-148 & 467), how must ProTreinamentos legal and technical assistance proceed?",
+          "es": "Escenario Operativo: Designado por el juez para evaluar peligrosidad por electricidad e inflamables en ProTreinamentos, el perito judicial mantiene estrecha amistad íntima y negocios comerciales con el abogado del demandante. Según el CPC (arts. 144 a 148 y 467), ¿cómo debe proceder ProTreinamentos?",
         },
         options: [
           {
@@ -493,17 +493,17 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Incorreto e criminoso. Caracteriza crime de corrupção ativa (Código Penal, art. 333) e viola gravissimamente o compliance da RSS3.",
+              "pt-BR": "Incorreto e criminoso. Caracteriza crime de corrupção ativa (Código Penal, art. 333) e viola gravissimamente o compliance da ProTreinamentos.",
               "en": "Incorrect and criminal. Constitutes active bribery under statutory penal codes and violates company integrity standards.",
-              "es": "Incorrecto y delictivo. Constituye cohecho activo y viola las directrices de integridad de RSS3.",
+              "es": "Incorrecto y delictivo. Constituye cohecho activo y viola las directrices de integridad de ProTreinamentos.",
             },
           },
           {
             id: "opt-pericia-2-d",
             text: {
-              "pt-BR": "Contratar o perito judicial como funcionário com carteira assinada da RSS3 antes da realização da vistoria.",
-              "en": "Hiring the court expert as an official salaried RSS3 employee before the site inspection takes place.",
-              "es": "Contratar al perito judicial como empleado en nómina de RSS3 antes de la inspección.",
+              "pt-BR": "Contratar o perito judicial como funcionário com carteira assinada da ProTreinamentos antes da realização da vistoria.",
+              "en": "Hiring the court expert as an official salaried ProTreinamentos employee before the site inspection takes place.",
+              "es": "Contratar al perito judicial como empleado en nómina de ProTreinamentos antes de la inspección.",
             },
             isCorrect: false,
             explanation: {
@@ -518,9 +518,9 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
         id: "q-pericia-3",
         order: 3,
         question: {
-          "pt-BR": "Cenário Operacional: No processo trabalhista envolvendo alegação de surdez ocupacional e insalubridade por ruído contínuo em frente de hidrojateamento, o assistente técnico da RSS3 formula os quesitos prévios à diligência. Qual conjunto de formulações de quesitos técnicos é estratégico e pertinente para comprovar a eficácia preventiva da empresa?",
-          "en": "Operational Scenario: In a labor lawsuit alleging occupational hearing loss and noise unhealthiness during hydroblasting, RSS3's technical assistant prepares interrogatories (quesitos). Which set of technical questions is strategically sound and legally pertinent to demonstrate employer prevention?",
-          "es": "Escenario Operativo: En un juicio por pérdida auditiva e insalubridad por ruido en hidrojet, el perito de parte de RSS3 formula los cuestionarios periciales. ¿Qué conjunto de preguntas técnicas es estratégico y pertinente para la defensa de la empresa?",
+          "pt-BR": "Cenário Operacional: No processo trabalhista envolvendo alegação de surdez ocupacional e insalubridade por ruído contínuo em frente de hidrojateamento, o assistente técnico da ProTreinamentos formula os quesitos prévios à diligência. Qual conjunto de formulações de quesitos técnicos é estratégico e pertinente para comprovar a eficácia preventiva da empresa?",
+          "en": "Operational Scenario: In a labor lawsuit alleging occupational hearing loss and noise unhealthiness during hydroblasting, ProTreinamentos's technical assistant prepares interrogatories (quesitos). Which set of technical questions is strategically sound and legally pertinent to demonstrate employer prevention?",
+          "es": "Escenario Operativo: En un juicio por pérdida auditiva e insalubridad por ruido en hidrojet, el perito de parte de ProTreinamentos formula los cuestionarios periciales. ¿Qué conjunto de preguntas técnicas es estratégico y pertinente para la defensa de la empresa?",
         },
         options: [
           {
@@ -786,9 +786,9 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
         id: "q-pericia-7",
         order: 7,
         question: {
-          "pt-BR": "Cenário Operacional: Após a entrega do laudo técnico conclusivo pelo perito do juiz que considerou a atividade insalubre por calor excessivo (NR-15, Anexo 3), o assistente técnico da RSS3 identifica que o perito utilizou um termômetro de mercúrio comum de farmácia em vez do medidor de estresse térmico calibrado com sensor de bulbo úmido natural, bulbo seco e esfera de cobre (IBUTG). Qual peça técnica e procedimento o assistente técnico da RSS3 deve elaborar?",
-          "en": "Operational Scenario: Following the court expert's report finding unhealthiness due to excessive heat (NR-15 Annex 3), RSS3's technical assistant discovers the expert used a drugstore mercury thermometer instead of a calibrated WBGT (IBUTG) heat stress monitor with natural wet-bulb, dry-bulb, and globe sensors. Which technical document and procedure must RSS3's assistant produce?",
-          "es": "Escenario Operativo: Tras el laudo pericial que declaró insalubridad por calor (NR-15 Anexo 3), el perito de parte de RSS3 comprueba que el perito judicial usó un termómetro de farmacia en vez de un medidor calibrado de estrés térmico TGBH/IBUTG. ¿Qué documento técnico y acción debe presentar RSS3?",
+          "pt-BR": "Cenário Operacional: Após a entrega do laudo técnico conclusivo pelo perito do juiz que considerou a atividade insalubre por calor excessivo (NR-15, Anexo 3), o assistente técnico da ProTreinamentos identifica que o perito utilizou um termômetro de mercúrio comum de farmácia em vez do medidor de estresse térmico calibrado com sensor de bulbo úmido natural, bulbo seco e esfera de cobre (IBUTG). Qual peça técnica e procedimento o assistente técnico da ProTreinamentos deve elaborar?",
+          "en": "Operational Scenario: Following the court expert's report finding unhealthiness due to excessive heat (NR-15 Annex 3), ProTreinamentos's technical assistant discovers the expert used a drugstore mercury thermometer instead of a calibrated WBGT (IBUTG) heat stress monitor with natural wet-bulb, dry-bulb, and globe sensors. Which technical document and procedure must ProTreinamentos's assistant produce?",
+          "es": "Escenario Operativo: Tras el laudo pericial que declaró insalubridad por calor (NR-15 Anexo 3), el perito de parte de ProTreinamentos comprueba que el perito judicial usó un termómetro de farmacia en vez de un medidor calibrado de estrés térmico TGBH/IBUTG. ¿Qué documento técnico y acción debe presentar ProTreinamentos?",
         },
         options: [
           {
@@ -853,9 +853,9 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
         id: "q-pericia-8",
         order: 8,
         question: {
-          "pt-BR": "Cenário Operacional: Na perícia médica para averiguação de nexo causal entre uma lesão de coluna lombar (hérnia de disco) de um montador de andaimes e suas atividades laborais na RSS3, qual papel desempenham o Perfil Profissiográfico Previdenciário (PPP), o Laudo Técnico das Condições Ambientais do Trabalho (LTCAT) e o Atestado de Saúde Ocupacional (ASO)?",
-          "en": "Operational Scenario: In a medical forensic inspection evaluating causality between a scaffolder's lumbar disc herniation and his work at RSS3, what evidentiary role do the PPP, LTCAT, and Occupational Medical Clearance (ASO) play?",
-          "es": "Escenario Operativo: En un peritaje médico sobre nexo de causalidad entre una hernia discal de un andamiero y sus labores en RSS3, ¿qué papel probatorio cumplen el PPP, el LTCAT y los exámenes médicos (ASO)?",
+          "pt-BR": "Cenário Operacional: Na perícia médica para averiguação de nexo causal entre uma lesão de coluna lombar (hérnia de disco) de um montador de andaimes e suas atividades laborais na ProTreinamentos, qual papel desempenham o Perfil Profissiográfico Previdenciário (PPP), o Laudo Técnico das Condições Ambientais do Trabalho (LTCAT) e o Atestado de Saúde Ocupacional (ASO)?",
+          "en": "Operational Scenario: In a medical forensic inspection evaluating causality between a scaffolder's lumbar disc herniation and his work at ProTreinamentos, what evidentiary role do the PPP, LTCAT, and Occupational Medical Clearance (ASO) play?",
+          "es": "Escenario Operativo: En un peritaje médico sobre nexo de causalidad entre una hernia discal de un andamiero y sus labores en ProTreinamentos, ¿qué papel probatorio cumplen el PPP, el LTCAT y los exámenes médicos (ASO)?",
         },
         options: [
           {
@@ -881,7 +881,7 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
             },
             isCorrect: true,
             explanation: {
-              "pt-BR": "Correto! O conjunto ASO + AET/LTCAT + PPP comprova o histórico de higidez física do colaborador e as medidas de proteção ergonômica adotadas pela RSS3, fundamentando a defesa contra nexos causais infundados.",
+              "pt-BR": "Correto! O conjunto ASO + AET/LTCAT + PPP comprova o histórico de higidez física do colaborador e as medidas de proteção ergonômica adotadas pela ProTreinamentos, fundamentando a defesa contra nexos causais infundados.",
               "en": "Correct! The ASO + AET/LTCAT + PPP suite provides objective forensic evidence of baseline health and proactive ergonomics, safeguarding against unfounded industrial disease claims.",
               "es": "¡Correcto! Respaldan técnicamente el historial de salud y las medidas ergonómicas de la empresa frente a reclamos de enfermedad laboral.",
             },
@@ -920,9 +920,9 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
         id: "q-pericia-9",
         order: 9,
         question: {
-          "pt-BR": "Cenário Operacional: Em consonância com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018) e as Diretrizes Permanentes da RSS3 (Seção 5), qual é a regra imperativa sobre o tratamento de prontuários clínicos, laudos diagnósticos e dados sensíveis de saúde de colaboradores durante perícias trabalhistas?",
-          "en": "Operational Scenario: In alignment with Brazil's General Data Protection Law (LGPD - Law 13,709/2018) and RSS3 Permanent Guidelines (Section 5), what is the mandatory rule governing medical records, clinical diagnoses, and sensitive health data during labor forensic proceedings?",
-          "es": "Escenario Operativo: Conforme a la Ley General de Protección de Datos (LGPD) y las Directrices Permanentes de RSS3 (Sección 5), ¿cuál es la regla obligatoria sobre el tratamiento de historiales clínicos y datos de salud en peritajes laborales?",
+          "pt-BR": "Cenário Operacional: Em consonância com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018) e as Diretrizes Permanentes da ProTreinamentos (Seção 5), qual é a regra imperativa sobre o tratamento de prontuários clínicos, laudos diagnósticos e dados sensíveis de saúde de colaboradores durante perícias trabalhistas?",
+          "en": "Operational Scenario: In alignment with Brazil's General Data Protection Law (LGPD - Law 13,709/2018) and ProTreinamentos Permanent Guidelines (Section 5), what is the mandatory rule governing medical records, clinical diagnoses, and sensitive health data during labor forensic proceedings?",
+          "es": "Escenario Operativo: Conforme a la Ley General de Protección de Datos (LGPD) y las Directrices Permanentes de ProTreinamentos (Sección 5), ¿cuál es la regla obligatoria sobre el tratamiento de historiales clínicos y datos de salud en peritajes laborales?",
         },
         options: [
           {
@@ -942,13 +942,13 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
           {
             id: "opt-pericia-9-b",
             text: {
-              "pt-BR": "Minimização de dados de saúde: prontuários médicos e diagnósticos clínicos detalhados possuem sigilo profissional médico resguardado pelo CFM e tramitam em segredo de justiça perante o perito médico; no LMS e nos sistemas operacionais da RSS3 é terminantemente proibido armazenar CIDs, laudos clínicos ou digitalizações de ASO, tratando a aptidão ocupacional estritamente como indicador administrativo binário (apto / inapto com validade).",
-              "en": "Health data minimization: medical charts and clinical diagnoses enjoy statutory physician-patient privilege under Federal Medical Council (CFM) rules and must be filed under judicial seal; inside LMS and operational systems of RSS3 it is strictly prohibited to store ICD codes, clinical notes, or ASO scans, handling fitness strictly as a binary administrative indicator (cleared / not cleared with expiration).",
-              "es": "Minimización de datos de salud: historias clínicas y diagnósticos gozan de secreto médico reservado ante el perito judicial en cuaderno confidencial; en la plataforma LMS y sistemas de RSS3 está terminantemente prohibido almacenar códigos CIE, laudos clínicos o escaneos de ASO, tratando la aptitud médica únicamente como indicador administrativo binario (apto / no apto con vigencia).",
+              "pt-BR": "Minimização de dados de saúde: prontuários médicos e diagnósticos clínicos detalhados possuem sigilo profissional médico resguardado pelo CFM e tramitam em segredo de justiça perante o perito médico; no LMS e nos sistemas operacionais da ProTreinamentos é terminantemente proibido armazenar CIDs, laudos clínicos ou digitalizações de ASO, tratando a aptidão ocupacional estritamente como indicador administrativo binário (apto / inapto com validade).",
+              "en": "Health data minimization: medical charts and clinical diagnoses enjoy statutory physician-patient privilege under Federal Medical Council (CFM) rules and must be filed under judicial seal; inside LMS and operational systems of ProTreinamentos it is strictly prohibited to store ICD codes, clinical notes, or ASO scans, handling fitness strictly as a binary administrative indicator (cleared / not cleared with expiration).",
+              "es": "Minimización de datos de salud: historias clínicas y diagnósticos gozan de secreto médico reservado ante el perito judicial en cuaderno confidencial; en la plataforma LMS y sistemas de ProTreinamentos está terminantemente prohibido almacenar códigos CIE, laudos clínicos o escaneos de ASO, tratando la aptitud médica únicamente como indicador administrativo binario (apto / no apto con vigencia).",
             },
             isCorrect: true,
             explanation: {
-              "pt-BR": "Correto! As Diretrizes Permanentes da RSS3 (Seção 5) determinam que dados médicos sensíveis nunca sejam expostos ou armazenados no LMS, preservando a intimidade do colaborador conforme a LGPD e o Código de Ética Médica.",
+              "pt-BR": "Correto! As Diretrizes Permanentes da ProTreinamentos (Seção 5) determinam que dados médicos sensíveis nunca sejam expostos ou armazenados no LMS, preservando a intimidade do colaborador conforme a LGPD e o Código de Ética Médica.",
               "en": "Correct! Section 5 of AGENTS.md mandates strict medical data minimization, ensuring sensitive health diagnostics are never stored in the LMS or exposed openly.",
               "es": "¡Correcto! La Sección 5 de AGENTS.md prohíbe almacenar diagnósticos o códigos CIE en el LMS, preservando la confidencialidad según la LGPD.",
             },
@@ -987,9 +987,9 @@ export const periciaTrabalhistaCourseData: CourseDemonstration = {
         id: "q-pericia-10",
         order: 10,
         question: {
-          "pt-BR": "Diretrizes Permanentes RSS3 e Conformidade Regulatória: Ao concluir com aproveitamento este curso de Perícia Judicial Trabalhista na modalidade EAD na plataforma RSS3 Treinamentos, qual é o alcance e o valor legal do certificado emitido?",
-          "en": "RSS3 Permanent Guidelines & Regulatory Compliance: Upon passing this Labor Judicial Forensic Expertise course on the RSS3 Treinamentos EAD platform, what is the valid legal scope of the issued certificate?",
-          "es": "Directrices Permanentes de RSS3 y Cumplimiento Normativo: Al aprobar este curso de Peritaje Judicial Laboral en modalidad EAD en RSS3 Treinamentos, ¿cuál es el alcance legal del certificado emitido?",
+          "pt-BR": "Diretrizes Permanentes ProTreinamentos e Conformidade Regulatória: Ao concluir com aproveitamento este curso de Perícia Judicial Trabalhista na modalidade EAD na plataforma ProTreinamentos, qual é o alcance e o valor legal do certificado emitido?",
+          "en": "ProTreinamentos Permanent Guidelines & Regulatory Compliance: Upon passing this Labor Judicial Forensic Expertise course on the ProTreinamentos EAD platform, what is the valid legal scope of the issued certificate?",
+          "es": "Directrices Permanentes de ProTreinamentos y Cumplimiento Normativo: Al aprobar este curso de Peritaje Judicial Laboral en modalidad EAD en ProTreinamentos, ¿cuál es el alcance legal del certificado emitido?",
         },
         options: [
           {

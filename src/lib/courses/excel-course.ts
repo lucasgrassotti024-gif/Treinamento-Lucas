@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 /**
  * Base de dados FICTÍCIA oficial da avaliação final de Excel:
@@ -30,13 +30,13 @@ export const excelCourseData: CourseDemonstration = {
     "es": "Excel Corporativo y Productividad Operacional (Office 365)",
   },
   description: {
-    "pt-BR": "Curso prático de Excel voltado à rotina industrial e corporativa da RSS3: estruturação de planilhas de controle, fórmulas essenciais (SOMA, MÉDIA, SE, PROCV/PROCX), formatação condicional, gráficos dinâmicos, tabelas dinâmicas e relatórios de apontamento de frente operacional.",
-    "en": "Practical Excel course for RSS3 industrial and corporate operations: control sheets, core formulas (SUM, AVERAGE, IF, VLOOKUP/XLOOKUP), conditional formatting, charts, pivot tables, and jobsite reporting.",
+    "pt-BR": "Curso prático de Excel voltado à rotina industrial e corporativa da ProTreinamentos: estruturação de planilhas de controle, fórmulas essenciais (SOMA, MÉDIA, SE, PROCV/PROCX), formatação condicional, gráficos dinâmicos, tabelas dinâmicas e relatórios de apontamento de frente operacional.",
+    "en": "Practical Excel course for ProTreinamentos industrial and corporate operations: control sheets, core formulas (SUM, AVERAGE, IF, VLOOKUP/XLOOKUP), conditional formatting, charts, pivot tables, and jobsite reporting.",
     "es": "Curso práctico de Excel aplicado a operaciones industriales: planillas de control, fórmulas esenciales (SUMA, PROMEDIO, SI, BUSCARV/BUSCARX), tablas dinámicas y reportes operacionales.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de Excel Corporativo da RSS3 Treinamentos foi concebido especificamente para capacitar colaboradores de campo e escritório — desde assistentes administrativos, planejadores, técnicos de manutenção, encarregados e líderes de contrato — no domínio ágil e profissional de planilhas eletrônicas no Office 365. O conteúdo avança desde a navegação na interface, atalhos de produtividade e operadores matemáticos, até a construção de fórmulas lógicas avançadas, higienização de bases de dados operacionais, consolidação de dados em tabelas dinâmicas e apresentação executiva de indicadores industriais (produtividade de hidrojato, consumo de tintas, horas trabalhadas e controle de inventário).",
-    "en": "The RSS3 Corporate Excel training is tailored for frontline leaders, maintenance planners, administrative staff, and project managers on Office 365. Covers interface navigation, shortcuts, core math and logical formulas, data hygiene, pivot tables, and industrial performance dashboards.",
+    "pt-BR": "O treinamento de Excel Corporativo da ProTreinamentos foi concebido especificamente para capacitar colaboradores de campo e escritório — desde assistentes administrativos, planejadores, técnicos de manutenção, encarregados e líderes de contrato — no domínio ágil e profissional de planilhas eletrônicas no Office 365. O conteúdo avança desde a navegação na interface, atalhos de produtividade e operadores matemáticos, até a construção de fórmulas lógicas avançadas, higienização de bases de dados operacionais, consolidação de dados em tabelas dinâmicas e apresentação executiva de indicadores industriais (produtividade de hidrojato, consumo de tintas, horas trabalhadas e controle de inventário).",
+    "en": "The ProTreinamentos Corporate Excel training is tailored for frontline leaders, maintenance planners, administrative staff, and project managers on Office 365. Covers interface navigation, shortcuts, core math and logical formulas, data hygiene, pivot tables, and industrial performance dashboards.",
     "es": "Capacitación corporativa en Excel para líderes de planta, planificadores y administrativos en Office 365. Manejo de fórmulas, validación de datos, tablas dinámicas e indicadores industriales.",
   },
   schoolId: "gestao-lideranca",
@@ -58,8 +58,8 @@ export const excelCourseData: CourseDemonstration = {
     "Almoxarife",
   ],
   targetAudience: {
-    "pt-BR": "Colaboradores administrativos, técnicos de campo, planejadores, líderes e supervisores de frente da RSS3 que utilizam planilhas para controle de apontamentos, paradas de fábrica, medição de serviços e gestão de custos.",
-    "en": "RSS3 administrative personnel, site planners, maintenance technicians, and operations leaders handling reporting, shutdown logs, and cost tracking.",
+    "pt-BR": "Colaboradores administrativos, técnicos de campo, planejadores, líderes e supervisores de frente da ProTreinamentos que utilizam planilhas para controle de apontamentos, paradas de fábrica, medição de serviços e gestão de custos.",
+    "en": "ProTreinamentos administrative personnel, site planners, maintenance technicians, and operations leaders handling reporting, shutdown logs, and cost tracking.",
     "es": "Personal administrativo, técnicos de campo y supervisores de obra que gestionan planillas operacionales y control de paradas.",
   },
   prerequisites: {
@@ -406,14 +406,14 @@ export const excelCourseData: CourseDemonstration = {
     questionsCount: 10,
     isAvailable: true,
     availabilityNotice: {
-      "pt-BR": "Avaliação prática de Excel com a planilha de Ordens de Serviço da RSS3. Utilize a tabela fornecida para consultar valores, filtrar e calcular os resultados de cada questão. Nota mínima de 70% para certificação teórica.",
-      "en": "Hands-on Excel assessment using the RSS3 Work Orders spreadsheet. Use the provided table to look up values, filter, and calculate results for each question. 70% passing score for theoretical certification.",
-      "es": "Evaluación práctica de Excel con la planilla de Órdenes de Servicio de RSS3. Utilice la tabla para consultar valores, filtrar y calcular resultados. Nota mínima de 70% para certificación teórica.",
+      "pt-BR": "Avaliação prática de Excel com a planilha de Ordens de Serviço da ProTreinamentos. Utilize a tabela fornecida para consultar valores, filtrar e calcular os resultados de cada questão. Nota mínima de 70% para certificação teórica.",
+      "en": "Hands-on Excel assessment using the ProTreinamentos Work Orders spreadsheet. Use the provided table to look up values, filter, and calculate results for each question. 70% passing score for theoretical certification.",
+      "es": "Evaluación práctica de Excel con la planilla de Órdenes de Servicio de ProTreinamentos. Utilice la tabla para consultar valores, filtrar y calcular resultados. Nota mínima de 70% para certificación teórica.",
     },
     title: {
-      "pt-BR": "Avaliação Prática — Excel Corporativo RSS3",
-      "en": "Hands-on Assessment — RSS3 Corporate Excel",
-      "es": "Evaluación Práctica — Excel Corporativo RSS3",
+      "pt-BR": "Avaliação Prática — Excel Corporativo ProTreinamentos",
+      "en": "Hands-on Assessment — ProTreinamentos Corporate Excel",
+      "es": "Evaluación Práctica — Excel Corporativo ProTreinamentos",
     },
     description: {
       "pt-BR": "Cenário prático da parada de manutenção: utilize a tabela de Ordens de Serviço (A1:F14) para responder a questões sobre fórmulas condicionais (SOMASES, MÉDIASES), buscas com PROCV e PROCX, referências mistas, tabelas dinâmicas, filtros com SUBTOTAL e contagem de dias úteis.",

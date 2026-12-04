@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T, translateUi } from "@/components/tr";
@@ -68,9 +68,9 @@ function CourseRow({ categoryDef, courses, favorites, locale }: CourseRowProps) 
           <span
             className={`w-2.5 h-6 rounded-full shrink-0 ${
               categoryDef.id === "nr-regulamentar"
-                ? "bg-blue-600"
+                ? "bg-emerald-600"
                 : categoryDef.id === "conhecimento-operacional"
-                ? "bg-orange-500"
+                ? "bg-amber-500"
                 : categoryDef.id === "gestao-produtividade"
                 ? "bg-emerald-500"
                 : "bg-amber-500"
@@ -126,7 +126,7 @@ function CourseRow({ categoryDef, courses, favorites, locale }: CourseRowProps) 
   );
 }
 
-// Card no Padrão Oficial FM2S / MBAs da RSS3
+// Card no Padrão Oficial FM2S / MBAs da ProTreinamentos
 interface CompactCardProps {
   course: CourseDemonstration;
   isFav: boolean;
@@ -199,9 +199,9 @@ export default function CatalogPage() {
     <div className="flex-1 py-8 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full space-y-8">
       {/* Cabeçalho */}
       <div className="space-y-1.5">
-        <div className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded bg-blue-100 dark:bg-blue-950/60 text-blue-900 dark:text-blue-300 text-xs font-bold">
-          <ShieldCheck className="w-3.5 h-3.5 text-orange-500" />
-          <span><T>Vitrine Corporativa • RSS3 Soluções Industriais</T></span>
+        <div className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950/60 text-emerald-900 dark:text-emerald-300 text-xs font-bold">
+          <ShieldCheck className="w-3.5 h-3.5 text-amber-500" />
+          <span><T>Vitrine Corporativa • ProTreinamentos Soluções Industriais</T></span>
         </div>
         <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
           {t.catalog.title}
@@ -242,7 +242,7 @@ export default function CatalogPage() {
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder={translateUi("Buscar por nome ou sigla (ex: NR-10)...", locale)}
-            className="w-full pl-9 pr-3 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:outline-hidden focus:ring-2 focus:ring-blue-500"
+            className="w-full pl-9 pr-3 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:outline-hidden focus:ring-2 focus:ring-emerald-500"
           />
           {searchTerm && (
             <button
@@ -292,7 +292,7 @@ export default function CatalogPage() {
                   setSelectedTypeFilter("all");
                   setSearchTerm("");
                 }}
-                className="text-xs font-semibold text-orange-600 dark:text-orange-400 hover:underline flex items-center gap-1 cursor-pointer"
+                className="text-xs font-semibold text-amber-600 dark:text-amber-400 hover:underline flex items-center gap-1 cursor-pointer"
               >
                 <RotateCcw className="w-3 h-3" />
                 <span><T>Restaurar todas as fileiras</T></span>
@@ -322,7 +322,7 @@ export default function CatalogPage() {
                   setSelectedTypeFilter("all");
                   setSearchTerm("");
                 }}
-                className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline"
+                className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline"
               >
                 <T>Limpar busca e filtros</T>
               </button>

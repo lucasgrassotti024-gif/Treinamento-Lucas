@@ -1,4 +1,4 @@
-import {
+﻿import {
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
   updateProfile,
@@ -23,7 +23,7 @@ export function mapFirebaseUserToDemonstration(
   fbUser: FirebaseUser,
   extra?: { name?: string; operationalBase?: string; department?: string }
 ): UserDemonstration {
-  const displayName = extra?.name?.trim() || fbUser.displayName || fbUser.email?.split("@")[0] || "Colaborador RSS3";
+  const displayName = extra?.name?.trim() || fbUser.displayName || fbUser.email?.split("@")[0] || "Colaborador ProTreinamentos";
   return {
     id: fbUser.uid,
     name: displayName,

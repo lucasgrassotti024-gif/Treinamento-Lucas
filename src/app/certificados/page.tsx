@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T, translateUi } from "@/components/tr";
@@ -47,13 +47,13 @@ export default function CertificadosPage() {
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col">
       {/* Header Visual da Galeria */}
-      <section className="bg-gradient-to-b from-blue-900 via-blue-950 to-slate-950 text-white py-12 sm:py-16 px-4 sm:px-6 relative overflow-hidden border-b border-blue-900/60">
+      <section className="bg-gradient-to-b from-emerald-900 via-emerald-950 to-slate-950 text-white py-12 sm:py-16 px-4 sm:px-6 relative overflow-hidden border-b border-emerald-900/60">
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px] pointer-events-none" />
 
         <div className="max-w-7xl mx-auto relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-3 max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-800/60 border border-blue-700/60 text-blue-200 text-xs font-semibold backdrop-blur-xs">
-              <Award className="w-4 h-4 text-orange-400" />
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-800/60 border border-emerald-700/60 text-emerald-200 text-xs font-semibold backdrop-blur-xs">
+              <Award className="w-4 h-4 text-amber-400" />
               <span><T>Conquistas e Habilitações Teóricas</T></span>
             </div>
 
@@ -61,8 +61,8 @@ export default function CertificadosPage() {
               <T>Galeria de Certificados</T>
             </h1>
 
-            <p className="text-sm sm:text-base text-blue-200/90 leading-relaxed">
-              Consulte, visualize e imprima seus certificados de conclusão emitidos pela <strong>RSS3 Treinamentos</strong> com autenticação canônica auditável.
+            <p className="text-sm sm:text-base text-emerald-200/90 leading-relaxed">
+              Consulte, visualize e imprima seus certificados de conclusão emitidos pela <strong>ProTreinamentos</strong> com autenticação canônica auditável.
             </p>
           </div>
 
@@ -97,7 +97,7 @@ export default function CertificadosPage() {
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder={translateUi("Buscar por curso, código ou nome...", locale)}
-              className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 transition-shadow"
+              className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600 transition-shadow"
             />
           </div>
 
@@ -112,10 +112,10 @@ export default function CertificadosPage() {
             {filteredCerts.map((cert) => (
               <div
                 key={cert.id}
-                className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col overflow-hidden group hover:border-blue-500/50"
+                className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col overflow-hidden group hover:border-emerald-500/50"
               >
                 {/* Faixa decorativa superior */}
-                <div className="h-2.5 bg-gradient-to-r from-blue-900 via-blue-600 to-orange-500" />
+                <div className="h-2.5 bg-gradient-to-r from-emerald-900 via-emerald-600 to-amber-500" />
 
                 <div className="p-6 flex-1 flex flex-col justify-between space-y-5">
                   <div className="space-y-3">
@@ -128,7 +128,7 @@ export default function CertificadosPage() {
                       </span>
                     </div>
 
-                    <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors line-clamp-2">
+                    <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors line-clamp-2">
                       {cert.courseTitle["pt-BR"]}
                     </h3>
 
@@ -144,7 +144,7 @@ export default function CertificadosPage() {
 
                     <div className="flex items-center justify-between text-xs text-slate-500 pt-1">
                       <span className="flex items-center gap-1">
-                        <Clock className="w-3.5 h-3.5 text-orange-500" />
+                        <Clock className="w-3.5 h-3.5 text-amber-500" />
                         {cert.workloadHours} horas
                       </span>
                       <span className="flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-semibold">
@@ -159,7 +159,7 @@ export default function CertificadosPage() {
                     <button
                       type="button"
                       onClick={() => setSelectedCert(cert)}
-                      className="flex-1 py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-xs cursor-pointer"
+                      className="flex-1 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-xs cursor-pointer"
                     >
                       <Award className="w-3.5 h-3.5" />
                       <span><T>Visualizar / PDF</T></span>
@@ -180,7 +180,7 @@ export default function CertificadosPage() {
         ) : (
           /* Estado Vazio */
           <div className="p-12 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center space-y-4 max-w-lg mx-auto shadow-xs">
-            <div className="w-16 h-16 rounded-2xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center mx-auto">
+            <div className="w-16 h-16 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto">
               <GraduationCap className="w-8 h-8" />
             </div>
 
@@ -198,7 +198,7 @@ export default function CertificadosPage() {
             <div className="pt-2">
               <Link
                 href="/catalogo"
-                className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold transition-colors shadow-sm"
+                className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition-colors shadow-sm"
               >
                 <span><T>Ver Cursos Disponíveis</T></span>
                 <ArrowRight className="w-4 h-4" />

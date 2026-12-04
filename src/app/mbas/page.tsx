@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { T } from "@/components/tr";
 import React from "react";
@@ -27,7 +27,7 @@ export default function MbasPage() {
       {/* Header Estilo FM2S */}
       <div className="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-6 lg:px-10 py-8">
         <div className="max-w-7xl mx-auto">
-          <div className="flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-blue-600 dark:text-blue-400 mb-2">
+          <div className="flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-emerald-600 dark:text-emerald-400 mb-2">
             <GraduationCap className="w-4 h-4" />
             <span><T>Formação Executiva & Técnica Avançada</T></span>
           </div>
@@ -78,7 +78,7 @@ export default function MbasPage() {
                   <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900 to-slate-800 opacity-95" />
 
                   {/* Detalhes de Background Sutil */}
-                  <div className="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-blue-500/10 blur-xl pointer-events-none" />
+                  <div className="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-emerald-500/10 blur-xl pointer-events-none" />
 
                   {/* Conteúdo do Banner */}
                   <div className="relative z-10 w-full pl-3 flex flex-col justify-between h-full">
@@ -108,8 +108,8 @@ export default function MbasPage() {
                         <BookOpen className="w-3.5 h-3.5" />
                         {mba.courses.length} Cursos Integrados
                       </span>
-                      <span className="text-orange-400 font-bold tracking-wider">
-                        RSS3 TREINAMENTOS
+                      <span className="text-amber-400 font-bold tracking-wider">
+                        ProTreinamentos
                       </span>
                     </div>
                   </div>
@@ -147,7 +147,7 @@ export default function MbasPage() {
                     <div className="mt-5 text-center">
                       <Link
                         href={`/mbas/${mba.id}`}
-                        className="inline-flex items-center justify-center font-bold text-sm text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors py-2 px-6 rounded-lg hover:bg-blue-50 dark:hover:bg-blue-950/40"
+                        className="inline-flex items-center justify-center font-bold text-sm text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors py-2 px-6 rounded-lg hover:bg-emerald-50 dark:hover:bg-emerald-950/40"
                       >
                         <T>Acessar</T>
                       </Link>

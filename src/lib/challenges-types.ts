@@ -1,4 +1,4 @@
-export interface RecommendedChannel {
+﻿export interface RecommendedChannel {
   name: string;
   url: string;
   description: {
@@ -50,7 +50,7 @@ export interface ChallengeQuestion {
       es: string;
     };
   }[];
-  // Vínculo direto com o curso correspondente na RSS3 Treinamentos
+  // Vínculo direto com o curso correspondente na ProTreinamentos
   relatedCourse: {
     courseId: string;
     courseName: {

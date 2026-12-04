@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T } from "@/components/tr";
@@ -47,15 +47,15 @@ export function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         {/* Marca Oficial */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="w-10 h-10 rounded-lg bg-blue-900 dark:bg-blue-600 flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition-transform">
-            <GraduationCap className="w-6 h-6 text-orange-400" />
+          <div className="w-10 h-10 rounded-lg bg-emerald-900 dark:bg-emerald-600 flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition-transform">
+            <GraduationCap className="w-6 h-6 text-amber-400" />
           </div>
           <div className="flex flex-col">
             <div className="flex items-center gap-1.5">
-              <span className="font-extrabold text-lg tracking-tight text-blue-950 dark:text-white">
-                RSS3
+              <span className="font-extrabold text-lg tracking-tight text-emerald-950 dark:text-white">
+                ProTreinamentos
               </span>
-              <span className="font-medium text-lg tracking-tight text-orange-600 dark:text-orange-400">
+              <span className="font-medium text-lg tracking-tight text-amber-600 dark:text-amber-400">
                 <T>Treinamentos</T>
               </span>
             </div>
@@ -75,7 +75,7 @@ export function Header() {
                 href={link.href}
                 className={`px-3.5 py-2 rounded-md text-sm font-medium transition-colors ${
                   isActive
-                    ? "text-blue-900 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/50 font-semibold"
+                    ? "text-emerald-900 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/50 font-semibold"
                     : "text-muted-foreground hover:text-foreground hover:bg-secondary"
                 }`}
               >
@@ -121,9 +121,9 @@ export function Header() {
             <div className="flex items-center gap-1.5">
               <Link
                 href="/dashboard"
-                className="flex items-center gap-2 p-1.5 sm:px-3 sm:py-1.5 rounded-md border border-blue-200 dark:border-blue-900/60 bg-blue-50/50 dark:bg-blue-950/30 hover:bg-blue-100/50 dark:hover:bg-blue-900/40 transition-colors"
+                className="flex items-center gap-2 p-1.5 sm:px-3 sm:py-1.5 rounded-md border border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/50 dark:bg-emerald-950/30 hover:bg-emerald-100/50 dark:hover:bg-emerald-900/40 transition-colors"
               >
-                <div className="w-7 h-7 rounded-full bg-blue-900 dark:bg-blue-600 text-white flex items-center justify-center font-bold text-xs">
+                <div className="w-7 h-7 rounded-full bg-emerald-900 dark:bg-emerald-600 text-white flex items-center justify-center font-bold text-xs">
                   {currentUser.name.charAt(0)}
                 </div>
                 <div className="hidden sm:flex flex-col text-left">
@@ -147,7 +147,7 @@ export function Header() {
           ) : (
             <Link
               href="/login"
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-blue-900 dark:bg-blue-600 text-white text-xs font-semibold hover:bg-blue-800 transition-colors shadow-xs"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-emerald-900 dark:bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-800 transition-colors shadow-xs"
             >
               <User className="w-3.5 h-3.5" />
               <span>{t.nav.login}</span>
@@ -184,7 +184,7 @@ export function Header() {
                 <Link
                   href="/dashboard"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="flex items-center justify-center gap-2 w-full py-2 rounded-md bg-blue-900 dark:bg-blue-600 text-white text-sm font-semibold"
+                  className="flex items-center justify-center gap-2 w-full py-2 rounded-md bg-emerald-900 dark:bg-emerald-600 text-white text-sm font-semibold"
                 >
                   <User className="w-4 h-4" />
                   <span>{currentUser.name} (Painel)</span>
@@ -204,7 +204,7 @@ export function Header() {
               <Link
                 href="/login"
                 onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center justify-center gap-2 w-full py-2 rounded-md bg-blue-900 dark:bg-blue-600 text-white text-sm font-semibold"
+                className="flex items-center justify-center gap-2 w-full py-2 rounded-md bg-emerald-900 dark:bg-emerald-600 text-white text-sm font-semibold"
               >
                 <User className="w-4 h-4" />
                 <span>{t.nav.login}</span>

@@ -131,7 +131,7 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
       <div>
         <Link
           href="/catalogo"
-          className="inline-flex items-center gap-2 text-xs font-semibold text-blue-900 dark:text-blue-400 hover:text-orange-500 transition-colors"
+          className="inline-flex items-center gap-2 text-xs font-semibold text-emerald-900 dark:text-emerald-400 hover:text-amber-500 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>{t.courseDetails.backToCatalog}</span>
@@ -176,11 +176,11 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
 
         <div className="p-6 sm:p-8 space-y-6">
           <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
-            <span className="px-2.5 py-1 rounded-md bg-blue-900 text-white font-bold uppercase tracking-wider text-[11px]">
+            <span className="px-2.5 py-1 rounded-md bg-emerald-900 text-white font-bold uppercase tracking-wider text-[11px]">
               {course.schoolName[locale]}
             </span>
             {course.isMandatory ? (
-              <span className="px-2.5 py-1 rounded-md bg-orange-100 dark:bg-orange-950/60 text-orange-700 dark:text-orange-300 font-bold">
+              <span className="px-2.5 py-1 rounded-md bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 font-bold">
                 {t.courseDetails.mandatoryBadge}
               </span>
             ) : (
@@ -209,7 +209,7 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
           <div className="space-y-1">
             <span className="text-muted-foreground font-medium block">{t.courseDetails.workload}</span>
             <div className="flex items-center gap-1.5 font-bold text-foreground text-sm">
-              <Clock className="w-4 h-4 text-orange-500" />
+              <Clock className="w-4 h-4 text-amber-500" />
               <span>{course.workloadHours} {t.common.hours}</span>
             </div>
           </div>
@@ -217,7 +217,7 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
           <div className="space-y-1">
             <span className="text-muted-foreground font-medium block">{t.courseDetails.level}</span>
             <div className="flex items-center gap-1.5 font-bold text-foreground text-sm">
-              <Layers className="w-4 h-4 text-blue-500" />
+              <Layers className="w-4 h-4 text-emerald-500" />
               <span>{t.common.levels[course.level]}</span>
             </div>
           </div>
@@ -248,7 +248,7 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
               return targetLessonId ? (
                 <Link
                   href={`/aprender/${courseId}/${targetLessonId}`}
-                  className="px-6 py-3 rounded-xl bg-blue-900 hover:bg-blue-800 text-white font-bold text-xs transition-colors shadow-sm flex items-center justify-center gap-2 cursor-pointer"
+                  className="px-6 py-3 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-xs transition-colors shadow-sm flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <PlayCircle className="w-4 h-4" />
                   <span>{metrics.completedCount > 0 ? "Continuar Treinamento" : "Iniciar Treinamento"}</span>
@@ -272,7 +272,7 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
               className={`px-4 py-3 rounded-xl text-xs font-bold transition-all flex items-center gap-2 border cursor-pointer ${
                 isSavedOffline
                   ? "bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-800 hover:bg-rose-50 hover:text-rose-600 hover:border-rose-300"
-                  : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:bg-blue-50 dark:hover:bg-blue-950/40 hover:text-blue-600"
+                  : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 hover:text-emerald-600"
               }`}
               title={isSavedOffline ? "Clique para remover da memória offline" : "Salvar todo o conteúdo deste curso para leitura sem internet"}
             >
@@ -281,7 +281,7 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
               ) : isSavedOffline ? (
                 <Check className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
               ) : (
-                <DownloadCloud className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                <DownloadCloud className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
               )}
               <span>{isSavedOffline ? "Disponível Offline" : "Salvar Offline"}</span>
             </button>
@@ -290,17 +290,17 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
             <button
               type="button"
               onClick={() => setFieldGuideOpen(true)}
-              className="px-4 py-3 rounded-xl bg-orange-50 dark:bg-orange-950/40 text-orange-700 dark:text-orange-300 border border-orange-200 dark:border-orange-800 hover:bg-orange-100 dark:hover:bg-orange-900/60 text-xs font-bold transition-colors flex items-center gap-2 cursor-pointer shadow-2xs"
+              className="px-4 py-3 rounded-xl bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800 hover:bg-amber-100 dark:hover:bg-amber-900/60 text-xs font-bold transition-colors flex items-center gap-2 cursor-pointer shadow-2xs"
               title="Visualizar e exportar o Procedimento Operacional / Guia de Bolso formatado para campo em PDF"
             >
-              <FileDown className="w-4 h-4 text-orange-600" />
+              <FileDown className="w-4 h-4 text-amber-600" />
               <span><T>Guia de Campo (POP / PDF)</T></span>
             </button>
           </div>
 
           <div className="flex flex-col sm:items-end text-xs text-muted-foreground">
             <span>{t.courseDetails.inProgressWarning}</span>
-            <span className="font-semibold text-blue-900 dark:text-blue-400">
+            <span className="font-semibold text-emerald-900 dark:text-emerald-400">
               {metrics.completedCount} / {metrics.totalLessons} {t.common.lessons} ({metrics.progressPercent}%)
             </span>
           </div>
@@ -313,7 +313,7 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
         {course.learningObjectives && (
           <div className="p-6 rounded-2xl border border-border bg-card space-y-4">
             <h3 className="font-bold text-base text-foreground flex items-center gap-2">
-              <Sparkles className="w-4 h-4 text-orange-500" />
+              <Sparkles className="w-4 h-4 text-amber-500" />
               <span>{t.courseDetails.learningObjectives}</span>
             </h3>
             <ul className="space-y-2.5 text-xs text-muted-foreground">
@@ -374,14 +374,14 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
           <div className="flex items-center gap-2">
             <button
               onClick={handleExpandAll}
-              className="text-xs font-semibold text-blue-900 dark:text-blue-400 hover:underline"
+              className="text-xs font-semibold text-emerald-900 dark:text-emerald-400 hover:underline"
             >
               {t.courseDetails.expandAll}
             </button>
             <span className="text-muted-foreground">•</span>
             <button
               onClick={handleCollapseAll}
-              className="text-xs font-semibold text-blue-900 dark:text-blue-400 hover:underline"
+              className="text-xs font-semibold text-emerald-900 dark:text-emerald-400 hover:underline"
             >
               {t.courseDetails.collapseAll}
             </button>
@@ -401,7 +401,7 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
                   <button
                     onClick={() => toggleModule(module.id)}
                     aria-expanded={isOpen}
-                    className="w-full p-4 text-left flex items-center justify-between hover:bg-secondary/40 transition-colors focus:outline-hidden focus:ring-2 focus:ring-blue-500"
+                    className="w-full p-4 text-left flex items-center justify-between hover:bg-secondary/40 transition-colors focus:outline-hidden focus:ring-2 focus:ring-emerald-500"
                   >
                     <div className="space-y-1">
                       <div className="flex items-center gap-2">
@@ -472,15 +472,15 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
                             className="p-3.5 sm:px-6 flex items-center justify-between gap-3 text-xs hover:bg-secondary/20 transition-colors group"
                           >
                             <div className="flex items-center gap-3">
-                              <div className="w-7 h-7 rounded-md bg-secondary group-hover:bg-blue-100 dark:group-hover:bg-blue-950 flex items-center justify-center text-muted-foreground group-hover:text-blue-600 transition-colors shrink-0">
+                              <div className="w-7 h-7 rounded-md bg-secondary group-hover:bg-emerald-100 dark:group-hover:bg-emerald-950 flex items-center justify-center text-muted-foreground group-hover:text-emerald-600 transition-colors shrink-0">
                                 {isDone ? (
                                   <CheckCircle2 className="w-4 h-4 text-emerald-600" />
                                 ) : (
-                                  <Icon className="w-3.5 h-3.5 text-blue-900 dark:text-blue-400" />
+                                  <Icon className="w-3.5 h-3.5 text-emerald-900 dark:text-emerald-400" />
                                 )}
                               </div>
                               <div>
-                                <span className="font-medium text-foreground group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors block">
+                                <span className="font-medium text-foreground group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors block">
                                   {lesson.title[locale]}
                                 </span>
                                 <span className="text-[10px] text-muted-foreground flex items-center gap-1.5">
@@ -510,18 +510,18 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
 
             {/* Avaliação Final Integrada (Prova do Curso) */}
             {course.finalAssessment && (
-              <div className="rounded-xl border-2 border-dashed border-blue-300 dark:border-blue-900/60 bg-blue-50/30 dark:bg-blue-950/20 overflow-hidden shadow-xs">
+              <div className="rounded-xl border-2 border-dashed border-emerald-300 dark:border-emerald-900/60 bg-emerald-50/30 dark:bg-emerald-950/20 overflow-hidden shadow-xs">
                 <div className="p-4 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div className="flex items-start gap-3.5">
-                    <div className="w-9 h-9 rounded-xl bg-blue-900 dark:bg-blue-600 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
-                      <Award className="w-5 h-5 text-orange-400" />
+                    <div className="w-9 h-9 rounded-xl bg-emerald-900 dark:bg-emerald-600 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
+                      <Award className="w-5 h-5 text-amber-400" />
                     </div>
                     <div>
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="text-xs font-bold text-foreground">
                           {course.finalAssessment.title[locale]}
                         </span>
-                        <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-800 dark:text-blue-300">
+                        <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300">
                           {t.learning.finalExamBadge}
                         </span>
                         <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-400">
@@ -545,9 +545,9 @@ export default function CourseDetailsClient({ courseId }: { courseId: string }) 
                     {course.finalAssessment.isAvailable && course.finalAssessment.questions && course.finalAssessment.questions.length > 0 ? (
                       <Link
                         href={`/aprender/${course.id}/prova`}
-                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition-colors shadow-xs"
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-xs"
                       >
-                        <Award className="w-4 h-4 text-orange-300" />
+                        <Award className="w-4 h-4 text-amber-300" />
                         <span><T>Fazer Avaliação</T></span>
                       </Link>
                     ) : (

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T } from "@/components/tr";
@@ -46,7 +46,7 @@ export default function FieldGuideModal({
       <div className="fixed top-4 right-4 z-50 flex items-center gap-2 print:hidden">
         <button
           onClick={handlePrint}
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold shadow-lg transition-colors cursor-pointer"
+          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold shadow-lg transition-colors cursor-pointer"
         >
           <Printer className="w-4 h-4" />
           <span><T>Salvar Guia em PDF / Imprimir</T></span>
@@ -66,31 +66,31 @@ export default function FieldGuideModal({
         className="w-full max-w-4xl bg-white text-slate-900 rounded-3xl border border-slate-200 shadow-2xl overflow-hidden my-auto print:border-none print:shadow-none print:max-w-none print:w-full print:rounded-none print:my-0"
       >
         {/* Faixa Superior Institucional */}
-        <div className="h-3 bg-gradient-to-r from-blue-900 via-blue-600 to-orange-500 print:h-2" />
+        <div className="h-3 bg-gradient-to-r from-emerald-900 via-emerald-600 to-amber-500 print:h-2" />
 
         <div className="p-6 sm:p-10 space-y-8">
           {/* Cabeçalho do Procedimento Operacional / Guia de Campo */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b-2 border-slate-900 gap-4">
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-xl bg-blue-900 text-white flex items-center justify-center font-black text-xl shrink-0 print:border print:border-slate-800">
-                RSS3
+              <div className="w-12 h-12 rounded-xl bg-emerald-900 text-white flex items-center justify-center font-black text-xl shrink-0 print:border print:border-slate-800">
+                ProTreinamentos
               </div>
               <div>
-                <span className="text-[10px] font-extrabold uppercase tracking-widest text-orange-600">
+                <span className="text-[10px] font-extrabold uppercase tracking-widest text-amber-600">
                   GUIA TÉCNICO OPERACIONAL DE CAMPO • POP DE SEGURANÇA
                 </span>
                 <h1 className="text-xl sm:text-2xl font-black text-slate-900 leading-tight">
                   {title}
                 </h1>
                 <p className="text-xs text-slate-600 font-medium">
-                  <T>RSS3 Soluções Industriais LTDA. • Operações Industriais Críticas</T>
+                  <T>ProTreinamentos Soluções Industriais • Operações Industriais Críticas</T>
                 </p>
               </div>
             </div>
 
             <div className="text-left sm:text-right shrink-0 bg-slate-50 print:bg-transparent p-3 rounded-xl border border-slate-200 print:border-none text-2xs space-y-1">
               <div>
-                Código: <strong className="font-mono text-slate-900">{course.badgeCode || "RSS3-POP"}</strong>
+                Código: <strong className="font-mono text-slate-900">{course.badgeCode || "CERT-POP"}</strong>
               </div>
               <div>
                 Carga Teórica: <strong>{course.workloadHours}h</strong>
@@ -118,8 +118,8 @@ export default function FieldGuideModal({
 
           {/* Ementa e Conteúdo Técnico das Aulas */}
           <div className="space-y-6">
-            <h2 className="text-base font-extrabold text-blue-950 uppercase tracking-wider flex items-center gap-2 border-b pb-2">
-              <BookOpen className="w-4 h-4 text-orange-500" />
+            <h2 className="text-base font-extrabold text-emerald-950 uppercase tracking-wider flex items-center gap-2 border-b pb-2">
+              <BookOpen className="w-4 h-4 text-amber-500" />
               <span><T>Módulos Técnicos e Diretrizes Práticas</T></span>
             </h2>
 
@@ -225,12 +225,12 @@ export default function FieldGuideModal({
           <div className="pt-6 border-t-2 border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-2xs text-slate-500">
             <div>
               <p className="font-bold text-slate-800">
-                <T>RSS3 Treinamentos • Sistema Integrado de Gestão e Segurança</T>
+                <T>ProTreinamentos • Sistema Integrado de Gestão e Segurança</T>
               </p>
               <p><T>Documento técnico liberado para consulta off-line e treinamento em frente de serviço.</T></p>
             </div>
             <div className="text-right font-mono font-bold text-slate-800 shrink-0">
-              REV. 2026-CMPC-RSS3
+              REV. 2026-CMPC-ProTreinamentos
             </div>
           </div>
         </div>

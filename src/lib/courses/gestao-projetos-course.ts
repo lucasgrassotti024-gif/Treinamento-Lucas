@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const gestaoProjetosCourseData: CourseDemonstration = {
   id: "c-gestao-de-projetos",
@@ -9,12 +9,12 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
     "es": "Gestión de Proyectos Industriales y Paradas de Planta",
   },
   description: {
-    "pt-BR": "Curso prático e estratégico de gerenciamento de projetos aplicado à realidade industrial e prestação de serviços da RSS3: ciclo de vida do projeto, Termo de Abertura (TAP), Estrutura Analítica do Projeto (EAP/WBS), cronograma físico-financeiro, matriz de riscos operacionais, mobilização de frentes de trabalho, gestão de mudanças de escopo e consolidação de lições aprendidas em paradas de fábrica.",
-    "en": "Comprehensive industrial project management course for RSS3 operations: project lifecycle, Project Charter (TAP), Work Breakdown Structure (WBS), schedules, risk matrices, shutdown mobilization, scope change management, and lessons learned.",
+    "pt-BR": "Curso prático e estratégico de gerenciamento de projetos aplicado à realidade industrial e prestação de serviços da ProTreinamentos: ciclo de vida do projeto, Termo de Abertura (TAP), Estrutura Analítica do Projeto (EAP/WBS), cronograma físico-financeiro, matriz de riscos operacionais, mobilização de frentes de trabalho, gestão de mudanças de escopo e consolidação de lições aprendidas em paradas de fábrica.",
+    "en": "Comprehensive industrial project management course for ProTreinamentos operations: project lifecycle, Project Charter (TAP), Work Breakdown Structure (WBS), schedules, risk matrices, shutdown mobilization, scope change management, and lessons learned.",
     "es": "Curso integral de gestión de proyectos industriales: ciclo de vida, Acta de Constitución (TAP), EDT/WBS, cronograma, riesgos operacionales, control de cambios y lecciones aprendidas.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de Gestão de Projetos Industriais & Paradas de Manutenção da RSS3 Treinamentos foi desenvolvido para capacitar gestores de contrato, engenheiros de planejamento, supervisores de frente e encarregados técnicos na condução estruturada de intervenções industriais de alta criticidade. Desde a iniciação formal e alinhamento de premissas com o cliente, passando pela decomposição do escopo em entregáveis tangíveis (EAP), definição de caminho crítico, alocação de recursos e orçamentos, até a comunicação transparente em campo, mitigação preditiva de riscos de segurança e atrasos, controle rígido de pleitos/mudanças e fechamento formal com aceite técnico e lições aprendidas.",
+    "pt-BR": "O treinamento de Gestão de Projetos Industriais & Paradas de Manutenção da ProTreinamentos foi desenvolvido para capacitar gestores de contrato, engenheiros de planejamento, supervisores de frente e encarregados técnicos na condução estruturada de intervenções industriais de alta criticidade. Desde a iniciação formal e alinhamento de premissas com o cliente, passando pela decomposição do escopo em entregáveis tangíveis (EAP), definição de caminho crítico, alocação de recursos e orçamentos, até a comunicação transparente em campo, mitigação preditiva de riscos de segurança e atrasos, controle rígido de pleitos/mudanças e fechamento formal com aceite técnico e lições aprendidas.",
     "en": "Tailored for site managers, planning engineers, and craft supervisors handling shutdown interventions and multi-disciplinary industrial contracts. Covers PMI/IPMA-aligned methodologies adapted to high-hazard industrial settings: scope baseline, critical path method, contingency reserves, shutdown safety governance, and project closeout.",
     "es": "Capacitación práctica en gestión de proyectos industriales para líderes de parada de planta y supervisores de contrato. Planificación, ruta crítica, gestión de riesgos en campo, control de cambios y cierre formal.",
   },
@@ -37,9 +37,9 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
     "Técnico de Segurança do Trabalho",
   ],
   targetAudience: {
-    "pt-BR": "Engenheiros, planejadores, coordenadores de contratos, supervisores de hidrojateamento, pintura e montagem de andaimes, e líderes técnicos responsáveis por cronogramas e entregas da RSS3.",
-    "en": "Project engineers, maintenance planners, contract managers, and field supervisors overseeing industrial schedules and turnkey shutdown execution at RSS3.",
-    "es": "Ingenieros de proyecto, planificadores, supervisores de obra y coordinadores técnicos de RSS3 Soluciones Industriales.",
+    "pt-BR": "Engenheiros, planejadores, coordenadores de contratos, supervisores de hidrojateamento, pintura e montagem de andaimes, e líderes técnicos responsáveis por cronogramas e entregas da ProTreinamentos.",
+    "en": "Project engineers, maintenance planners, contract managers, and field supervisors overseeing industrial schedules and turnkey shutdown execution at ProTreinamentos.",
+    "es": "Ingenieros de proyecto, planificadores, supervisores de obra y coordinadores técnicos de ProTreinamentos Soluciones Industriales.",
   },
   prerequisites: {
     "pt-BR": "Conhecimentos básicos de rotinas industriais, leitura de relatórios de campo ou atuação em liderança técnica.",
@@ -48,10 +48,10 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
   },
   modulesCount: 5,
   lessonsCount: 18,
-  thumbnailGradient: "from-blue-950 via-cyan-950 to-slate-950",
+  thumbnailGradient: "from-emerald-950 via-cyan-950 to-slate-950",
   coverImage: "/images/courses/gestao-projetos.jpg",
   categories: ["gestao-produtividade","conhecimento-operacional","qualidade-processos"],
-  badgeCode: "PM-RSS3",
+  badgeCode: "PM-ProTreinamentos",
   updatedAtDate: "2026-10-16",
   modules: [
     {
@@ -450,8 +450,8 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
                 "es": "El Reporte Diario de Obra (RDO) como registro contractual de avance y desvíos.",
               },
               {
-                "pt-BR": "Comunicação clara e assertiva entre fiscais de contrato da fábrica e encarregados da RSS3.",
-                "en": "Clear, objective communication between client inspectors and RSS3 field supervisors.",
+                "pt-BR": "Comunicação clara e assertiva entre fiscais de contrato da fábrica e encarregados da ProTreinamentos.",
+                "en": "Clear, objective communication between client inspectors and ProTreinamentos field supervisors.",
                 "es": "Comunicación asertiva entre supervisores de planta y líderes de contrato.",
               },
             ],
@@ -672,9 +672,9 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
           videoUrl: "AnUuy-GFa3M",
           contentDetail: {
             objective: {
-              "pt-BR": "Registrar o que funcionou bem e oportunidades de melhoria para retroalimentar orçamentos futuros da RSS3.",
-              "en": "Document operational successes and improvement opportunities to refine future RSS3 tenders.",
-              "es": "Documentar aciertos y desvíos para enriquecer futuros presupuestos y contratos de RSS3.",
+              "pt-BR": "Registrar o que funcionou bem e oportunidades de melhoria para retroalimentar orçamentos futuros da ProTreinamentos.",
+              "en": "Document operational successes and improvement opportunities to refine future ProTreinamentos tenders.",
+              "es": "Documentar aciertos y desvíos para enriquecer futuros presupuestos y contratos de ProTreinamentos.",
             },
             summaryPoints: [
               {
@@ -683,9 +683,9 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
                 "es": "Reunión de cierre con supervisores: análisis de rendimientos reales vs cotizados.",
               },
               {
-                "pt-BR": "Alimentação da base de conhecimento da RSS3 Treinamentos para capacitação contínua das equipes.",
-                "en": "Feeding field insights into RSS3 Treinamentos to continuously upskill future teams.",
-                "es": "Alimentar la base de conocimiento de RSS3 Treinamentos para capacitar a nuevas cuadrillas.",
+                "pt-BR": "Alimentação da base de conhecimento da ProTreinamentos para capacitação contínua das equipes.",
+                "en": "Feeding field insights into ProTreinamentos to continuously upskill future teams.",
+                "es": "Alimentar la base de conocimiento de ProTreinamentos para capacitar a nuevas cuadrillas.",
               },
             ],
           },
@@ -722,9 +722,9 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
         id: "q-gpj-1",
         order: 1,
         question: {
-          "pt-BR": "Cenário Operacional: Durante a estruturação da Estrutura Analítica do Projeto (EAP/WBS) para uma parada geral de manutenção em digestores e caldeiras industriais pela RSS3, o coordenador de planejamento deve aplicar a 'Regra dos 100%'. Qual é a definição exata e o desdobramento prático dessa regra na gestão do escopo?",
-          "en": "Operational Scenario: Structuring the Work Breakdown Structure (WBS) for a major industrial boiler and digester turnaround at RSS3, the planning lead must apply the '100% Rule'. What is the exact definition and practical consequence in scope governance?",
-          "es": "Escenario Operativo: Al diseñar la Estructura de Desglose del Trabajo (EDT/WBS) para una parada de mantenimiento en digestores y calderas en RSS3, el coordinador debe aplicar la 'Regla del 100%'. ¿Cuál es la definición exacta y el impacto práctico?",
+          "pt-BR": "Cenário Operacional: Durante a estruturação da Estrutura Analítica do Projeto (EAP/WBS) para uma parada geral de manutenção em digestores e caldeiras industriais pela ProTreinamentos, o coordenador de planejamento deve aplicar a 'Regra dos 100%'. Qual é a definição exata e o desdobramento prático dessa regra na gestão do escopo?",
+          "en": "Operational Scenario: Structuring the Work Breakdown Structure (WBS) for a major industrial boiler and digester turnaround at ProTreinamentos, the planning lead must apply the '100% Rule'. What is the exact definition and practical consequence in scope governance?",
+          "es": "Escenario Operativo: Al diseñar la Estructura de Desglose del Trabajo (EDT/WBS) para una parada de mantenimiento en digestores y calderas en ProTreinamentos, el coordinador debe aplicar la 'Regla del 100%'. ¿Cuál es la definición exacta y el impacto práctico?",
         },
         options: [
           {
@@ -856,7 +856,7 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
         id: "q-gpj-3",
         order: 3,
         question: {
-          "pt-BR": "Cenário Operacional: Na medição do 15º dia de uma obra industrial com orçamento total (BAC) de R$ 1.000.000,00, a equipe de planejamento da RSS3 apurou os seguintes dados de Análise de Valor Agregado (EVM): Valor Planejado (PV) = R$ 500.000,00; Valor Agregado (EV) = R$ 400.000,00; Custo Real (AC) = R$ 450.000,00. Calculando o Índice de Desempenho de Prazos (SPI = EV / PV) e o Índice de Desempenho de Custos (CPI = EV / AC), qual é a situação real do projeto?",
+          "pt-BR": "Cenário Operacional: Na medição do 15º dia de uma obra industrial com orçamento total (BAC) de R$ 1.000.000,00, a equipe de planejamento da ProTreinamentos apurou os seguintes dados de Análise de Valor Agregado (EVM): Valor Planejado (PV) = R$ 500.000,00; Valor Agregado (EV) = R$ 400.000,00; Custo Real (AC) = R$ 450.000,00. Calculando o Índice de Desempenho de Prazos (SPI = EV / PV) e o Índice de Desempenho de Custos (CPI = EV / AC), qual é a situação real do projeto?",
           "en": "Operational Scenario: On day 15 of an industrial turnaround with Budget at Completion (BAC) = R$ 1,000,000, EVM metrics show: Planned Value (PV) = R$ 500,000; Earned Value (EV) = R$ 400,000; Actual Cost (AC) = R$ 450,000. Calculating Schedule Performance Index (SPI = EV/PV) and Cost Performance Index (CPI = EV/AC), what is the true project status?",
           "es": "Escenario Operativo: Al día 15 de una obra con BAC = R$ 1.000.000, los datos de EVM son: PV = R$ 500.000; EV = R$ 400.000; AC = R$ 450.000. Calculando el SPI (EV/PV) y el CPI (EV/AC), ¿cuál es el estado real del proyecto?",
         },
@@ -923,8 +923,8 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
         id: "q-gpj-4",
         order: 4,
         question: {
-          "pt-BR": "Cenário Operacional: Em campo, durante a execução de hidrojato em um tanque, o fiscal do cliente solicita verbalmente que a equipe da RSS3 realize a limpeza e pintura de um duto secundário de 40 metros que não consta no escopo contratual original nem na EAP aprovada. Como a gerência de projetos deve proceder formalmente?",
-          "en": "Operational Scenario: On site, while hydroblasting a tank, the client inspector verbally instructs the RSS3 crew to blast and paint a secondary 40-meter duct not included in the signed scope or approved WBS. How must the project lead formally proceed?",
+          "pt-BR": "Cenário Operacional: Em campo, durante a execução de hidrojato em um tanque, o fiscal do cliente solicita verbalmente que a equipe da ProTreinamentos realize a limpeza e pintura de um duto secundário de 40 metros que não consta no escopo contratual original nem na EAP aprovada. Como a gerência de projetos deve proceder formalmente?",
+          "en": "Operational Scenario: On site, while hydroblasting a tank, the client inspector verbally instructs the ProTreinamentos crew to blast and paint a secondary 40-meter duct not included in the signed scope or approved WBS. How must the project lead formally proceed?",
           "es": "Escenario Operativo: Durante el hidrojet en un estanque, la supervisión del cliente solicita verbalmente limpiar y pintar un conducto de 40 metros no contemplado en el contrato ni en la EDT. ¿Cómo debe proceder formalmente el jefe de proyecto?",
         },
         options: [
@@ -979,7 +979,7 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Incorreto e antiético. Viola cláusulas de confidencialidade e regras contratuais da RSS3.",
+              "pt-BR": "Incorreto e antiético. Viola cláusulas de confidencialidade e regras contratuais da ProTreinamentos.",
               "en": "Incorrect and unethical. Breaches contractual confidentiality and vendor liability covenants.",
               "es": "Incorrecto e inaceptable. Viola acuerdos contractuales y normas de ética.",
             },
@@ -1057,9 +1057,9 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
         id: "q-gpj-6",
         order: 6,
         question: {
-          "pt-BR": "Cenário Operacional: Durante reuniões de acompanhamento diário com a fiscalização do cliente, a equipe de engenharia da RSS3 utiliza a 'Curva S' física e financeira. Quando a linha do realizado físico se descola para baixo da linha da linha de base planejada, o que essa representação gráfica diagnostica?",
-          "en": "Operational Scenario: In daily progress alignment meetings with client representatives, RSS3 engineering reviews the physical and financial 'S-Curve'. When the actual progress curve dips below the planned baseline curve, what does this graphical trend diagnose?",
-          "es": "Escenario Operativo: En las reuniones de seguimiento diario con el cliente, el equipo de RSS3 analiza la 'Curva S'. Si la curva de avance real cae por debajo de la línea base planificada, ¿qué diagnostica esta tendencia gráfica?",
+          "pt-BR": "Cenário Operacional: Durante reuniões de acompanhamento diário com a fiscalização do cliente, a equipe de engenharia da ProTreinamentos utiliza a 'Curva S' física e financeira. Quando a linha do realizado físico se descola para baixo da linha da linha de base planejada, o que essa representação gráfica diagnostica?",
+          "en": "Operational Scenario: In daily progress alignment meetings with client representatives, ProTreinamentos engineering reviews the physical and financial 'S-Curve'. When the actual progress curve dips below the planned baseline curve, what does this graphical trend diagnose?",
+          "es": "Escenario Operativo: En las reuniones de seguimiento diario con el cliente, el equipo de ProTreinamentos analiza la 'Curva S'. Si la curva de avance real cae por debajo de la línea base planificada, ¿qué diagnostica esta tendencia gráfica?",
         },
         options: [
           {
@@ -1124,9 +1124,9 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
         id: "q-gpj-7",
         order: 7,
         question: {
-          "pt-BR": "Cenário Operacional: O Relatório Diário de Obra (RDO) é o documento jurídico e técnico primário preenchido ao final de cada turno pelos líderes de frente da RSS3. Em caso de paralisação dos serviços de pintura devido a vazamento de vapor provocado por outra empreiteira contratada diretamente pelo cliente, qual informação é indispensável registrar no RDO para resguardar a empresa?",
-          "en": "Operational Scenario: The Daily Site Log (RDO) is the primary legal and technical record filled at shift end by RSS3 leads. If coating works are halted due to a high-pressure steam leak caused by a third-party contractor hired by the client, what detail is critical to log in the RDO?",
-          "es": "Escenario Operativo: El Reporte Diario de Obra (RDO) es el documento contractual clave al cierre del turno en RSS3. Ante una paralización de pintura por fuga de vapor originada por otra contratista del cliente, ¿qué dato es indispensable registrar?",
+          "pt-BR": "Cenário Operacional: O Relatório Diário de Obra (RDO) é o documento jurídico e técnico primário preenchido ao final de cada turno pelos líderes de frente da ProTreinamentos. Em caso de paralisação dos serviços de pintura devido a vazamento de vapor provocado por outra empreiteira contratada diretamente pelo cliente, qual informação é indispensável registrar no RDO para resguardar a empresa?",
+          "en": "Operational Scenario: The Daily Site Log (RDO) is the primary legal and technical record filled at shift end by ProTreinamentos leads. If coating works are halted due to a high-pressure steam leak caused by a third-party contractor hired by the client, what detail is critical to log in the RDO?",
+          "es": "Escenario Operativo: El Reporte Diario de Obra (RDO) es el documento contractual clave al cierre del turno en ProTreinamentos. Ante una paralización de pintura por fuga de vapor originada por otra contratista del cliente, ¿qué dato es indispensable registrar?",
         },
         options: [
           {
@@ -1160,9 +1160,9 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
           {
             id: "opt-gpj-7-c",
             text: {
-              "pt-BR": "Registrar que a equipe da RSS3 foi a única responsável pelo vazamento de vapor para evitar discussões com o fiscal.",
-              "en": "Falsely logging that RSS3 caused the steam leak to avoid arguing with the client.",
-              "es": "Anotar falsamente que RSS3 causó la fuga para evitar discusiones con el supervisor.",
+              "pt-BR": "Registrar que a equipe da ProTreinamentos foi a única responsável pelo vazamento de vapor para evitar discussões com o fiscal.",
+              "en": "Falsely logging that ProTreinamentos caused the steam leak to avoid arguing with the client.",
+              "es": "Anotar falsamente que ProTreinamentos causó la fuga para evitar discusiones con el supervisor.",
             },
             isCorrect: false,
             explanation: {
@@ -1180,7 +1180,7 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Incorreto e ilegal. Viola as diretrizes de governança e integridade documental permanente da RSS3.",
+              "pt-BR": "Incorreto e ilegal. Viola as diretrizes de governança e integridade documental permanente da ProTreinamentos.",
               "en": "Incorrect and illegal. Breaches corporate governance and recordkeeping compliance standards.",
               "es": "Incorrecto e ilegal. Viola las políticas de integridad documental de la empresa.",
             },
@@ -1258,9 +1258,9 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
         id: "q-gpj-9",
         order: 9,
         question: {
-          "pt-BR": "Cenário Operacional: Na reunião formal de encerramento do contrato (Post-Mortem), o gerente de projetos da RSS3 reúne a equipe de campo e suprimentos para registrar as 'Lições Aprendidas'. Qual é o objetivo primário dessa prática e como ela impacta as próximas operações da empresa?",
-          "en": "Operational Scenario: In the project closeout review (Post-Mortem), RSS3 leadership gathers field supervisors and procurement to document 'Lessons Learned'. What is the primary objective of this process and its impact on subsequent operations?",
-          "es": "Escenario Operativo: En la reunión de cierre del contrato (Post-Mortem), el jefe de proyecto de RSS3 documenta las 'Lecciones Aprendidas'. ¿Cuál es el propósito fundamental y cómo impacta en futuros contratos?",
+          "pt-BR": "Cenário Operacional: Na reunião formal de encerramento do contrato (Post-Mortem), o gerente de projetos da ProTreinamentos reúne a equipe de campo e suprimentos para registrar as 'Lições Aprendidas'. Qual é o objetivo primário dessa prática e como ela impacta as próximas operações da empresa?",
+          "en": "Operational Scenario: In the project closeout review (Post-Mortem), ProTreinamentos leadership gathers field supervisors and procurement to document 'Lessons Learned'. What is the primary objective of this process and its impact on subsequent operations?",
+          "es": "Escenario Operativo: En la reunión de cierre del contrato (Post-Mortem), el jefe de proyecto de ProTreinamentos documenta las 'Lecciones Aprendidas'. ¿Cuál es el propósito fundamental y cómo impacta en futuros contratos?",
         },
         options: [
           {
@@ -1280,13 +1280,13 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
           {
             id: "opt-gpj-9-b",
             text: {
-              "pt-BR": "Transformar a vivência de campo em inteligência corporativa: registrar o que funcionou com excelência, o que desviou e por quê, calibrando os coeficientes de produtividade para novos orçamentos e atualizando POPs na RSS3 Treinamentos para que desvios não se repitam.",
-              "en": "Converting field experience into organizational capital: logging what succeeded, what deviated and root causes, calibrating productivity rates for tenders, and updating SOPs on RSS3 Treinamentos to prevent recurring issues.",
-              "es": "Transformar la experiencia de obra en inteligencia institucional: documentar aciertos, causas de desvíos, calibrar rendimientos para nuevas licitaciones y actualizar procedimientos en RSS3 Treinamentos para no repetir fallas.",
+              "pt-BR": "Transformar a vivência de campo em inteligência corporativa: registrar o que funcionou com excelência, o que desviou e por quê, calibrando os coeficientes de produtividade para novos orçamentos e atualizando POPs na ProTreinamentos para que desvios não se repitam.",
+              "en": "Converting field experience into organizational capital: logging what succeeded, what deviated and root causes, calibrating productivity rates for tenders, and updating SOPs on ProTreinamentos to prevent recurring issues.",
+              "es": "Transformar la experiencia de obra en inteligencia institucional: documentar aciertos, causas de desvíos, calibrar rendimientos para nuevas licitaciones y actualizar procedimientos en ProTreinamentos para no repetir fallas.",
             },
             isCorrect: true,
             explanation: {
-              "pt-BR": "Correto! O registro estruturado de lições aprendidas retroalimenta a engenharia de custos, aprimora os treinamentos internos e garante a melhoria contínua da RSS3.",
+              "pt-BR": "Correto! O registro estruturado de lições aprendidas retroalimenta a engenharia de custos, aprimora os treinamentos internos e garante a melhoria contínua da ProTreinamentos.",
               "en": "Correct! Structured lessons learned feed estimating accuracy, upgrade workforce training modules, and cement organizational continuous improvement.",
               "es": "¡Correcto! Las lecciones aprendidas fortalecen presupuestos futuros, capacitan al personal y aseguran la excelencia operativa.",
             },
@@ -1325,9 +1325,9 @@ export const gestaoProjetosCourseData: CourseDemonstration = {
         id: "q-gpj-10",
         order: 10,
         question: {
-          "pt-BR": "Diretrizes Permanentes RSS3 e Conformidade Regulatória: Ao ser aprovado nesta Avaliação Final de Gestão de Projetos Industriais pela plataforma RSS3 Treinamentos na modalidade EAD, qual é o alcance e a natureza do certificado emitido?",
-          "en": "RSS3 Permanent Guidelines & Regulatory Compliance: Upon passing this Final Exam in Industrial Project Management on the RSS3 Treinamentos EAD platform, what is the exact nature and reach of the issued certificate?",
-          "es": "Directrices Permanentes de RSS3 y Cumplimiento Normativo: Al aprobar esta Evaluación Final de Gestión de Proyectos Industriales en modalidad EAD en RSS3 Treinamentos, ¿cuál es el alcance y la naturaleza del certificado?",
+          "pt-BR": "Diretrizes Permanentes ProTreinamentos e Conformidade Regulatória: Ao ser aprovado nesta Avaliação Final de Gestão de Projetos Industriais pela plataforma ProTreinamentos na modalidade EAD, qual é o alcance e a natureza do certificado emitido?",
+          "en": "ProTreinamentos Permanent Guidelines & Regulatory Compliance: Upon passing this Final Exam in Industrial Project Management on the ProTreinamentos EAD platform, what is the exact nature and reach of the issued certificate?",
+          "es": "Directrices Permanentes de ProTreinamentos y Cumplimiento Normativo: Al aprobar esta Evaluación Final de Gestión de Proyectos Industriales en modalidad EAD en ProTreinamentos, ¿cuál es el alcance y la naturaleza del certificado?",
         },
         options: [
           {

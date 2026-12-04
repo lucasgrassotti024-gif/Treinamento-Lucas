@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const gestaoPessoasCourseData: CourseDemonstration = {
   id: "c-gestao-de-pessoas",
@@ -9,12 +9,12 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
     "es": "Gestión Estratégica de Personas y Liderazgo Operacional",
   },
   description: {
-    "pt-BR": "Curso completo de gestão de pessoas voltado ao contexto industrial e corporativo da RSS3: atração e recrutamento técnico, processos seletivos criteriosos, mercado de trabalho, avaliação e controle de desempenho, programas de treinamento e capacitação contínua, e políticas de remuneração e cargos.",
-    "en": "Comprehensive people management course for RSS3 industrial operations: technical talent attraction, recruitment, screening, job market dynamics, performance evaluation, training systems, and compensation policies.",
+    "pt-BR": "Curso completo de gestão de pessoas voltado ao contexto industrial e corporativo da ProTreinamentos: atração e recrutamento técnico, processos seletivos criteriosos, mercado de trabalho, avaliação e controle de desempenho, programas de treinamento e capacitação contínua, e políticas de remuneração e cargos.",
+    "en": "Comprehensive people management course for ProTreinamentos industrial operations: technical talent attraction, recruitment, screening, job market dynamics, performance evaluation, training systems, and compensation policies.",
     "es": "Curso integral de gestión de personas para operaciones industriales: atracción y reclutamiento de talentos, selección por competencias, evaluación de desempeño, capacitación y compensación.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de Gestão Estratégica de Pessoas & Liderança Operacional da RSS3 Treinamentos foi estruturado para capacitar supervisores de campo, coordenadores de contrato, analistas de RH e lideranças técnicas a gerir equipes industriais com foco em produtividade, segurança, engajamento e retenção de talentos. O conteúdo aborda os pilares modernos de Recursos Humanos: desde a identificação da necessidade de vagas e comparação estratégica entre recrutamento interno e externo, técnicas de triagem e entrevistas por competências técnicas e comportamentais, leitura de mercado de trabalho, estruturação de matrizes de capacitação operacional e integração (onboarding), até sistemas de avaliação contínua de desempenho, indicadores de controle (turnover e absenteísmo) e políticas justas de remuneração fixa e variável em frentes industriais de alta criticidade.",
+    "pt-BR": "O treinamento de Gestão Estratégica de Pessoas & Liderança Operacional da ProTreinamentos foi estruturado para capacitar supervisores de campo, coordenadores de contrato, analistas de RH e lideranças técnicas a gerir equipes industriais com foco em produtividade, segurança, engajamento e retenção de talentos. O conteúdo aborda os pilares modernos de Recursos Humanos: desde a identificação da necessidade de vagas e comparação estratégica entre recrutamento interno e externo, técnicas de triagem e entrevistas por competências técnicas e comportamentais, leitura de mercado de trabalho, estruturação de matrizes de capacitação operacional e integração (onboarding), até sistemas de avaliação contínua de desempenho, indicadores de controle (turnover e absenteísmo) e políticas justas de remuneração fixa e variável em frentes industriais de alta criticidade.",
     "en": "Structured for field supervisors, project managers, HR professionals, and technical leaders. Covers modern human capital management: requisition planning, internal vs. external recruitment strategies, competency-based interviews, onboarding and jobsite skill matrices, KPI tracking, and competitive compensation models.",
     "es": "Diseñado para líderes de obra, supervisores y profesionales de RRHH. Desarrolla competencias en selección técnica, retención de talentos, matrices de polivalencia, capacitación en seguridad y administración salarial.",
   },
@@ -37,9 +37,9 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
     "Técnico de Segurança do Trabalho",
   ],
   targetAudience: {
-    "pt-BR": "Líderes de equipe, encarregados, supervisores industriais, engenheiros de campo, coordenadores de contratos e profissionais de gestão de pessoas da RSS3 Soluções Industriais.",
-    "en": "Team leads, foremen, industrial supervisors, project engineers, contract coordinators, and HR professionals at RSS3 Industrial Solutions.",
-    "es": "Jefes de equipo, supervisores industriales, ingenieros de campo y líderes de contrato de RSS3 Soluciones Industriales.",
+    "pt-BR": "Líderes de equipe, encarregados, supervisores industriais, engenheiros de campo, coordenadores de contratos e profissionais de gestão de pessoas da ProTreinamentos Soluções Industriais.",
+    "en": "Team leads, foremen, industrial supervisors, project engineers, contract coordinators, and HR professionals at ProTreinamentos Industrial Solutions.",
+    "es": "Jefes de equipo, supervisores industriales, ingenieros de campo y líderes de contrato de ProTreinamentos Soluciones Industriales.",
   },
   prerequisites: {
     "pt-BR": "Atuação ou interesse em liderança de equipes, coordenação de projetos ou rotinas de gestão de pessoas.",
@@ -48,10 +48,10 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
   },
   modulesCount: 4,
   lessonsCount: 15,
-  thumbnailGradient: "from-blue-900 via-indigo-900 to-slate-950",
+  thumbnailGradient: "from-emerald-900 via-indigo-900 to-slate-950",
   coverImage: "/images/courses/gestao-pessoas.jpg",
   categories: ["gestao-produtividade","qualidade-processos"],
-  badgeCode: "GP-RSS3",
+  badgeCode: "GP-ProTreinamentos",
   updatedAtDate: "2026-10-16",
   modules: [
     {
@@ -81,7 +81,7 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
           videoUrl: "xQeu08NOVEM",
           contentDetail: {
             objective: {
-              "pt-BR": "Compreender a evolução da gestão de recursos humanos e seu papel estratégico no desempenho operacional e na segurança da RSS3.",
+              "pt-BR": "Compreender a evolução da gestão de recursos humanos e seu papel estratégico no desempenho operacional e na segurança da ProTreinamentos.",
               "en": "Understand the evolution of HR management and its strategic role in operational performance and site safety.",
               "es": "Comprender la evolución de la gestión humana y su rol estratégico en el desempeño operativo y la seguridad.",
             },
@@ -294,8 +294,8 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
                 "es": "Diferencia entre mercado con escasez o abundancia de mano de obra.",
               },
               {
-                "pt-BR": "Estratégias de atratividade da marca empregadora RSS3 em regiões de polos industriais e celulose.",
-                "en": "RSS3 employer branding tactics in industrial hubs and pulp/paper operational clusters.",
+                "pt-BR": "Estratégias de atratividade da marca empregadora ProTreinamentos em regiões de polos industriais e celulose.",
+                "en": "ProTreinamentos employer branding tactics in industrial hubs and pulp/paper operational clusters.",
                 "es": "Estrategias de marca empleadora para atraer personal especializado en plantas de celulosa.",
               },
             ],
@@ -434,8 +434,8 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
                 "es": "Identificación de brechas de capacitación antes de que generen fallas o accidentes.",
               },
               {
-                "pt-BR": "Matriz de treinamento regulamentar da RSS3: controle de validades de NR-35, NR-33, NR-10 e NR-11.",
-                "en": "RSS3 regulatory training matrix: tracking compliance expirations across all sites.",
+                "pt-BR": "Matriz de treinamento regulamentar da ProTreinamentos: controle de validades de NR-35, NR-33, NR-10 e NR-11.",
+                "en": "ProTreinamentos regulatory training matrix: tracking compliance expirations across all sites.",
                 "es": "Matriz de capacitación normativa: control de vencimientos de normas de seguridad.",
               },
             ],
@@ -465,9 +465,9 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
                 "es": "Principios de andragogía: aprendizaje práctico enfocado en resolver problemas reales de obra.",
               },
               {
-                "pt-BR": "Uso de tecnologias digitais e simulações seguras no LMS da RSS3 Treinamentos.",
-                "en": "Leveraging digital LMS modules and hands-on practice in RSS3 Treinamentos.",
-                "es": "Uso de plataformas LMS y simulaciones prácticas en RSS3 Treinamentos.",
+                "pt-BR": "Uso de tecnologias digitais e simulações seguras no LMS da ProTreinamentos.",
+                "en": "Leveraging digital LMS modules and hands-on practice in ProTreinamentos.",
+                "es": "Uso de plataformas LMS y simulaciones prácticas en ProTreinamentos.",
               },
             ],
           },
@@ -613,9 +613,9 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
         id: "q-gp-1",
         order: 1,
         question: {
-          "pt-BR": "Cenário Operacional: Em preparação para uma grande parada de manutenção de 28 dias na planta de celulose, a gerência de operações da RSS3 precisa mobilizar 60 profissionais entre encarregados, montadores de andaime e jatistas. Analisando as opções entre recrutamento interno e externo sob a ótica de riscos operacionais e custos de integração, qual é a conduta técnica recomendada?",
-          "en": "Operational Scenario: In preparation for a 28-day turnaround at a pulp facility, RSS3 management must mobilize 60 workers including foremen, scaffolders, and hydroblasters. Analyzing internal vs external recruitment regarding operational risk and onboarding cost, what is the recommended practice?",
-          "es": "Escenario Operativo: Ante una parada de planta de celulosa de 28 días, RSS3 debe movilizar 60 trabajadores entre supervisores, andamieros e hidrojetistas. Analizando reclutamiento interno vs externo bajo riesgo operativo y costos, ¿cuál es la conducta recomendada?",
+          "pt-BR": "Cenário Operacional: Em preparação para uma grande parada de manutenção de 28 dias na planta de celulose, a gerência de operações da ProTreinamentos precisa mobilizar 60 profissionais entre encarregados, montadores de andaime e jatistas. Analisando as opções entre recrutamento interno e externo sob a ótica de riscos operacionais e custos de integração, qual é a conduta técnica recomendada?",
+          "en": "Operational Scenario: In preparation for a 28-day turnaround at a pulp facility, ProTreinamentos management must mobilize 60 workers including foremen, scaffolders, and hydroblasters. Analyzing internal vs external recruitment regarding operational risk and onboarding cost, what is the recommended practice?",
+          "es": "Escenario Operativo: Ante una parada de planta de celulosa de 28 días, ProTreinamentos debe movilizar 60 trabajadores entre supervisores, andamieros e hidrojetistas. Analizando reclutamiento interno vs externo bajo riesgo operativo y costos, ¿cuál es la conducta recomendada?",
         },
         options: [
           {
@@ -635,9 +635,9 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
           {
             id: "opt-gp-1-b",
             text: {
-              "pt-BR": "Priorizar o recrutamento interno para postos críticos de liderança e supervisão aproveitando a cultura consolidada de segurança e procedimentos da RSS3, complementando as frentes de execução com recrutamento externo rigorosamente filtrado por provas de ofício e integração de segurança.",
-              "en": "Prioritizing internal recruitment for key supervisory roles leveraging proven RSS3 safety culture and SOP mastery, while supplementing field crews via external recruiting rigorously filtered through trade trials and safety inductions.",
-              "es": "Priorizar la selección interna para supervisión y puestos críticos aprovechando la cultura de seguridad consolidada de RSS3, y complementar cuadrillas con reclutamiento externo filtrado por pruebas de oficio e inducción.",
+              "pt-BR": "Priorizar o recrutamento interno para postos críticos de liderança e supervisão aproveitando a cultura consolidada de segurança e procedimentos da ProTreinamentos, complementando as frentes de execução com recrutamento externo rigorosamente filtrado por provas de ofício e integração de segurança.",
+              "en": "Prioritizing internal recruitment for key supervisory roles leveraging proven ProTreinamentos safety culture and SOP mastery, while supplementing field crews via external recruiting rigorously filtered through trade trials and safety inductions.",
+              "es": "Priorizar la selección interna para supervisión y puestos críticos aprovechando la cultura de seguridad consolidada de ProTreinamentos, y complementar cuadrillas con reclutamiento externo filtrado por pruebas de oficio e inducción.",
             },
             isCorrect: true,
             explanation: {
@@ -747,9 +747,9 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
         id: "q-gp-3",
         order: 3,
         question: {
-          "pt-BR": "Cenário Operacional: No planejamento anual de T&D da RSS3, o setor de Gestão de Pessoas coordena o Levantamento de Necessidades de Treinamento (LNT). Ao cruzar a Matriz de Polivalência das bases operacionais com os requisitos contratuais de grandes clientes industriais, qual critério técnico deve nortear a priorização do plano de treinamentos?",
-          "en": "Operational Scenario: In RSS3's annual workforce planning, HR executes a Training Needs Assessment (LNT). Crossing the multi-skill competency matrix with industrial client contracts, which criterion must govern training prioritization?",
-          "es": "Escenario Operativo: En el plan anual de capacitación de RSS3, RRHH realiza el Diagnóstico de Necesidades de Capacitación (LNT). Al cruzar la Matriz de Polivalencia con los contratos de clientes, ¿qué criterio debe orientar la priorización?",
+          "pt-BR": "Cenário Operacional: No planejamento anual de T&D da ProTreinamentos, o setor de Gestão de Pessoas coordena o Levantamento de Necessidades de Treinamento (LNT). Ao cruzar a Matriz de Polivalência das bases operacionais com os requisitos contratuais de grandes clientes industriais, qual critério técnico deve nortear a priorização do plano de treinamentos?",
+          "en": "Operational Scenario: In ProTreinamentos's annual workforce planning, HR executes a Training Needs Assessment (LNT). Crossing the multi-skill competency matrix with industrial client contracts, which criterion must govern training prioritization?",
+          "es": "Escenario Operativo: En el plan anual de capacitación de ProTreinamentos, RRHH realiza el Diagnóstico de Necesidades de Capacitación (LNT). Al cruzar la Matriz de Polivalencia con los contratos de clientes, ¿qué criterio debe orientar la priorización?",
         },
         options: [
           {
@@ -881,8 +881,8 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
         id: "q-gp-5",
         order: 5,
         question: {
-          "pt-BR": "Cenário Operacional: Um encarregado de montagem de andaimes com alta competência técnica está apresentando dificuldades de relacionamento com sua equipe: ele delega tarefas de forma ríspida, não escuta apontamentos de riscos feitos pelos ajudantes e tem centralizado todas as decisões de liberação. Sob o modelo de Liderança Situacional (Hersey & Blanchard), como a gerência da RSS3 deve intervir?",
-          "en": "Operational Scenario: A technically brilliant scaffolding foreman is struggling with team relations: he barks orders, disregards helper risk concerns, and bottlenecks all handover sign-offs. Under Situational Leadership (Hersey & Blanchard), how should RSS3 management intervene?",
+          "pt-BR": "Cenário Operacional: Um encarregado de montagem de andaimes com alta competência técnica está apresentando dificuldades de relacionamento com sua equipe: ele delega tarefas de forma ríspida, não escuta apontamentos de riscos feitos pelos ajudantes e tem centralizado todas as decisões de liberação. Sob o modelo de Liderança Situacional (Hersey & Blanchard), como a gerência da ProTreinamentos deve intervir?",
+          "en": "Operational Scenario: A technically brilliant scaffolding foreman is struggling with team relations: he barks orders, disregards helper risk concerns, and bottlenecks all handover sign-offs. Under Situational Leadership (Hersey & Blanchard), how should ProTreinamentos management intervene?",
           "es": "Escenario Operativo: Un supervisor de andamios con gran destreza técnica muestra fallas de liderazgo: da órdenes de forma brusca, desoye advertencias de riesgo de los ayudantes y centraliza todo. Según el Liderazgo Situacional, ¿cómo debe actuar la gerencia?",
         },
         options: [
@@ -923,8 +923,8 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Incorreto e inaceitável. Reprimir relatos de segurança viola as diretrizes permanentes da RSS3 e causa acidentes graves.",
-              "en": "Incorrect and unacceptable. Suppressing safety concerns breaches RSS3 core policies and directly invites catastrophe.",
+              "pt-BR": "Incorreto e inaceitável. Reprimir relatos de segurança viola as diretrizes permanentes da ProTreinamentos e causa acidentes graves.",
+              "en": "Incorrect and unacceptable. Suppressing safety concerns breaches ProTreinamentos core policies and directly invites catastrophe.",
               "es": "Incorrecto e inaceptable. Silenciar reportes de seguridad provoca accidentes graves.",
             },
           },
@@ -1015,9 +1015,9 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
         id: "q-gp-7",
         order: 7,
         question: {
-          "pt-BR": "Cenário Operacional: Na aplicação do Modelo dos 4 Níveis de Avaliação de Treinamento de Donald Kirkpatrick adaptado às operações da RSS3, uma equipe de pintura e hidrojato concluiu o treinamento teórico e prático. Qual indicador e instrumento representam a avaliação de Nível 3 (Comportamento na Função)?",
-          "en": "Operational Scenario: Applying Donald Kirkpatrick's 4-Level Training Evaluation Model to RSS3 field operations, a painting and hydroblasting crew completed training. Which KPI and tool represent Level 3 (Behavior on the Job) evaluation?",
-          "es": "Escenario Operativo: Aplicando el Modelo de Kirkpatrick a operaciones de RSS3, una cuadrilla de pintura e hidrojet finalizó su capacitación. ¿Qué indicador e instrumento representan la evaluación de Nivel 3 (Conducta en el Puesto)?",
+          "pt-BR": "Cenário Operacional: Na aplicação do Modelo dos 4 Níveis de Avaliação de Treinamento de Donald Kirkpatrick adaptado às operações da ProTreinamentos, uma equipe de pintura e hidrojato concluiu o treinamento teórico e prático. Qual indicador e instrumento representam a avaliação de Nível 3 (Comportamento na Função)?",
+          "en": "Operational Scenario: Applying Donald Kirkpatrick's 4-Level Training Evaluation Model to ProTreinamentos field operations, a painting and hydroblasting crew completed training. Which KPI and tool represent Level 3 (Behavior on the Job) evaluation?",
+          "es": "Escenario Operativo: Aplicando el Modelo de Kirkpatrick a operaciones de ProTreinamentos, una cuadrilla de pintura e hidrojet finalizó su capacitación. ¿Qué indicador e instrumento representan la evaluación de Nivel 3 (Conducta en el Puesto)?",
         },
         options: [
           {
@@ -1082,9 +1082,9 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
         id: "q-gp-8",
         order: 8,
         question: {
-          "pt-BR": "Cenário Operacional: Um colaborador de hidrojato experiente cometeu um desvio de segurança ao iniciar o teste de pressurização sem isolar o raio de segurança de 10 metros com fita zebrada. O encarregado precisa conduzir uma reunião de feedback corretivo. Qual procedimento assegura eficácia pedagógica e respeito às diretrizes de gestão de pessoas da RSS3?",
-          "en": "Operational Scenario: An experienced hydroblast operator committed a safety deviation by initiating pressure testing without cordoning off the 10-meter exclusion zone. The foreman must hold a corrective feedback meeting. Which protocol ensures behavioral improvement while upholding RSS3 leadership standards?",
-          "es": "Escenario Operativo: Un operador de hidrojet presurizó la línea sin delimitar el radio de seguridad de 10 metros con cinta de peligro. El supervisor debe brindar retroalimentación correctiva. ¿Qué procedimiento asegura eficacia y respeto a las pautas de RSS3?",
+          "pt-BR": "Cenário Operacional: Um colaborador de hidrojato experiente cometeu um desvio de segurança ao iniciar o teste de pressurização sem isolar o raio de segurança de 10 metros com fita zebrada. O encarregado precisa conduzir uma reunião de feedback corretivo. Qual procedimento assegura eficácia pedagógica e respeito às diretrizes de gestão de pessoas da ProTreinamentos?",
+          "en": "Operational Scenario: An experienced hydroblast operator committed a safety deviation by initiating pressure testing without cordoning off the 10-meter exclusion zone. The foreman must hold a corrective feedback meeting. Which protocol ensures behavioral improvement while upholding ProTreinamentos leadership standards?",
+          "es": "Escenario Operativo: Un operador de hidrojet presurizó la línea sin delimitar el radio de seguridad de 10 metros con cinta de peligro. El supervisor debe brindar retroalimentación correctiva. ¿Qué procedimiento asegura eficacia y respeto a las pautas de ProTreinamentos?",
         },
         options: [
           {
@@ -1149,9 +1149,9 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
         id: "q-gp-9",
         order: 9,
         question: {
-          "pt-BR": "Cenário Operacional: Em avaliações de desempenho 360 graus implantadas para a coordenação de obras e frentes operacionais, múltiplos avaliadores participam do processo (pares, liderados, gestor imediato e autoavaliação). Qual é a principal precaução metodológica que a Gestão de Pessoas da RSS3 deve garantir para preservar a legitimidade e o efeito construtivo do processo?",
-          "en": "Operational Scenario: In 360-degree performance reviews deployed for site coordinators, multiple raters participate (peers, direct reports, supervisors, self-appraisal). What primary methodological safeguard must RSS3 HR guarantee to preserve legitimacy and constructive impact?",
-          "es": "Escenario Operativo: En evaluaciones 360 implementadas para coordinadores de obra, participan múltiples evaluadores (pares, subordinados, jefes y autoevaluación). ¿Qué precaución metodológica fundamental debe garantizar RRHH de RSS3?",
+          "pt-BR": "Cenário Operacional: Em avaliações de desempenho 360 graus implantadas para a coordenação de obras e frentes operacionais, múltiplos avaliadores participam do processo (pares, liderados, gestor imediato e autoavaliação). Qual é a principal precaução metodológica que a Gestão de Pessoas da ProTreinamentos deve garantir para preservar a legitimidade e o efeito construtivo do processo?",
+          "en": "Operational Scenario: In 360-degree performance reviews deployed for site coordinators, multiple raters participate (peers, direct reports, supervisors, self-appraisal). What primary methodological safeguard must ProTreinamentos HR guarantee to preserve legitimacy and constructive impact?",
+          "es": "Escenario Operativo: En evaluaciones 360 implementadas para coordinadores de obra, participan múltiples evaluadores (pares, subordinados, jefes y autoevaluación). ¿Qué precaución metodológica fundamental debe garantizar RRHH de ProTreinamentos?",
         },
         options: [
           {
@@ -1216,9 +1216,9 @@ export const gestaoPessoasCourseData: CourseDemonstration = {
         id: "q-gp-10",
         order: 10,
         question: {
-          "pt-BR": "Diretrizes Permanentes RSS3 e Conformidade Regulatória: Ao concluir com aproveitamento este curso de Gestão de Pessoas na modalidade EAD na plataforma RSS3 Treinamentos, qual é o alcance legal do certificado emitido e sua relação com a atuação em campo?",
-          "en": "RSS3 Permanent Guidelines & Regulatory Compliance: Upon passing this Distance Learning (EAD) People Management course on the RSS3 Treinamentos platform, what is the legal validity of the certificate regarding site operations?",
-          "es": "Directrices Permanentes de RSS3 y Cumplimiento Normativo: Al aprobar este curso de Gestión de Personas en modalidad EAD en la plataforma RSS3 Treinamentos, ¿cuál es el alcance legal del certificado y su aplicación en obra?",
+          "pt-BR": "Diretrizes Permanentes ProTreinamentos e Conformidade Regulatória: Ao concluir com aproveitamento este curso de Gestão de Pessoas na modalidade EAD na plataforma ProTreinamentos, qual é o alcance legal do certificado emitido e sua relação com a atuação em campo?",
+          "en": "ProTreinamentos Permanent Guidelines & Regulatory Compliance: Upon passing this Distance Learning (EAD) People Management course on the ProTreinamentos platform, what is the legal validity of the certificate regarding site operations?",
+          "es": "Directrices Permanentes de ProTreinamentos y Cumplimiento Normativo: Al aprobar este curso de Gestión de Personas en modalidad EAD en la plataforma ProTreinamentos, ¿cuál es el alcance legal del certificado y su aplicación en obra?",
         },
         options: [
           {

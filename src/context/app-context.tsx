@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { createContext, useContext, useEffect, useState, useSyncExternalStore } from "react";
 import { Locale, UserDemonstration } from "@/types";
@@ -24,16 +24,16 @@ const AppContext = createContext<AppContextType | undefined>(undefined);
 function subscribeStorage(callback: () => void) {
   if (typeof window === "undefined") return () => {};
   window.addEventListener("storage", callback);
-  window.addEventListener("rss3_storage_change", callback);
+  window.addEventListener("pt_storage_change", callback);
   return () => {
     window.removeEventListener("storage", callback);
-    window.removeEventListener("rss3_storage_change", callback);
+    window.removeEventListener("pt_storage_change", callback);
   };
 }
 
 function getThemeSnapshot(): "light" | "dark" {
   try {
-    const val = localStorage.getItem("rss3_theme");
+    const val = localStorage.getItem("pt_theme");
     if (val === "dark" || val === "light") return val;
   } catch {
     // fallback
@@ -47,7 +47,7 @@ function getServerThemeSnapshot(): "light" | "dark" {
 
 function getLocaleSnapshot(): Locale {
   try {
-    const val = localStorage.getItem("rss3_locale") as Locale;
+    const val = localStorage.getItem("pt_locale") as Locale;
     if (val === "pt-BR" || val === "en" || val === "es") return val;
   } catch {
     // fallback
@@ -90,7 +90,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
           const registered = getRegisteredUsers().find((u) => u.email === fbUser.email);
           const userDemonstration: UserDemonstration = {
             id: fbUser.uid,
-            name: (registered?.name && registered.name.trim()) || fbUser.displayName || "Colaborador RSS3",
+            name: (registered?.name && registered.name.trim()) || fbUser.displayName || "Colaborador ProTreinamentos",
             email: fbUser.email || "",
             role: registered?.role || "student",
             roleName: registered?.roleName || {
@@ -135,8 +135,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const setLocale = (newLocale: Locale) => {
     try {
-      localStorage.setItem("rss3_locale", newLocale);
-      window.dispatchEvent(new Event("rss3_storage_change"));
+      localStorage.setItem("pt_locale", newLocale);
+      window.dispatchEvent(new Event("pt_storage_change"));
     } catch {
       // localStorage indisponível
     }
@@ -145,8 +145,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const toggleTheme = () => {
     const nextTheme = theme === "light" ? "dark" : "light";
     try {
-      localStorage.setItem("rss3_theme", nextTheme);
-      window.dispatchEvent(new Event("rss3_storage_change"));
+      localStorage.setItem("pt_theme", nextTheme);
+      window.dispatchEvent(new Event("pt_storage_change"));
     } catch {
       // localStorage indisponível
     }

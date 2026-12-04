@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const geometriaEspacialCourseData: CourseDemonstration = {
   id: "c-geometria-espacial-industrial",
@@ -14,9 +14,9 @@ export const geometriaEspacialCourseData: CourseDemonstration = {
     "es": "Cálculo técnico y espacial aplicado a calderería y tuberías: poliedros, prismas, cilindros, conos, esferas, troncos y Teorema de Pappus-Guldin para cubicación y trazado.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de Geometria Espacial Aplicada da RSS3 Treinamentos foi concebido para capacitar caldeireiros industriais, encanadores/tubistas, montadores de andaimes, pintores industriais, riggers/sinaleiros e projetistas mecânicos no domínio prático do cálculo volumétrico, áreas superficiais e conformação geométrica. O conteúdo avança desde os fundamentos de poliedros e a relação de Euler (V - A + F = 2), dimensionamento de tanques e reservatórios prismáticos e cilíndricos, transições de diâmetro (troncos de cone para redução de tubulação), tremonhas (troncos de pirâmide), calotas e fusos esféricos para vasos de pressão, até métodos avançados de corpos de revolução (Teorema de Pappus-Guldin). Essas competências são fundamentais para levantamento exato de chaparia, cubagem de resíduos em hidrojato/hidrovácuo, consumo de tinta por metro quadrado e cálculo de peso de peças pesadas.",
-    "en": "The RSS3 Spatial Geometry for Industrial Craft course equips pipefitters, boilermakers, scaffold builders, industrial painters, and rigging teams with practical volume, area, and layout calculations. Covers Euler relations, tanks and prism fabrication, cylinder cross sections, pipe reducers (truncated cones), hoppers (truncated pyramids), spherical pressure heads, and Pappus-Guldin revolution solid theorems.",
-    "es": "Capacitación en geometría espacial para caldereros, tuberos y montadores de RSS3. Cubre trazado de tolvas, reducción de tuberías, cálculo de áreas de pintura y cubicación volumétrica de tanques.",
+    "pt-BR": "O treinamento de Geometria Espacial Aplicada da ProTreinamentos foi concebido para capacitar caldeireiros industriais, encanadores/tubistas, montadores de andaimes, pintores industriais, riggers/sinaleiros e projetistas mecânicos no domínio prático do cálculo volumétrico, áreas superficiais e conformação geométrica. O conteúdo avança desde os fundamentos de poliedros e a relação de Euler (V - A + F = 2), dimensionamento de tanques e reservatórios prismáticos e cilíndricos, transições de diâmetro (troncos de cone para redução de tubulação), tremonhas (troncos de pirâmide), calotas e fusos esféricos para vasos de pressão, até métodos avançados de corpos de revolução (Teorema de Pappus-Guldin). Essas competências são fundamentais para levantamento exato de chaparia, cubagem de resíduos em hidrojato/hidrovácuo, consumo de tinta por metro quadrado e cálculo de peso de peças pesadas.",
+    "en": "The ProTreinamentos Spatial Geometry for Industrial Craft course equips pipefitters, boilermakers, scaffold builders, industrial painters, and rigging teams with practical volume, area, and layout calculations. Covers Euler relations, tanks and prism fabrication, cylinder cross sections, pipe reducers (truncated cones), hoppers (truncated pyramids), spherical pressure heads, and Pappus-Guldin revolution solid theorems.",
+    "es": "Capacitación en geometría espacial para caldereros, tuberos y montadores de ProTreinamentos. Cubre trazado de tolvas, reducción de tuberías, cálculo de áreas de pintura y cubicación volumétrica de tanques.",
   },
   schoolId: "mecanica-industrial",
   schoolName: {
@@ -49,7 +49,7 @@ export const geometriaEspacialCourseData: CourseDemonstration = {
   },
   modulesCount: 5,
   lessonsCount: 19,
-  thumbnailGradient: "from-blue-900 via-indigo-950 to-slate-950",
+  thumbnailGradient: "from-emerald-900 via-indigo-950 to-slate-950",
   coverImage: "/images/courses/geometria.jpg",
   categories: ["conhecimento-operacional", "gestao-produtividade", "qualidade-processos"],
   badgeCode: "GEOM-IND",
@@ -849,8 +849,8 @@ finalAssessment: {
         id: "q-geom-1",
         order: 1,
         question: {
-          "pt-BR": "CENÁRIO 1: Um caldeireiro industrial da RSS3 está fabricando uma treliça espacial convexa para sustentação de tubulação na CMPC. A estrutura possui 12 nós estruturais (vértices) e é delimitada por 8 planos triangulares soldados (faces). Pela Relação Canônica de Euler (V - A + F = 2), quantas barras de aço estrutural (arestas) compõem exatamente essa treliça?",
-          "en": "SCENARIO 1: An RSS3 industrial boilermaker is fabricating a 3D convex space truss for pipe support at CMPC. The structure has 12 structural nodes (vertices) and is bounded by 8 welded triangular plates (faces). Using Euler's canonical relation (V - E + F = 2), how many structural steel struts (edges) form this truss?",
+          "pt-BR": "CENÁRIO 1: Um caldeireiro industrial da ProTreinamentos está fabricando uma treliça espacial convexa para sustentação de tubulação na CMPC. A estrutura possui 12 nós estruturais (vértices) e é delimitada por 8 planos triangulares soldados (faces). Pela Relação Canônica de Euler (V - A + F = 2), quantas barras de aço estrutural (arestas) compõem exatamente essa treliça?",
+          "en": "SCENARIO 1: An ProTreinamentos industrial boilermaker is fabricating a 3D convex space truss for pipe support at CMPC. The structure has 12 structural nodes (vertices) and is bounded by 8 welded triangular plates (faces). Using Euler's canonical relation (V - E + F = 2), how many structural steel struts (edges) form this truss?",
           "es": "ESCENARIO 1: Estructura reticulada convexa para soporte de tuberías en CMPC con 12 nodos (vértices) y 8 caras triangulares. Según la Relación de Euler (V - A + F = 2), ¿cuántas barras de acero (aristas) componen exactamente la estructura?",
         },
         options: [
@@ -1318,8 +1318,8 @@ finalAssessment: {
         id: "q-geom-8",
         order: 8,
         question: {
-          "pt-BR": "CENÁRIO 8: Um rigger da RSS3 precisa içar um bloco maciço de concreto armado com formato de paralelepípedo reto de dimensões: comprimento c = 3,0 metros, largura l = 1,5 metros e altura h = 0,8 metros. Sabendo que a densidade volumétrica do concreto armado é de 2.500 kg/m³ (2,5 t/m³), qual é o volume desse bloco e qual é a sua massa total em toneladas para o correto dimensionamento das cintas e guindaste?",
-          "en": "SCENARIO 8: An RSS3 rigger must lift a solid reinforced concrete rectangular block measuring: length L = 3.0 m, width W = 1.5 m, height H = 0.8 m. Given reinforced concrete density of 2,500 kg/m³ (2.5 t/m³), what is the block volume and total mass in tonnes for crane and sling selection?",
+          "pt-BR": "CENÁRIO 8: Um rigger da ProTreinamentos precisa içar um bloco maciço de concreto armado com formato de paralelepípedo reto de dimensões: comprimento c = 3,0 metros, largura l = 1,5 metros e altura h = 0,8 metros. Sabendo que a densidade volumétrica do concreto armado é de 2.500 kg/m³ (2,5 t/m³), qual é o volume desse bloco e qual é a sua massa total em toneladas para o correto dimensionamento das cintas e guindaste?",
+          "en": "SCENARIO 8: An ProTreinamentos rigger must lift a solid reinforced concrete rectangular block measuring: length L = 3.0 m, width W = 1.5 m, height H = 0.8 m. Given reinforced concrete density of 2,500 kg/m³ (2.5 t/m³), what is the block volume and total mass in tonnes for crane and sling selection?",
           "es": "ESCENARIO 8: Izaje de bloque prismático de hormigón armado de 3,0 m × 1,5 m × 0,8 m. Con densidad de 2.500 kg/m³ (2,5 t/m³), ¿cuál es el volumen y la masa total en toneladas?",
         },
         options: [
@@ -1452,7 +1452,7 @@ finalAssessment: {
         id: "q-geom-10",
         order: 10,
         question: {
-          "pt-BR": "CENÁRIO 10: Conforme as diretrizes de integridade e conformidade do AGENTS.md da RSS3 Treinamentos, a aprovação neste módulo de curso livre de Geometria Espacial Aplicada à Caldeiraria confere habilitação legal formal para assinar projetos estruturais e laudos de vasos de pressão (NR-13) perante o CREA?",
+          "pt-BR": "CENÁRIO 10: Conforme as diretrizes de integridade e conformidade do AGENTS.md da ProTreinamentos, a aprovação neste módulo de curso livre de Geometria Espacial Aplicada à Caldeiraria confere habilitação legal formal para assinar projetos estruturais e laudos de vasos de pressão (NR-13) perante o CREA?",
           "en": "SCENARIO 10: In strict compliance with AGENTS.md permanent governance, does passing this online course on Spatial Geometry for Boilermaking confer statutory legal licensing to sign structural designs and pressure vessel compliance reports (NR-13) before the engineering board (CREA)?",
           "es": "ESCENARIO 10: Según las directrices del AGENTS.md, ¿aprobar este curso online de Geometría Espacial otorga atribución legal para firmar proyectos estructurales y memorias de cálculo de recipientes a presión (NR-13) ante el CREA?",
         },
@@ -1466,8 +1466,8 @@ finalAssessment: {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Absurdo jurídico e terminantemente vedado pelas regras de governança e integridade da RSS3.",
-              "en": "Legally impossible and strictly banned by RSS3 governance.",
+              "pt-BR": "Absurdo jurídico e terminantemente vedado pelas regras de governança e integridade da ProTreinamentos.",
+              "en": "Legally impossible and strictly banned by ProTreinamentos governance.",
               "es": "Absurdo e ilegal.",
             },
           },

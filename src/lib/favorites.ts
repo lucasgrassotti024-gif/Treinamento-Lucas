@@ -1,10 +1,10 @@
-/**
- * Sistema de Favoritos de Cursos da RSS3 Treinamentos
+﻿/**
+ * Sistema de Favoritos de Cursos da ProTreinamentos
  * Sincronizado reativamente com localStorage sem causar re-render cascata ou SSR mismatch.
  */
 
-const FAVORITES_STORAGE_KEY = "rss3_demo_favorites_v1";
-const FAVORITES_EVENT_NAME = "rss3_demo_favorites_change";
+const FAVORITES_STORAGE_KEY = "pt_demo_favorites_v1";
+const FAVORITES_EVENT_NAME = "pt_demo_favorites_change";
 
 let cachedRaw: string | null = null;
 let cachedFavorites: string[] = [];

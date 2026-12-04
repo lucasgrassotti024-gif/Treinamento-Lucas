@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 
 interface IllustrationProps {
   className?: string;
@@ -205,7 +205,7 @@ export function DiagramColorTableNBR6493({ className = "w-full max-w-2xl mx-auto
             </div>
             <div className="min-w-0">
               <span className="text-xs font-bold text-white block truncate">{item.text}</span>
-              <p className="text-[11px] text-blue-300 font-medium line-clamp-1">{item.fluid}</p>
+              <p className="text-[11px] text-emerald-300 font-medium line-clamp-1">{item.fluid}</p>
               <p className="text-[10px] text-slate-400 line-clamp-1 mt-0.5">{item.risk}</p>
             </div>
           </div>

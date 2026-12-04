@@ -1,4 +1,4 @@
-import { DEMO_COURSES, DEMO_MBAS, DEMO_SCHOOLS } from "@/lib/mock-data";
+﻿import { DEMO_COURSES, DEMO_MBAS, DEMO_SCHOOLS } from "@/lib/mock-data";
 
 export interface AICardAttachment {
   type: "course" | "mba" | "exam" | "certificate";
@@ -99,7 +99,7 @@ export function getLocalAIResponse(userText: string, locale: "pt-BR" | "en" | "e
   // 3. Perguntas de identidade ("quem é você")
   if (/quem\s+(e|eh)\s+voce|qual\s+o?\s*seu\s+nome|o\s+que\s+voce\s+faz/i.test(normalized)) {
     return {
-      text: "Sou o Copiloto da RSS3 Treinamentos. Estou aqui para te ajudar a encontrar cursos, tirar dúvidas sobre normas técnicas e te orientar sobre certificados.",
+      text: "Sou o Copiloto da ProTreinamentos. Estou aqui para te ajudar a encontrar cursos, tirar dúvidas sobre normas técnicas e te orientar sobre certificados.",
       suggestedActions: [{ label: "Ver Catálogo", href: "/catalogo" }],
       topic: "general",
     };
@@ -134,7 +134,7 @@ export function getLocalAIResponse(userText: string, locale: "pt-BR" | "en" | "e
   // 6. Certificados e Validação ("onde vejo meu certificado", "como emitir certificado", "como validar")
   if (/certificado|diploma|validar|autenticidade|codigo.*canonico/i.test(normalized)) {
     return {
-      text: "Seus certificados de conclusão ficam salvos na aba Certificados do menu superior assim que você completa o curso e obtém nota igual ou superior a 70% na avaliação. Cada certificado possui código de validação pública no padrão RSS3.",
+      text: "Seus certificados de conclusão ficam salvos na aba Certificados do menu superior assim que você completa o curso e obtém nota igual ou superior a 70% na avaliação. Cada certificado possui código de validação pública no padrão ProTreinamentos.",
       suggestedActions: [
         { label: "Meus Certificados", href: "/certificados" },
         { label: "Validar Código Público", href: "/validar" },

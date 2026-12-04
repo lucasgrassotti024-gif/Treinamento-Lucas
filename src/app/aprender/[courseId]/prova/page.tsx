@@ -108,7 +108,7 @@ export default function CourseExamPage() {
             <span><T>Voltar para Detalhes do Curso</T></span>
           </Link>
 
-          <span className="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-blue-100 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300">
+          <span className="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300">
             {course.schoolName[locale]}
           </span>
         </div>
@@ -117,7 +117,7 @@ export default function CourseExamPage() {
         <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6">
             <div>
-              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-1.5">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1.5">
                 <FileCheck2 className="w-4 h-4" />
                 <span><T>Exame Oficial de Conclusão Teórica</T></span>
               </div>
@@ -142,7 +142,7 @@ export default function CourseExamPage() {
               <div className="h-7 w-px bg-slate-200 dark:bg-slate-700" />
               <div className="text-center">
                 <p className="text-[10px] uppercase font-bold text-slate-500 dark:text-slate-400"><T>Tempo Restante</T></p>
-                <p className={`text-lg font-black font-mono ${secondsLeft < 300 ? "text-red-600 animate-pulse" : "text-blue-600 dark:text-blue-400"}`}>
+                <p className={`text-lg font-black font-mono ${secondsLeft < 300 ? "text-red-600 animate-pulse" : "text-emerald-600 dark:text-emerald-400"}`}>
                   {formatTimer(secondsLeft)}
                 </p>
               </div>
@@ -175,7 +175,7 @@ export default function CourseExamPage() {
                     </h2>
                     <p className="text-xs sm:text-sm mt-0.5 opacity-90 leading-relaxed">
                       {isApproved
-                        ? `Você acertou ${correctCount} de ${totalQuestions} questões (${scorePercent}% de aproveitamento), superando a nota de corte de ${passingScore}%. Seu Certificado Oficial RSS3 foi emitido e você recebeu +250 XP!`
+                        ? `Você acertou ${correctCount} de ${totalQuestions} questões (${scorePercent}% de aproveitamento), superando a nota de corte de ${passingScore}%. Seu Certificado Oficial ProTreinamentos foi emitido e você recebeu +250 XP!`
                         : `Você atingiu ${scorePercent}% de aproveitamento (${correctCount}/${totalQuestions} acertos). A nota mínima para aprovação é ${passingScore}%. Analise as fundamentações técnicas abaixo e revise os módulos correspondentes antes de uma nova tentativa.`}
                     </p>
 
@@ -208,7 +208,7 @@ export default function CourseExamPage() {
                       )}
                       <Link
                         href="/dashboard"
-                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-blue-600 text-white text-xs font-bold hover:bg-blue-700 transition-colors shadow-xs"
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-700 transition-colors shadow-xs"
                       >
                         <Award className="w-3.5 h-3.5" />
                         <span><T>Ir para o Dashboard</T></span>
@@ -236,7 +236,7 @@ export default function CourseExamPage() {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-2.5">
             <span className="text-xs font-bold text-slate-800 dark:text-slate-200">
               Progresso das Respostas:{" "}
-              <strong className="text-blue-600 dark:text-blue-400">
+              <strong className="text-emerald-600 dark:text-emerald-400">
                 {Object.keys(userAnswers).length} de {exam.questions.length} Respondidas
               </strong>
             </span>
@@ -284,7 +284,7 @@ export default function CourseExamPage() {
                 className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-7 shadow-xs space-y-4 scroll-mt-28"
               >
                 <div className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-950/80 text-blue-700 dark:text-blue-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                  <span className="w-6 h-6 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
                     {qIdx + 1}
                   </span>
                   <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white leading-snug">
@@ -298,11 +298,11 @@ export default function CourseExamPage() {
                     const isSelected = selectedOptId === opt.id;
 
                     let btnStyle =
-                      "border-slate-200 dark:border-slate-800 hover:border-blue-400 dark:hover:border-blue-500 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200";
+                      "border-slate-200 dark:border-slate-800 hover:border-emerald-400 dark:hover:border-emerald-500 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200";
 
                     if (isSelected && !submitted) {
                       btnStyle =
-                        "border-blue-600 bg-blue-50/70 dark:bg-blue-950/60 text-blue-900 dark:text-blue-200 font-semibold";
+                        "border-emerald-600 bg-emerald-50/70 dark:bg-emerald-950/60 text-emerald-900 dark:text-emerald-200 font-semibold";
                     }
 
                     if (submitted) {
@@ -385,7 +385,7 @@ export default function CourseExamPage() {
               }}
               className={`w-full sm:w-auto px-8 py-3 rounded-xl font-bold text-xs uppercase tracking-wider transition-all shadow-md ${
                 allAnswered
-                  ? "bg-blue-600 hover:bg-blue-700 text-white cursor-pointer hover:shadow-lg"
+                  ? "bg-emerald-600 hover:bg-emerald-700 text-white cursor-pointer hover:shadow-lg"
                   : "bg-slate-200 dark:bg-slate-800 text-slate-400 cursor-not-allowed"
               }`}
             >

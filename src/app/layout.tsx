@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import React from "react";
 import "./globals.css";
 import { AppProvider } from "@/context/app-context";
@@ -7,11 +7,11 @@ import { Footer } from "@/components/layout/footer";
 
 export const metadata: Metadata = {
   title: {
-    default: "RSS3 Treinamentos",
-    template: "%s | RSS3 Treinamentos",
+    default: "ProTreinamentos",
+    template: "%s | ProTreinamentos",
   },
   description:
-    "Plataforma de treinamentos técnicos industriais, gestão de riscos operacionais e matriz de competências da RSS3 Soluções Industriais LTDA.",
+    "Plataforma de treinamentos técnicos industriais, gestão de riscos operacionais e matriz de competências da ProTreinamentos Soluções Industriais",
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },
@@ -34,7 +34,7 @@ export default function RootLayout({
           <React.Suspense
             fallback={
               <div className="flex-1 flex items-center justify-center min-h-[50vh]">
-                <div className="w-8 h-8 border-4 border-blue-600 border-t-transparent rounded-full animate-spin" />
+                <div className="w-8 h-8 border-4 border-emerald-600 border-t-transparent rounded-full animate-spin" />
               </div>
             }
           >

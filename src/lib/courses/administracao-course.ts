@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const administracaoCourseData: CourseDemonstration = {
   id: "c-fundamentos-administracao-gestao",
@@ -14,9 +14,9 @@ export const administracaoCourseData: CourseDemonstration = {
     "es": "Capacitación en administración y gestión empresarial: evolución de las teorías administrativas, funciones gerenciales (Planificar, Organizar, Dirigir y Controlar), liderazgo y cultura organizacional.",
   },
   longDescription: {
-    "pt-BR": "O curso de Fundamentos de Administração & Gestão Estratégica da RSS3 Treinamentos foi estruturado para desenvolver visão holística e competências executivas em líderes de contrato, assistentes administrativos, planejadores de manutenção, engenheiros e encarregados operacionais. O programa cobre as 3 grandes unidades da ciência da administração: desde as origens industriais e teorias clássicas da administração científica, passando pelo desenho de estruturas organizacionais, departamentalização, delegação e liderança comportamental, até os modernos sistemas de governança, estratégia corporativa, matriz SWOT, controle de indicadores e tomada de decisão fundamentada em dados.",
-    "en": "The RSS3 Fundamentals of Business Management course develops executive acumen for site contract managers, project controllers, maintenance planners, and operational leads. Covers classical management theory, organizational structural design, departmentalization, delegation, behavioral leadership models, SWOT analysis, KPI performance monitoring, and governance.",
-    "es": "Capacitación directiva para supervisores, jefes de contrato y planificadores de RSS3. Desarrolla competencias en estructura organizacional, liderazgo, control de gestión y toma de decisiones estratégicas.",
+    "pt-BR": "O curso de Fundamentos de Administração & Gestão Estratégica da ProTreinamentos foi estruturado para desenvolver visão holística e competências executivas em líderes de contrato, assistentes administrativos, planejadores de manutenção, engenheiros e encarregados operacionais. O programa cobre as 3 grandes unidades da ciência da administração: desde as origens industriais e teorias clássicas da administração científica, passando pelo desenho de estruturas organizacionais, departamentalização, delegação e liderança comportamental, até os modernos sistemas de governança, estratégia corporativa, matriz SWOT, controle de indicadores e tomada de decisão fundamentada em dados.",
+    "en": "The ProTreinamentos Fundamentals of Business Management course develops executive acumen for site contract managers, project controllers, maintenance planners, and operational leads. Covers classical management theory, organizational structural design, departmentalization, delegation, behavioral leadership models, SWOT analysis, KPI performance monitoring, and governance.",
+    "es": "Capacitación directiva para supervisores, jefes de contrato y planificadores de ProTreinamentos. Desarrolla competencias en estructura organizacional, liderazgo, control de gestión y toma de decisiones estratégicas.",
   },
   schoolId: "gestao-lideranca",
   schoolName: {
@@ -49,10 +49,10 @@ export const administracaoCourseData: CourseDemonstration = {
   },
   modulesCount: 3,
   lessonsCount: 12,
-  thumbnailGradient: "from-blue-950 via-slate-900 to-indigo-950",
+  thumbnailGradient: "from-emerald-950 via-slate-900 to-indigo-950",
   coverImage: "/images/courses/administracao.jpg",
   categories: ["gestao-produtividade", "qualidade-processos"],
-  badgeCode: "ADM-RSS3",
+  badgeCode: "ADM-ProTreinamentos",
   updatedAtDate: "2026-10-17",
   modules: [
     {
@@ -565,9 +565,9 @@ export const administracaoCourseData: CourseDemonstration = {
         id: "q-adm-1",
         order: 1,
         question: {
-          "pt-BR": "Cenário Operacional: Em um contrato de prestação de serviços industriais de grande porte, a diretoria da RSS3 revisa os métodos de produtividade no chão de fábrica e a estrutura corporativa de comando. Ao comparar a Administração Científica de Frederick Taylor com a Teoria Clássica de Henri Fayol, qual é a distinção metodológica e estrutural correta entre essas duas correntes?",
-          "en": "Operational Scenario: In a major industrial plant contract, RSS3 leadership reviews shop-floor productivity methods and corporate command hierarchy. Comparing Taylor's Scientific Management with Fayol's Classical Theory, what is the exact methodological and structural distinction?",
-          "es": "Escenario Operativo: En un contrato industrial de gran escala, la dirección de RSS3 revisa la productividad en planta y la estructura de mando. Comparando la Administración Científica de Taylor con la Teoría Clásica de Fayol, ¿cuál es la distinción metodológica y estructural correcta?",
+          "pt-BR": "Cenário Operacional: Em um contrato de prestação de serviços industriais de grande porte, a diretoria da ProTreinamentos revisa os métodos de produtividade no chão de fábrica e a estrutura corporativa de comando. Ao comparar a Administração Científica de Frederick Taylor com a Teoria Clássica de Henri Fayol, qual é a distinção metodológica e estrutural correta entre essas duas correntes?",
+          "en": "Operational Scenario: In a major industrial plant contract, ProTreinamentos leadership reviews shop-floor productivity methods and corporate command hierarchy. Comparing Taylor's Scientific Management with Fayol's Classical Theory, what is the exact methodological and structural distinction?",
+          "es": "Escenario Operativo: En un contrato industrial de gran escala, la dirección de ProTreinamentos revisa la productividad en planta y la estructura de mando. Comparando la Administración Científica de Taylor con la Teoría Clásica de Fayol, ¿cuál es la distinción metodológica y estructural correcta?",
         },
         options: [
           {
@@ -632,9 +632,9 @@ export const administracaoCourseData: CourseDemonstration = {
         id: "q-adm-2",
         order: 2,
         question: {
-          "pt-BR": "Cenário Operacional: No gerenciamento diário de um contrato industrial na RSS3, o gestor de contrato aplica o ciclo do Processo Administrativo contemporâneo (PODC: Planejar, Organizar, Dirigir e Controlar). Quando o gestor aloca os caminhões de hidrojato, define a escala de revezamento das frentes de serviço e distribui os equipamentos de proteção e ferramental entre as equipes, qual função do PODC ele está executando?",
-          "en": "Operational Scenario: In managing an active RSS3 plant maintenance contract, the site manager deploys the contemporary administrative cycle (POLC: Plan, Organize, Lead, Control). When allocating hydroblasting rigs, establishing shift rosters, and distributing safety equipment and toolsets across crews, which POLC function is being executed?",
-          "es": "Escenario Operativo: En la gestión de un contrato industrial en RSS3, el jefe de obra aplica el ciclo administrativo (PODC: Planificar, Organizar, Dirigir, Controlar). Al asignar camiones de hidrojet, definir los turnos de trabajo y distribuir equipos y herramientas entre las cuadrillas, ¿qué función del PODC está ejecutando?",
+          "pt-BR": "Cenário Operacional: No gerenciamento diário de um contrato industrial na ProTreinamentos, o gestor de contrato aplica o ciclo do Processo Administrativo contemporâneo (PODC: Planejar, Organizar, Dirigir e Controlar). Quando o gestor aloca os caminhões de hidrojato, define a escala de revezamento das frentes de serviço e distribui os equipamentos de proteção e ferramental entre as equipes, qual função do PODC ele está executando?",
+          "en": "Operational Scenario: In managing an active ProTreinamentos plant maintenance contract, the site manager deploys the contemporary administrative cycle (POLC: Plan, Organize, Lead, Control). When allocating hydroblasting rigs, establishing shift rosters, and distributing safety equipment and toolsets across crews, which POLC function is being executed?",
+          "es": "Escenario Operativo: En la gestión de un contrato industrial en ProTreinamentos, el jefe de obra aplica el ciclo administrativo (PODC: Planificar, Organizar, Dirigir, Controlar). Al asignar camiones de hidrojet, definir los turnos de trabajo y distribuir equipos y herramientas entre las cuadrillas, ¿qué función del PODC está ejecutando?",
         },
         options: [
           {
@@ -699,9 +699,9 @@ export const administracaoCourseData: CourseDemonstration = {
         id: "q-adm-3",
         order: 3,
         question: {
-          "pt-BR": "Cenário Operacional: No planejamento estratégico anual da RSS3, a liderança formula metas operacionais e de segurança utilizando a metodologia SMART. Analisando as propostas abaixo para a área de segurança do trabalho, qual delas atende rigorosamente a todos os critérios do padrão SMART?",
-          "en": "Operational Scenario: In RSS3's annual strategic review, leadership formulates operational and safety objectives using the SMART methodology. Analyzing the proposals below for workplace safety, which strictly fulfills all SMART criteria?",
-          "es": "Escenario Operativo: En la planificación estratégica anual de RSS3, la gerencia formula metas operativas y de seguridad mediante la metodología SMART. ¿Cuál de las siguientes propuestas cumple rigurosamente con los criterios SMART?",
+          "pt-BR": "Cenário Operacional: No planejamento estratégico anual da ProTreinamentos, a liderança formula metas operacionais e de segurança utilizando a metodologia SMART. Analisando as propostas abaixo para a área de segurança do trabalho, qual delas atende rigorosamente a todos os critérios do padrão SMART?",
+          "en": "Operational Scenario: In ProTreinamentos's annual strategic review, leadership formulates operational and safety objectives using the SMART methodology. Analyzing the proposals below for workplace safety, which strictly fulfills all SMART criteria?",
+          "es": "Escenario Operativo: En la planificación estratégica anual de ProTreinamentos, la gerencia formula metas operativas y de seguridad mediante la metodología SMART. ¿Cuál de las siguientes propuestas cumple rigurosamente con los criterios SMART?",
         },
         options: [
           {
@@ -766,9 +766,9 @@ export const administracaoCourseData: CourseDemonstration = {
         id: "q-adm-4",
         order: 4,
         question: {
-          "pt-BR": "Cenário Operacional: Na análise de ambiente competitivo da RSS3, a diretoria cruza as 5 Forças Competitivas de Michael Porter com a Matriz SWOT/FOFA. Ao avaliar que 'grandes clientes do setor de celulose e mineração concentram grande volume de compras e exigem prazos de pagamento de 90 dias com descontos agressivos sob pena de trocar de fornecedor', qual força de Porter está em evidência?",
-          "en": "Operational Scenario: In competitive strategic analysis, RSS3 leadership synthesizes Michael Porter's 5 Forces with SWOT. Assessing that 'major pulp and mining clients aggregate vast purchasing volumes and dictate 90-day payment terms with aggressive discounts backed by switching threats', which Porter force is dominant?",
-          "es": "Escenario Operativo: En el análisis estratégico de RSS3 se evalúan las 5 Fuerzas de Porter junto a la matriz FODA. Al constatar que 'grandes clientes mineros y de celulosa concentran compras y exigen plazos de pago a 90 días con fuertes descuentos bajo amenaza de cambiar de proveedor', ¿qué fuerza de Porter predomina?",
+          "pt-BR": "Cenário Operacional: Na análise de ambiente competitivo da ProTreinamentos, a diretoria cruza as 5 Forças Competitivas de Michael Porter com a Matriz SWOT/FOFA. Ao avaliar que 'grandes clientes do setor de celulose e mineração concentram grande volume de compras e exigem prazos de pagamento de 90 dias com descontos agressivos sob pena de trocar de fornecedor', qual força de Porter está em evidência?",
+          "en": "Operational Scenario: In competitive strategic analysis, ProTreinamentos leadership synthesizes Michael Porter's 5 Forces with SWOT. Assessing that 'major pulp and mining clients aggregate vast purchasing volumes and dictate 90-day payment terms with aggressive discounts backed by switching threats', which Porter force is dominant?",
+          "es": "Escenario Operativo: En el análisis estratégico de ProTreinamentos se evalúan las 5 Fuerzas de Porter junto a la matriz FODA. Al constatar que 'grandes clientes mineros y de celulosa concentran compras y exigen plazos de pago a 90 días con fuertes descuentos bajo amenaza de cambiar de proveedor', ¿qué fuerza de Porter predomina?",
         },
         options: [
           {
@@ -808,8 +808,8 @@ export const administracaoCourseData: CourseDemonstration = {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Incorreto. A relação descrita ocorre entre a RSS3 e seus contratantes industriais.",
-              "en": "Incorrect. The scenario describes the commercial relationship between RSS3 and industrial client buyers.",
+              "pt-BR": "Incorreto. A relação descrita ocorre entre a ProTreinamentos e seus contratantes industriais.",
+              "en": "Incorrect. The scenario describes the commercial relationship between ProTreinamentos and industrial client buyers.",
               "es": "Incorrecto. El caso trata sobre la relación comercial con los clientes industriales.",
             },
           },
@@ -833,9 +833,9 @@ export const administracaoCourseData: CourseDemonstration = {
         id: "q-adm-5",
         order: 5,
         question: {
-          "pt-BR": "Cenário Operacional: Na gestão financeira de operações industriais, a gerência da RSS3 analisa a estrutura de custos de uma nova base regional: Custos Fixos mensais (aluguel, equipe administrativa, seguros e depreciação) = R$ 120.000,00; Margem de Contribuição Média por metro quadrado de pintura e jateamento faturado = R$ 40,00/m² (Preço de Venda R$ 90,00 - Custo Variável de R$ 50,00). Qual é o Ponto de Equilíbrio Operacional (Break-even Point) em volume físico mensal necessário para a base cobrir seus custos sem prejuízo?",
-          "en": "Operational Scenario: In regional financial modeling, RSS3 analyzes cost structure: Monthly Fixed Costs (depreciation, yard lease, overhead) = R$ 120,000; Unit Contribution Margin for blasting/painting = R$ 40.00/m² (Price R$ 90.00 - Variable Cost R$ 50.00). What is the monthly Break-Even Point in volume for the yard to cover all costs with zero loss?",
-          "es": "Escenario Operativo: En el análisis financiero de una base operativa de RSS3: Costos Fijos mensuales = R$ 120.000; Margen de Contribución por m² de pintura = R$ 40,00/m² (Precio R$ 90,00 - Costo Variable R$ 50,00). ¿Cuál es el Punto de Equilibrio mensual en m² para no tener pérdidas?",
+          "pt-BR": "Cenário Operacional: Na gestão financeira de operações industriais, a gerência da ProTreinamentos analisa a estrutura de custos de uma nova base regional: Custos Fixos mensais (aluguel, equipe administrativa, seguros e depreciação) = R$ 120.000,00; Margem de Contribuição Média por metro quadrado de pintura e jateamento faturado = R$ 40,00/m² (Preço de Venda R$ 90,00 - Custo Variável de R$ 50,00). Qual é o Ponto de Equilíbrio Operacional (Break-even Point) em volume físico mensal necessário para a base cobrir seus custos sem prejuízo?",
+          "en": "Operational Scenario: In regional financial modeling, ProTreinamentos analyzes cost structure: Monthly Fixed Costs (depreciation, yard lease, overhead) = R$ 120,000; Unit Contribution Margin for blasting/painting = R$ 40.00/m² (Price R$ 90.00 - Variable Cost R$ 50.00). What is the monthly Break-Even Point in volume for the yard to cover all costs with zero loss?",
+          "es": "Escenario Operativo: En el análisis financiero de una base operativa de ProTreinamentos: Costos Fijos mensuales = R$ 120.000; Margen de Contribución por m² de pintura = R$ 40,00/m² (Precio R$ 90,00 - Costo Variable R$ 50,00). ¿Cuál es el Punto de Equilibrio mensual en m² para no tener pérdidas?",
         },
         options: [
           {
@@ -900,9 +900,9 @@ export const administracaoCourseData: CourseDemonstration = {
         id: "q-adm-6",
         order: 6,
         question: {
-          "pt-BR": "Cenário Operacional: Na tomada de decisão de investimento da diretoria da RSS3 para modernização tecnológica, surge a discussão entre despesas operacionais correntes (OPEX) e despesas de capital em ativos fixos (CAPEX). Qual das seguintes transações caracteriza legitimamente um desembolso de CAPEX para a empresa?",
-          "en": "Operational Scenario: In capital budgeting at RSS3 for technological upgrades, management debates OPEX vs CAPEX allocation. Which of the following transactions legitimately constitutes CAPEX expenditure?",
-          "es": "Escenario Operativo: En el presupuesto de inversión de RSS3, la dirección evalúa gastos operativos (OPEX) frente a inversiones de capital (CAPEX). ¿Cuál de las siguientes operaciones representa legítimamente un desembolso de CAPEX?",
+          "pt-BR": "Cenário Operacional: Na tomada de decisão de investimento da diretoria da ProTreinamentos para modernização tecnológica, surge a discussão entre despesas operacionais correntes (OPEX) e despesas de capital em ativos fixos (CAPEX). Qual das seguintes transações caracteriza legitimamente um desembolso de CAPEX para a empresa?",
+          "en": "Operational Scenario: In capital budgeting at ProTreinamentos for technological upgrades, management debates OPEX vs CAPEX allocation. Which of the following transactions legitimately constitutes CAPEX expenditure?",
+          "es": "Escenario Operativo: En el presupuesto de inversión de ProTreinamentos, la dirección evalúa gastos operativos (OPEX) frente a inversiones de capital (CAPEX). ¿Cuál de las siguientes operaciones representa legítimamente un desembolso de CAPEX?",
         },
         options: [
           {
@@ -967,9 +967,9 @@ export const administracaoCourseData: CourseDemonstration = {
         id: "q-adm-7",
         order: 7,
         question: {
-          "pt-BR": "Cenário Operacional: Sob a ótica da Teoria dos Dois Fatores de Frederick Herzberg aplicada à liderança de equipes operacionais na RSS3, qual é a distinção fundamental entre 'Fatores Higiênicos' e 'Fatores Motivacionais' no engajamento dos colaboradores?",
-          "en": "Operational Scenario: Applying Herzberg's Two-Factor Theory to frontline workforce leadership at RSS3, what is the core distinction between 'Hygiene Factors' and 'Motivator Factors' regarding worker engagement?",
-          "es": "Escenario Operativo: Bajo la Teoría Bifactorial de Herzberg aplicada a cuadrillas operativas en RSS3, ¿cuál es la diferencia fundamental entre 'Factores Higiénicos' y 'Factores Motivacionales'?",
+          "pt-BR": "Cenário Operacional: Sob a ótica da Teoria dos Dois Fatores de Frederick Herzberg aplicada à liderança de equipes operacionais na ProTreinamentos, qual é a distinção fundamental entre 'Fatores Higiênicos' e 'Fatores Motivacionais' no engajamento dos colaboradores?",
+          "en": "Operational Scenario: Applying Herzberg's Two-Factor Theory to frontline workforce leadership at ProTreinamentos, what is the core distinction between 'Hygiene Factors' and 'Motivator Factors' regarding worker engagement?",
+          "es": "Escenario Operativo: Bajo la Teoría Bifactorial de Herzberg aplicada a cuadrillas operativas en ProTreinamentos, ¿cuál es la diferencia fundamental entre 'Factores Higiénicos' y 'Factores Motivacionales'?",
         },
         options: [
           {
@@ -1034,9 +1034,9 @@ export const administracaoCourseData: CourseDemonstration = {
         id: "q-adm-8",
         order: 8,
         question: {
-          "pt-BR": "Cenário Operacional: Em Governança Corporativa e Gestão ESG (Environmental, Social and Governance) aplicada aos contratos de engenharia e manutenção da RSS3, quais são os 4 pilares universalmente aceitos pelas melhores práticas de mercado (IBGC / OECD)?",
-          "en": "Operational Scenario: In Corporate Governance and ESG stewardship applied to RSS3 engineering contracts, what are the 4 foundational pillars recognized under international best practices (OECD / IBGC)?",
-          "es": "Escenario Operativo: En Gobierno Corporativo y gestión ESG aplicada a contratos de ingeniería en RSS3, ¿cuáles son los 4 pilares universalmente reconocidos por las mejores prácticas (OCDE / IBGC)?",
+          "pt-BR": "Cenário Operacional: Em Governança Corporativa e Gestão ESG (Environmental, Social and Governance) aplicada aos contratos de engenharia e manutenção da ProTreinamentos, quais são os 4 pilares universalmente aceitos pelas melhores práticas de mercado (IBGC / OECD)?",
+          "en": "Operational Scenario: In Corporate Governance and ESG stewardship applied to ProTreinamentos engineering contracts, what are the 4 foundational pillars recognized under international best practices (OECD / IBGC)?",
+          "es": "Escenario Operativo: En Gobierno Corporativo y gestión ESG aplicada a contratos de ingeniería en ProTreinamentos, ¿cuáles son los 4 pilares universalmente reconocidos por las mejores prácticas (OCDE / IBGC)?",
         },
         options: [
           {
@@ -1076,9 +1076,9 @@ export const administracaoCourseData: CourseDemonstration = {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Incorreto e criminoso. Atenta contra o Código Penal e as diretrizes permanentes da RSS3.",
-              "en": "Incorrect and criminal. Breaches statutory penal codes and RSS3 core compliance rules.",
-              "es": "Incorrecto y delictivo. Viola las leyes y los códigos de conducta de RSS3.",
+              "pt-BR": "Incorreto e criminoso. Atenta contra o Código Penal e as diretrizes permanentes da ProTreinamentos.",
+              "en": "Incorrect and criminal. Breaches statutory penal codes and ProTreinamentos core compliance rules.",
+              "es": "Incorrecto y delictivo. Viola las leyes y los códigos de conducta de ProTreinamentos.",
             },
           },
           {
@@ -1101,9 +1101,9 @@ export const administracaoCourseData: CourseDemonstration = {
         id: "q-adm-9",
         order: 9,
         question: {
-          "pt-BR": "Cenário Operacional: Na gestão de contratos industriais, o gestor da RSS3 deve controlar a conformidade trabalhista, tributária e previdenciária de suas equipes e subcontratados. Ao término de cada mês, para faturar a medição dos serviços executados perante clientes industriais de grande porte (como a CMPC), qual pacote documental de governança é mandatório apresentar?",
-          "en": "Operational Scenario: In industrial contract administration, the RSS3 manager must verify labor, tax, and social security compliance for all deployed personnel. At month end, to release progress payments from major industrial clients (such as CMPC), which governance documentation package is mandatory?",
-          "es": "Escenario Operativo: En la administración de contratos industriales, el jefe de RSS3 debe asegurar el cumplimiento laboral, fiscal y previsional de su personal. Al cierre mensual, para facturar a clientes de alta exigencia (como CMPC), ¿qué paquete documental es obligatorio presentar?",
+          "pt-BR": "Cenário Operacional: Na gestão de contratos industriais, o gestor da ProTreinamentos deve controlar a conformidade trabalhista, tributária e previdenciária de suas equipes e subcontratados. Ao término de cada mês, para faturar a medição dos serviços executados perante clientes industriais de grande porte (como a CMPC), qual pacote documental de governança é mandatório apresentar?",
+          "en": "Operational Scenario: In industrial contract administration, the ProTreinamentos manager must verify labor, tax, and social security compliance for all deployed personnel. At month end, to release progress payments from major industrial clients (such as CMPC), which governance documentation package is mandatory?",
+          "es": "Escenario Operativo: En la administración de contratos industriales, el jefe de ProTreinamentos debe asegurar el cumplimiento laboral, fiscal y previsional de su personal. Al cierre mensual, para facturar a clientes de alta exigencia (como CMPC), ¿qué paquete documental es obligatorio presentar?",
         },
         options: [
           {
@@ -1168,9 +1168,9 @@ export const administracaoCourseData: CourseDemonstration = {
         id: "q-adm-10",
         order: 10,
         question: {
-          "pt-BR": "Diretrizes Permanentes RSS3 e Conformidade Regulatória: Ao ser aprovado nesta Avaliação Final do curso de Fundamentos de Administração e Gestão na modalidade EAD na plataforma RSS3 Treinamentos, qual é o alcance legal do certificado emitido?",
-          "en": "RSS3 Permanent Guidelines & Regulatory Compliance: Upon passing this Final Assessment in Management and Administration Fundamentals on the RSS3 Treinamentos EAD platform, what is the legal validity of the certificate?",
-          "es": "Directrices Permanentes de RSS3 y Cumplimiento Normativo: Al aprobar esta Evaluación Final de Fundamentos de Administración y Gestión en modalidad EAD en RSS3 Treinamentos, ¿cuál es el alcance legal del certificado emitido?",
+          "pt-BR": "Diretrizes Permanentes ProTreinamentos e Conformidade Regulatória: Ao ser aprovado nesta Avaliação Final do curso de Fundamentos de Administração e Gestão na modalidade EAD na plataforma ProTreinamentos, qual é o alcance legal do certificado emitido?",
+          "en": "ProTreinamentos Permanent Guidelines & Regulatory Compliance: Upon passing this Final Assessment in Management and Administration Fundamentals on the ProTreinamentos EAD platform, what is the legal validity of the certificate?",
+          "es": "Directrices Permanentes de ProTreinamentos y Cumplimiento Normativo: Al aprobar esta Evaluación Final de Fundamentos de Administración y Gestión en modalidad EAD en ProTreinamentos, ¿cuál es el alcance legal del certificado emitido?",
         },
         options: [
           {

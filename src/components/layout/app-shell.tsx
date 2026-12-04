@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T, translateUi } from "@/components/tr";
@@ -34,15 +34,15 @@ interface AppShellProps {
 // Funções de sincronização externa para estado recolhido da sidebar
 function subscribeSidebar(callback: () => void) {
   if (typeof window === "undefined") return () => { };
-  window.addEventListener("rss3_sidebar_change", callback);
+  window.addEventListener("pt_sidebar_change", callback);
   return () => {
-    window.removeEventListener("rss3_sidebar_change", callback);
+    window.removeEventListener("pt_sidebar_change", callback);
   };
 }
 
 function getSidebarSnapshot(): boolean {
   try {
-    return localStorage.getItem("rss3_sidebar_collapsed") === "true";
+    return localStorage.getItem("pt_sidebar_collapsed") === "true";
   } catch {
     return false;
   }
@@ -81,8 +81,8 @@ export function AppShell({ children }: AppShellProps) {
 
   const setCollapsed = (val: boolean) => {
     try {
-      localStorage.setItem("rss3_sidebar_collapsed", val ? "true" : "false");
-      window.dispatchEvent(new Event("rss3_sidebar_change"));
+      localStorage.setItem("pt_sidebar_collapsed", val ? "true" : "false");
+      window.dispatchEvent(new Event("pt_sidebar_change"));
     } catch {
       // storage restrito
     }
@@ -154,16 +154,16 @@ export function AppShell({ children }: AppShellProps) {
               onClick={() => setMobileOpen(false)}
               className="flex items-center gap-3 overflow-hidden group min-w-0"
             >
-              <div className="w-10 h-10 rounded-xl bg-blue-900 dark:bg-blue-600 flex items-center justify-center text-white shadow-sm shrink-0 group-hover:scale-105 transition-transform">
-                <GraduationCap className="w-6 h-6 text-orange-400" />
+              <div className="w-10 h-10 rounded-xl bg-emerald-900 dark:bg-emerald-600 flex items-center justify-center text-white shadow-sm shrink-0 group-hover:scale-105 transition-transform">
+                <GraduationCap className="w-6 h-6 text-amber-400" />
               </div>
 
               <div className="flex flex-col min-w-0">
                 <div className="flex items-center gap-1">
-                  <span className="font-extrabold text-base tracking-tight text-blue-950 dark:text-white">
-                    RSS3
+                  <span className="font-extrabold text-base tracking-tight text-emerald-950 dark:text-white">
+                    ProTreinamentos
                   </span>
-                  <span className="font-semibold text-base tracking-tight text-orange-600 dark:text-orange-400">
+                  <span className="font-semibold text-base tracking-tight text-amber-600 dark:text-amber-400">
                     <T>Treinamentos</T>
                   </span>
                 </div>
@@ -182,7 +182,7 @@ export function AppShell({ children }: AppShellProps) {
             aria-label={collapsed ? "Expandir menu lateral" : "Diminuir menu lateral"}
           >
             {collapsed ? (
-              <ChevronRight className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+              <ChevronRight className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
             ) : (
               <ChevronLeft className="w-4 h-4 text-slate-600 dark:text-slate-300" />
             )}
@@ -220,13 +220,13 @@ export function AppShell({ children }: AppShellProps) {
                       href={item.href}
                       onClick={() => setMobileOpen(false)}
                       className={`flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-semibold transition-all ${isActive
-                          ? "bg-blue-50 dark:bg-blue-950/50 text-blue-900 dark:text-blue-300 shadow-xs border border-blue-200/80 dark:border-blue-900/60"
+                          ? "bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-300 shadow-xs border border-emerald-200/80 dark:border-emerald-900/60"
                           : "text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white"
                         } ${collapsed ? "justify-center" : ""}`}
                     >
                       <Icon
                         className={`w-5 h-5 shrink-0 ${isActive
-                            ? "text-blue-600 dark:text-blue-400"
+                            ? "text-emerald-600 dark:text-emerald-400"
                             : "text-slate-400 group-hover/nav:text-slate-600 dark:group-hover/nav:text-slate-200"
                           }`}
                       />
@@ -259,7 +259,7 @@ export function AppShell({ children }: AppShellProps) {
                 className="flex items-center gap-2.5 p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group"
                 title={collapsed ? currentUser.name : undefined}
               >
-                <div className="w-8 h-8 rounded-full bg-blue-900 dark:bg-blue-600 text-white flex items-center justify-center font-bold text-xs shrink-0 shadow-xs group-hover:ring-2 group-hover:ring-blue-400">
+                <div className="w-8 h-8 rounded-full bg-emerald-900 dark:bg-emerald-600 text-white flex items-center justify-center font-bold text-xs shrink-0 shadow-xs group-hover:ring-2 group-hover:ring-emerald-400">
                   {currentUser.name.charAt(0)}
                 </div>
                 {(!collapsed || mobileOpen) && (
@@ -270,7 +270,7 @@ export function AppShell({ children }: AppShellProps) {
                     <div className="text-[10px] text-slate-500 dark:text-slate-400 truncate flex items-center gap-1.5">
                       <span>{currentUser.roleName[locale]}</span>
                       <span>•</span>
-                      <span className="text-orange-600 dark:text-orange-400 font-semibold">N{currentUser.level}</span>
+                      <span className="text-amber-600 dark:text-amber-400 font-semibold">N{currentUser.level}</span>
                     </div>
                   </div>
                 )}
@@ -308,18 +308,18 @@ export function AppShell({ children }: AppShellProps) {
 
             {/* Logo compacto no mobile */}
             <Link href="/" className="lg:hidden flex items-center gap-2">
-              <div className="w-7 h-7 rounded-lg bg-blue-900 dark:bg-blue-600 flex items-center justify-center text-white">
-                <GraduationCap className="w-4 h-4 text-orange-400" />
+              <div className="w-7 h-7 rounded-lg bg-emerald-900 dark:bg-emerald-600 flex items-center justify-center text-white">
+                <GraduationCap className="w-4 h-4 text-amber-400" />
               </div>
               <span className="font-extrabold text-sm text-slate-900 dark:text-white">
-                RSS3 Treinamentos
+                ProTreinamentos
               </span>
             </Link>
 
             {/* Identificação Institucional Desktop */}
             <div className="hidden lg:flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 font-medium">
               <span className="font-semibold text-slate-900 dark:text-white">
-                <T>RSS3 Soluções Industriais</T>
+                <T>ProTreinamentos Soluções Industriais</T>
               </span>
               <span>•</span>
               <span><T>Plataforma Corporativa de Capacitação</T></span>
@@ -361,7 +361,7 @@ export function AppShell({ children }: AppShellProps) {
                   key={loc}
                   onClick={() => setLocale(loc)}
                   className={`px-2 py-1 text-xs font-bold rounded-md transition-colors ${locale === loc
-                      ? "bg-white dark:bg-slate-700 text-blue-900 dark:text-white shadow-xs"
+                      ? "bg-white dark:bg-slate-700 text-emerald-900 dark:text-white shadow-xs"
                       : "text-slate-500 hover:text-slate-900 dark:hover:text-white"
                     }`}
                   title={`Idioma: ${loc}`}
@@ -390,7 +390,7 @@ export function AppShell({ children }: AppShellProps) {
                   href="/dashboard"
                   className="flex items-center gap-2 p-1 sm:px-3 sm:py-1 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/60 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
                 >
-                  <div className="w-6 h-6 rounded-full bg-blue-900 dark:bg-blue-600 text-white flex items-center justify-center font-bold text-2xs shrink-0">
+                  <div className="w-6 h-6 rounded-full bg-emerald-900 dark:bg-emerald-600 text-white flex items-center justify-center font-bold text-2xs shrink-0">
                     {currentUser.name.charAt(0)}
                   </div>
                   <div className="hidden sm:flex flex-col text-left">
@@ -402,7 +402,7 @@ export function AppShell({ children }: AppShellProps) {
               ) : (
                 <Link
                   href="/login"
-                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-900 dark:bg-blue-600 text-white text-xs font-semibold hover:bg-blue-800 transition-colors shadow-xs"
+                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-900 dark:bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-800 transition-colors shadow-xs"
                 >
                   <User className="w-3.5 h-3.5" />
                   <span>{t.nav.login}</span>
@@ -429,7 +429,7 @@ export function AppShell({ children }: AppShellProps) {
                 key={item.href}
                 href={item.href}
                 className={`flex flex-col items-center justify-center py-1 px-2.5 rounded-xl transition-all ${isActive
-                    ? "text-blue-600 dark:text-blue-400 font-bold"
+                    ? "text-emerald-600 dark:text-emerald-400 font-bold"
                     : "text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200"
                   }`}
               >

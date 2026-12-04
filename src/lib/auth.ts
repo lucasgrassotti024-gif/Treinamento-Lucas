@@ -1,4 +1,4 @@
-import { UserDemonstration } from "@/types";
+﻿import { UserDemonstration } from "@/types";
 
 export interface StoredUserAccount {
   id: string;
@@ -21,9 +21,9 @@ export interface StoredUserAccount {
   createdAt: string;
 }
 
-const USERS_STORAGE_KEY = "rss3_registered_users_v1";
-const SESSION_STORAGE_KEY = "rss3_session_user_v1";
-const AUTH_EVENT_NAME = "rss3_auth_change";
+const USERS_STORAGE_KEY = "pt_registered_users_v1";
+const SESSION_STORAGE_KEY = "pt_session_user_v1";
+const AUTH_EVENT_NAME = "pt_auth_change";
 
 /**
  * Retorna as contas cadastradas no localStorage, incluindo as contas padrão

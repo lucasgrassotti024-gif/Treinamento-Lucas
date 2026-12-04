@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const nr12CourseData: CourseDemonstration = {
   id: "c-nr12-seguranca-maquinas-equipamentos",
@@ -14,9 +14,9 @@ export const nr12CourseData: CourseDemonstration = {
     "es": "Capacitación en NR-12: fundamentos normativos, mapas de riesgos mecánicos, resguardos fijos y móviles con enclavamiento, procedimientos de retiro seguro, permisos de trabajo (PT), bloqueo LOTO y primeros auxilios industriales.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de NR-12 da RSS3 Soluções Industriais estabelece os princípios fundamentais e as medidas de proteção mandatórias para resguardar a saúde e a integridade física dos trabalhadores em todas as fases de vida de máquinas e equipamentos industriais, incluindo fabricação, transporte, instalação, operação, ajuste, manutenção e desmonte. Alinhado às operações de alta criticidade da RSS3 em clientes como a CMPC, o curso aborda a física dos perigos mecânicos (esmagamento, cisalhamento, aprisionamento e projeção), categorias de segurança de sistemas de comando, redundância e intertravamento de segurança, critérios restritos de acesso e remoção de barreiras, emissão formal de Permissão de Trabalho (PT), isolamento de energias perigosas pelo método LOTO e resposta técnica imediata em primeiros socorros.",
-    "en": "The RSS3 NR-12 training delivers essential safety standards and mandatory protection measures to preserve workers' health across all machinery lifecycles in critical industrial sites. Covers mechanical hazard physics, control safety categories, interlocks, strict guard removal protocols, work permit authorization, hazardous energy isolation (LOTO), and rapid emergency response.",
-    "es": "El curso de NR-12 de RSS3 establece las directrices fundamentales para prevenir accidentes en maquinaria industrial. Abarca resguardos físicos, sistemas de enclavamiento, procedimientos seguros de mantenimiento, permisos de trabajo, bloqueo de fuentes de energía (LOTO) y primeros auxilios.",
+    "pt-BR": "O treinamento de NR-12 da ProTreinamentos Soluções Industriais estabelece os princípios fundamentais e as medidas de proteção mandatórias para resguardar a saúde e a integridade física dos trabalhadores em todas as fases de vida de máquinas e equipamentos industriais, incluindo fabricação, transporte, instalação, operação, ajuste, manutenção e desmonte. Alinhado às operações de alta criticidade da ProTreinamentos em clientes como a CMPC, o curso aborda a física dos perigos mecânicos (esmagamento, cisalhamento, aprisionamento e projeção), categorias de segurança de sistemas de comando, redundância e intertravamento de segurança, critérios restritos de acesso e remoção de barreiras, emissão formal de Permissão de Trabalho (PT), isolamento de energias perigosas pelo método LOTO e resposta técnica imediata em primeiros socorros.",
+    "en": "The ProTreinamentos NR-12 training delivers essential safety standards and mandatory protection measures to preserve workers' health across all machinery lifecycles in critical industrial sites. Covers mechanical hazard physics, control safety categories, interlocks, strict guard removal protocols, work permit authorization, hazardous energy isolation (LOTO), and rapid emergency response.",
+    "es": "El curso de NR-12 de ProTreinamentos establece las directrices fundamentales para prevenir accidentes en maquinaria industrial. Abarca resguardos físicos, sistemas de enclavamiento, procedimientos seguros de mantenimiento, permisos de trabajo, bloqueo de fuentes de energía (LOTO) y primeros auxilios.",
   },
   schoolId: "seguranca-epi",
   schoolName: {
@@ -37,18 +37,18 @@ export const nr12CourseData: CourseDemonstration = {
     "Ajudante de Manutenção",
   ],
   targetAudience: {
-    "pt-BR": "Mecânicos industriais, operadores de máquinas e tornos, eletricistas de manutenção, montadores, técnicos de segurança do trabalho e supervisores de frente operacional da RSS3 e parceiros industriais.",
+    "pt-BR": "Mecânicos industriais, operadores de máquinas e tornos, eletricistas de manutenção, montadores, técnicos de segurança do trabalho e supervisores de frente operacional da ProTreinamentos e parceiros industriais.",
     "en": "Industrial mechanics, machine operators, maintenance electricians, scaffolders, safety technicians, and operational frontline supervisors.",
     "es": "Mecánicos industriales, operadores de máquinas, electricistas, técnicos de seguridad y supervisores de operaciones.",
   },
   prerequisites: {
-    "pt-BR": "Ensino fundamental completo, maioridade (18+ anos), Atestado de Saúde Ocupacional (ASO) apto para a função e treinamento de integração de segurança da RSS3.",
-    "en": "High school education, 18+ years of age, valid medical clearance (ASO), and RSS3 safety site induction.",
-    "es": "Enseñanza media completa, aptitud médica en el ASO y curso de inducción de seguridad RSS3.",
+    "pt-BR": "Ensino fundamental completo, maioridade (18+ anos), Atestado de Saúde Ocupacional (ASO) apto para a função e treinamento de integração de segurança da ProTreinamentos.",
+    "en": "High school education, 18+ years of age, valid medical clearance (ASO), and ProTreinamentos safety site induction.",
+    "es": "Enseñanza media completa, aptitud médica en el ASO y curso de inducción de seguridad ProTreinamentos.",
   },
   modulesCount: 4,
   lessonsCount: 11,
-  thumbnailGradient: "from-blue-700 via-sky-800 to-slate-950",
+  thumbnailGradient: "from-emerald-700 via-sky-800 to-slate-950",
   coverImage: "/images/courses/nr12.jpg",
   categories: ["nr-regulamentar", "conhecimento-operacional"],
   badgeCode: "NR-12",
@@ -1147,7 +1147,7 @@ finalAssessment: {
         id: "q-nr12-10",
         order: 10,
         question: {
-          "pt-BR": "CENÁRIO 10: Em relação à certificação e autorização formal exigida pela NR-12 (itens 12.16.1 a 12.16.5) e às diretrizes permanentes do AGENTS.md da RSS3, qual é a diferença categórica e legal entre a aprovação neste módulo de curso online e a habilitação operacional de um colaborador para operar máquinas pesadas?",
+          "pt-BR": "CENÁRIO 10: Em relação à certificação e autorização formal exigida pela NR-12 (itens 12.16.1 a 12.16.5) e às diretrizes permanentes do AGENTS.md da ProTreinamentos, qual é a diferença categórica e legal entre a aprovação neste módulo de curso online e a habilitação operacional de um colaborador para operar máquinas pesadas?",
           "en": "SCENARIO 10: Regarding qualification and formal authorization under NR-12 (items 12.16.1-12.16.5) and AGENTS.md permanent guidelines, what is the categorical legal boundary between passing this online theoretical exam and formal operational authorization to run heavy industrial machinery?",
           "es": "ESCENARIO 10: En cuanto a habilitación formal según NR-12 y AGENTS.md, ¿cuál es la diferencia legal categórica entre aprobar este módulo teórico online y la habilitación formal para operar maquinaria pesada?",
         },
@@ -1161,7 +1161,7 @@ finalAssessment: {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Incorreto, ilegal e viola as regras fundamentais de conformidade da RSS3.",
+              "pt-BR": "Incorreto, ilegal e viola as regras fundamentais de conformidade da ProTreinamentos.",
               "en": "Incorrect and illegal under safety regulations.",
               "es": "Incorrecto e ilegal.",
             },

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T } from "@/components/tr";
@@ -21,9 +21,9 @@ export function Footer() {
     <footer className="border-t bg-card text-muted-foreground mt-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
         <div className="flex items-center gap-2">
-          <ShieldCheck className="w-4 h-4 text-orange-500" />
+          <ShieldCheck className="w-4 h-4 text-amber-500" />
           <span className="font-semibold text-foreground">
-            RSS3 Treinamentos
+            ProTreinamentos
           </span>
           <span>— {t.common.companyName}</span>
         </div>
@@ -41,7 +41,7 @@ export function Footer() {
           <span>•</span>
           <span><T>Fase 1: Fundação</T></span>
           <span>•</span>
-          <span>© 2026 RSS3</span>
+          <span>© 2026 ProTreinamentos</span>
         </div>
       </div>
     </footer>

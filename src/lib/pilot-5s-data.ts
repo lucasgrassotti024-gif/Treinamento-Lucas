@@ -1,4 +1,4 @@
-import { ModuleDemonstration, CurriculumExamItem } from "@/types";
+﻿import { ModuleDemonstration, CurriculumExamItem } from "@/types";
 
 export const PILOT_5S_MODULES: ModuleDemonstration[] = [
   {
@@ -497,7 +497,7 @@ export const PILOT_5S_MODULES: ModuleDemonstration[] = [
               "es": "Estudio de Caso: Tambor de Solvente Vencido en Taller de Pintura",
             },
             scenario: {
-              "pt-BR": "Na oficina de pintura industrial da RSS3, durante o Seiri, a equipe encontrou três latas de primer epóxi vencidas há 14 meses e um tambor de 200L com resíduos desconhecidos de solvente.",
+              "pt-BR": "Na oficina de pintura industrial da ProTreinamentos, durante o Seiri, a equipe encontrou três latas de primer epóxi vencidas há 14 meses e um tambor de 200L com resíduos desconhecidos de solvente.",
               "en": "During Seiri in an industrial coating shop, technicians uncovered 3 expired epoxy cans and an unlabelled 200L solvent drum.",
               "es": "Durante Seiri en el taller de pintura, se encontraron latas de epoxi vencidas y un tambor sin rotular.",
             },
@@ -1204,7 +1204,7 @@ export const PILOT_5S_MODULES: ModuleDemonstration[] = [
             "es": "Integrar 5S a las reuniones diarias (DDS) y reconocer los avances del equipo.",
           },
           introduction: {
-            "pt-BR": "Manter o 5S vivo por anos exige manter o assunto em pauta sem torná-lo cansativo. Integrar o 5S às conversas diárias de início de turno (DDS/DDSQ), comemorar pequenas vitórias e atualizar os padrões quando novos equipamentos chegam são as chaves da longevidade do programa nas operações industriais da RSS3.",
+            "pt-BR": "Manter o 5S vivo por anos exige manter o assunto em pauta sem torná-lo cansativo. Integrar o 5S às conversas diárias de início de turno (DDS/DDSQ), comemorar pequenas vitórias e atualizar os padrões quando novos equipamentos chegam são as chaves da longevidade do programa nas operações industriais da ProTreinamentos.",
             "en": "Long-term vitality requires weaving 5S into daily morning briefings and celebrating incremental team victories.",
             "es": "Para sostener las 5S se deben incorporar temas breves en las charlas diarias y celebrar los logros del equipo.",
           },
@@ -1346,8 +1346,8 @@ export const PILOT_5S_MODULES: ModuleDemonstration[] = [
             "es": "Elaborar un plan de acción práctico para implementar mejoras 5S y repasar los conceptos fundamentales.",
           },
           introduction: {
-            "pt-BR": "Diagnosticar e criticar é fácil; o papel de um profissional da RSS3 é propor soluções estruturadas com responsáveis, prazos e métodos de verificação. Para transformar o diagnóstico do 5S em realidade, utilizamos a ferramenta prática de Plano de Ação, transformando ideias em entregas concretas no chão de fábrica.",
-            "en": "Diagnosing problems is only half the battle. RSS3 technicians engineer solutions with owners, deadlines, and metrics.",
+            "pt-BR": "Diagnosticar e criticar é fácil; o papel de um profissional da ProTreinamentos é propor soluções estruturadas com responsáveis, prazos e métodos de verificação. Para transformar o diagnóstico do 5S em realidade, utilizamos a ferramenta prática de Plano de Ação, transformando ideias em entregas concretas no chão de fábrica.",
+            "en": "Diagnosing problems is only half the battle. ProTreinamentos technicians engineer solutions with owners, deadlines, and metrics.",
             "es": "El rol de un técnico es proponer soluciones concretas con responsables, plazos y recursos definidos.",
           },
           sections: [

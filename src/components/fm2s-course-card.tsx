@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T } from "@/components/tr";
@@ -68,9 +68,9 @@ export function getCourseVisualTheme(courseId: string): CourseVisualTheme {
   if (id.includes("nr20") || id.includes("inflamaveis")) {
     return {
       color: "#ea580c", // Laranja Fogo
-      gradient: "from-orange-600 to-amber-700",
-      tagBg: "bg-orange-950/80 text-orange-200 border-orange-500/40",
-      tagText: "text-orange-400",
+      gradient: "from-amber-600 to-amber-700",
+      tagBg: "bg-amber-950/80 text-amber-200 border-amber-500/40",
+      tagText: "text-amber-400",
       themeLabel: "Inflamáveis & Fogo",
       icon: <Flame className="w-8 h-8 text-white animate-pulse" />,
     };
@@ -104,7 +104,7 @@ export function getCourseVisualTheme(courseId: string): CourseVisualTheme {
   if (id.includes("nr35") || id.includes("altura")) {
     return {
       color: "#0891b2", // Ciano Profundo
-      gradient: "from-cyan-600 to-blue-700",
+      gradient: "from-cyan-600 to-emerald-700",
       tagBg: "bg-cyan-950/80 text-cyan-200 border-cyan-500/40",
       tagText: "text-cyan-400",
       themeLabel: "Trabalho em Altura",
@@ -152,7 +152,7 @@ export function getCourseVisualTheme(courseId: string): CourseVisualTheme {
   if (id.includes("nr11") || id.includes("movimentacao") || id.includes("materiais")) {
     return {
       color: "#d97706", // Âmbar Guindaste
-      gradient: "from-amber-600 to-orange-700",
+      gradient: "from-amber-600 to-amber-700",
       tagBg: "bg-amber-950/80 text-amber-200 border-amber-500/40",
       tagText: "text-amber-400",
       themeLabel: "Içamento & Cargas",
@@ -164,9 +164,9 @@ export function getCourseVisualTheme(courseId: string): CourseVisualTheme {
   if (id.includes("nr-6") || id.includes("nr6") || id.includes("epi")) {
     return {
       color: "#2563eb", // Azul Segurança
-      gradient: "from-blue-600 to-indigo-700",
-      tagBg: "bg-blue-950/80 text-blue-200 border-blue-500/40",
-      tagText: "text-blue-400",
+      gradient: "from-emerald-600 to-indigo-700",
+      tagBg: "bg-emerald-950/80 text-emerald-200 border-emerald-500/40",
+      tagText: "text-emerald-400",
       themeLabel: "EPIs & Segurança",
       icon: <Shield className="w-8 h-8 text-white" />,
     };
@@ -224,9 +224,9 @@ export function getCourseVisualTheme(courseId: string): CourseVisualTheme {
   if (id.includes("word")) {
     return {
       color: "#2563eb", // Azul Word
-      gradient: "from-blue-600 to-blue-800",
-      tagBg: "bg-blue-950/80 text-blue-200 border-blue-500/40",
-      tagText: "text-blue-400",
+      gradient: "from-emerald-600 to-emerald-800",
+      tagBg: "bg-emerald-950/80 text-emerald-200 border-emerald-500/40",
+      tagText: "text-emerald-400",
       themeLabel: "Word & Relatórios",
       icon: <FileText className="w-8 h-8 text-white" />,
     };
@@ -236,7 +236,7 @@ export function getCourseVisualTheme(courseId: string): CourseVisualTheme {
   if (id.includes("pcm")) {
     return {
       color: "#0284c7", // Azul Confiabilidade
-      gradient: "from-sky-600 to-blue-800",
+      gradient: "from-sky-600 to-emerald-800",
       tagBg: "bg-sky-950/80 text-sky-200 border-sky-500/40",
       tagText: "text-sky-400",
       themeLabel: "PCM & Confiabilidade",
@@ -316,13 +316,13 @@ export function getCourseVisualTheme(courseId: string): CourseVisualTheme {
     };
   }
 
-  // Padrão Geral RSS3
+  // Padrão Geral ProTreinamentos
   return {
     color: "#f97316",
-    gradient: "from-orange-600 to-blue-900",
-    tagBg: "bg-orange-950/80 text-orange-200 border-orange-500/40",
-    tagText: "text-orange-400",
-    themeLabel: "Capacitação RSS3",
+    gradient: "from-amber-600 to-emerald-900",
+    tagBg: "bg-amber-950/80 text-amber-200 border-amber-500/40",
+    tagText: "text-amber-400",
+    themeLabel: "Capacitação ProTreinamentos",
     icon: <Award className="w-8 h-8 text-white" />,
   };
 }
@@ -393,7 +393,7 @@ export function FM2SCourseCard({
           </div>
         </div>
 
-        {/* Lado Direito do Banner: Etapa/Código, Tag Temática, Título formatado e Marca RSS3 */}
+        {/* Lado Direito do Banner: Etapa/Código, Tag Temática, Título formatado e Marca ProTreinamentos */}
         <div className="w-2/3 h-full bg-slate-200/60 dark:bg-slate-800/90 p-3.5 sm:p-4 flex flex-col justify-between">
           <div className="space-y-1.5">
             <div className="flex items-center justify-between gap-1">
@@ -441,7 +441,7 @@ export function FM2SCourseCard({
               className="font-bold tracking-wider"
               style={{ color: theme.color }}
             >
-              {course.badgeCode || "RSS3"}
+              {course.badgeCode || "ProTreinamentos"}
             </span>
           </div>
         </div>
@@ -521,7 +521,7 @@ export function FM2SCourseCard({
                 </p>
                 <div className="space-y-1.5 text-[11px] text-slate-500 dark:text-slate-400 pt-1 border-t border-slate-100 dark:border-slate-700">
                   <div className="flex items-center gap-1.5">
-                    <BookOpen className="w-3 h-3 text-blue-500" />
+                    <BookOpen className="w-3 h-3 text-emerald-500" />
                     <span>{course.modulesCount || 2} Módulos Técnicos</span>
                   </div>
                   <div className="flex items-center gap-1.5">

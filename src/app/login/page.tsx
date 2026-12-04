@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T, translateUi } from "@/components/tr";
@@ -166,15 +166,15 @@ export default function LoginPage() {
       <div className="max-w-md w-full space-y-6 p-7 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
         {/* Cabeçalho */}
         <div className="text-center space-y-2">
-          <div className="inline-flex w-12 h-12 rounded-xl bg-blue-900 text-white items-center justify-center mx-auto shadow-md">
-            <GraduationCap className="w-6 h-6 text-orange-400" />
+          <div className="inline-flex w-12 h-12 rounded-xl bg-emerald-900 text-white items-center justify-center mx-auto shadow-md">
+            <GraduationCap className="w-6 h-6 text-amber-400" />
           </div>
           <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">
             {mode === "login" ? "Entrar na sua Conta" : "Criar sua Conta"}
           </h1>
           <p className="text-xs text-slate-500 dark:text-slate-400">
             {mode === "login"
-              ? "Acesse seus treinamentos operacionais e certificados RSS3."
+              ? "Acesse seus treinamentos operacionais e certificados ProTreinamentos."
               : "Cadastre seu e-mail e senha para salvar seu progresso nos treinamentos."}
           </p>
         </div>
@@ -190,7 +190,7 @@ export default function LoginPage() {
             }}
             className={`flex-1 py-2 text-xs font-bold rounded-lg transition-all ${
               mode === "login"
-                ? "bg-white dark:bg-slate-900 text-blue-950 dark:text-white shadow-xs"
+                ? "bg-white dark:bg-slate-900 text-emerald-950 dark:text-white shadow-xs"
                 : "text-slate-500 hover:text-slate-900 dark:hover:text-white"
             }`}
           >
@@ -205,7 +205,7 @@ export default function LoginPage() {
             }}
             className={`flex-1 py-2 text-xs font-bold rounded-lg transition-all ${
               mode === "register"
-                ? "bg-white dark:bg-slate-900 text-blue-950 dark:text-white shadow-xs"
+                ? "bg-white dark:bg-slate-900 text-emerald-950 dark:text-white shadow-xs"
                 : "text-slate-500 hover:text-slate-900 dark:hover:text-white"
             }`}
           >
@@ -242,7 +242,7 @@ export default function LoginPage() {
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Ex: Carlos Eduardo Menezes"
-                className="w-full px-3.5 py-2.5 text-xs rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-hidden focus:ring-2 focus:ring-orange-500 transition-all"
+                className="w-full px-3.5 py-2.5 text-xs rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-hidden focus:ring-2 focus:ring-amber-500 transition-all"
               />
             </div>
           )}
@@ -257,8 +257,8 @@ export default function LoginPage() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="seu.email@rss3.com.br"
-              className="w-full px-3.5 py-2.5 text-xs rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-hidden focus:ring-2 focus:ring-orange-500 transition-all"
+              placeholder="seu.email@ProTreinamentos.com.br"
+              className="w-full px-3.5 py-2.5 text-xs rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-hidden focus:ring-2 focus:ring-amber-500 transition-all"
             />
           </div>
 
@@ -271,7 +271,7 @@ export default function LoginPage() {
               {mode === "login" && (
                 <Link
                   href="/recuperar-senha"
-                  className="text-[11px] text-blue-600 dark:text-blue-400 hover:text-orange-500 transition-colors font-medium"
+                  className="text-[11px] text-emerald-600 dark:text-emerald-400 hover:text-amber-500 transition-colors font-medium"
                 >
                   <T>Esqueceu a senha?</T>
                 </Link>
@@ -284,7 +284,7 @@ export default function LoginPage() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder={translateUi("Mínimo 6 dígitos", locale)}
-              className="w-full px-3.5 py-2.5 text-xs rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-hidden focus:ring-2 focus:ring-orange-500 transition-all"
+              className="w-full px-3.5 py-2.5 text-xs rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 text-slate-900 dark:text-white focus:outline-hidden focus:ring-2 focus:ring-amber-500 transition-all"
             />
           </div>
 
@@ -294,7 +294,7 @@ export default function LoginPage() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-2.5 px-4 rounded-xl bg-orange-600 hover:bg-orange-500 disabled:opacity-50 text-white font-semibold text-xs transition-colors shadow-xs flex items-center justify-center gap-2"
+              className="w-full py-2.5 px-4 rounded-xl bg-amber-600 hover:bg-amber-500 disabled:opacity-50 text-white font-semibold text-xs transition-colors shadow-xs flex items-center justify-center gap-2"
             >
               <span>{loading ? "Processando..." : mode === "login" ? "Entrar na Conta" : "Criar Conta e Acessar"}</span>
               <ArrowRight className="w-3.5 h-3.5" />

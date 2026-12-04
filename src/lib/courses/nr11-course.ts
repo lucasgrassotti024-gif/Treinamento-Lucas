@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const nr11CourseData: CourseDemonstration = {
   id: "c-nr11-transporte-movimentacao-materiais",
@@ -14,9 +14,9 @@ export const nr11CourseData: CourseDemonstration = {
     "es": "Capacitación en NR-11: seguridad en la operación de carretillas elevadoras, puentes grúa y equipos de elevación, tablas de carga, inspección preoperacional y maniobras seguras.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de NR-11 da RSS3 Soluções Industriais estabelece os padrões técnicos e normativos mandatórios para operações seguras de transporte, movimentação, içamento, manuseio e armazenagem de materiais e cargas pesadas em plantas fabris de alta criticidade (como CMPC) e frentes operacionais externas. O programa aborda a física do equilíbrio mecânico (triângulo de estabilidade, centro de gravidade e momento de tombamento), limites de carga de trabalho (WLL/CMT), inspeção e descarte de cabos de aço, cintas têxteis e manilhas, regras de tráfego de equipamentos autopropelidos, sinalização manual padronizada e os procedimentos de isolamento de área e plano de içamento (Plano de Rigging simplificado).",
-    "en": "The RSS3 NR-11 training establishes mandatory safety standards for moving, lifting, and storing heavy materials across high-criticality industrial plants and external jobsites. Covers load stability physics, capacity charts, pre-use checklists, rigging gear inspection (slings, shackles, wire ropes), pedestrian segregation, standardized signaling, and safe stacking practices.",
-    "es": "El curso de NR-11 de RSS3 establece las directrices de seguridad para transporte, izaje y almacenamiento de cargas industriales en operaciones críticas. Incluye cálculo de carga, inspección de eslingas y grilletes, estabilidad de montacargas y señalización normalizada.",
+    "pt-BR": "O treinamento de NR-11 da ProTreinamentos Soluções Industriais estabelece os padrões técnicos e normativos mandatórios para operações seguras de transporte, movimentação, içamento, manuseio e armazenagem de materiais e cargas pesadas em plantas fabris de alta criticidade (como CMPC) e frentes operacionais externas. O programa aborda a física do equilíbrio mecânico (triângulo de estabilidade, centro de gravidade e momento de tombamento), limites de carga de trabalho (WLL/CMT), inspeção e descarte de cabos de aço, cintas têxteis e manilhas, regras de tráfego de equipamentos autopropelidos, sinalização manual padronizada e os procedimentos de isolamento de área e plano de içamento (Plano de Rigging simplificado).",
+    "en": "The ProTreinamentos NR-11 training establishes mandatory safety standards for moving, lifting, and storing heavy materials across high-criticality industrial plants and external jobsites. Covers load stability physics, capacity charts, pre-use checklists, rigging gear inspection (slings, shackles, wire ropes), pedestrian segregation, standardized signaling, and safe stacking practices.",
+    "es": "El curso de NR-11 de ProTreinamentos establece las directrices de seguridad para transporte, izaje y almacenamiento de cargas industriales en operaciones críticas. Incluye cálculo de carga, inspección de eslingas y grilletes, estabilidad de montacargas y señalización normalizada.",
   },
   schoolId: "seguranca-epi",
   schoolName: {
@@ -37,8 +37,8 @@ export const nr11CourseData: CourseDemonstration = {
     "Almoxarife Industrial",
   ],
   targetAudience: {
-    "pt-BR": "Operadores de equipamentos de elevação, rigger/amarração de cargas, estoquistas de almoxarifado pesado, mecânicos de manutenção e encarregados operacionais da RSS3 e de clientes industriais.",
-    "en": "RSS3 equipment operators, riggers, heavy warehouse staff, maintenance mechanics, and site supervisors.",
+    "pt-BR": "Operadores de equipamentos de elevação, rigger/amarração de cargas, estoquistas de almoxarifado pesado, mecânicos de manutenção e encarregados operacionais da ProTreinamentos e de clientes industriais.",
+    "en": "ProTreinamentos equipment operators, riggers, heavy warehouse staff, maintenance mechanics, and site supervisors.",
     "es": "Operadores de elevación, estrobadores/riggers, mecánicos industriales y supervisores de patio.",
   },
   prerequisites: {
@@ -48,7 +48,7 @@ export const nr11CourseData: CourseDemonstration = {
   },
   modulesCount: 3,
   lessonsCount: 15,
-  thumbnailGradient: "from-amber-600 via-orange-700 to-slate-950",
+  thumbnailGradient: "from-amber-600 via-amber-700 to-slate-950",
   coverImage: "/images/courses/nr11.jpg",
   categories: ["nr-regulamentar","conhecimento-operacional"],
   badgeCode: "NR-11",
@@ -739,7 +739,7 @@ finalAssessment: {
         id: "q-nr11-2",
         order: 2,
         question: {
-          "pt-BR": "CENÁRIO 2: O guindauto munck da RSS3 possui capacidade nominal máxima de placa de 12.000 kg a 2,0 metros de raio. Durante uma parada na CMPC, o operador precisa posicionar um rotor de 2.200 kg a um raio horizontal de alcance de 9,0 metros. A tabela de carga certificada do guindauto (Load Chart) para a lança estendida a 9,0 m indica uma capacidade máxima de 1.800 kg naquele raio. Qual é a conduta obrigatória do rigger e do operador perante a NR-11?",
+          "pt-BR": "CENÁRIO 2: O guindauto munck da ProTreinamentos possui capacidade nominal máxima de placa de 12.000 kg a 2,0 metros de raio. Durante uma parada na CMPC, o operador precisa posicionar um rotor de 2.200 kg a um raio horizontal de alcance de 9,0 metros. A tabela de carga certificada do guindauto (Load Chart) para a lança estendida a 9,0 m indica uma capacidade máxima de 1.800 kg naquele raio. Qual é a conduta obrigatória do rigger e do operador perante a NR-11?",
           "en": "SCENARIO 2: A knuckleboom crane has a maximum nominal plate capacity of 12,000 kg at 2.0 m radius. During an outage at CMPC, the crew must place a 2,200 kg rotor at a 9.0 m horizontal working radius. The certified Load Chart for that 9.0 m radius specifies a maximum rated capacity of 1,800 kg. What is the mandatory protocol under NR-11?",
           "es": "ESCENARIO 2: Camión grúa con capacidad nominal de 12.000 kg a 2,0 m. Debe posicionar un rotor de 2.200 kg a un radio de 9,0 m. La tabla de carga a 9,0 m indica capacidad máxima de 1.800 kg. ¿Cuál es el protocolo obligatorio según la NR-11?",
         },
@@ -1275,7 +1275,7 @@ finalAssessment: {
         id: "q-nr11-10",
         order: 10,
         question: {
-          "pt-BR": "CENÁRIO 10: Em relação à certificação de competência e conformidade regulatória segundo a NR-11 (itens 11.1.5 a 11.1.7) e o AGENTS.md da RSS3 Treinamentos, qual é o status jurídico de um colaborador que obtém 100% de aproveitamento nesta avaliação teórica online, mas NÃO realizou o estágio prático supervisionado em campo nem possui ASO (Atestado de Saúde Ocupacional) de aptidão específica?",
+          "pt-BR": "CENÁRIO 10: Em relação à certificação de competência e conformidade regulatória segundo a NR-11 (itens 11.1.5 a 11.1.7) e o AGENTS.md da ProTreinamentos, qual é o status jurídico de um colaborador que obtém 100% de aproveitamento nesta avaliação teórica online, mas NÃO realizou o estágio prático supervisionado em campo nem possui ASO (Atestado de Saúde Ocupacional) de aptidão específica?",
           "en": "SCENARIO 10: Regarding regulatory compliance under NR-11 (items 11.1.5-11.1.7) and AGENTS.md permanent guidelines, what is the legal operational status of a candidate who scores 100% on this theoretical test but lacks hands-on supervised field evaluation and a valid medical clearance (ASO)?",
           "es": "ESCENARIO 10: Conforme a la NR-11 y las directrices del AGENTS.md, ¿cuál es el estatus legal de un trabajador con 100% en esta prueba teórica que NO realizó la práctica supervisada de campo ni tiene ASO médico vigente?",
         },
@@ -1289,7 +1289,7 @@ finalAssessment: {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Incorreto, ilegal e viola frontalmente as diretrizes de integridade da RSS3 e as normas federais.",
+              "pt-BR": "Incorreto, ilegal e viola frontalmente as diretrizes de integridade da ProTreinamentos e as normas federais.",
               "en": "Incorrect and illegal under federal safety regulations.",
               "es": "Incorrecto e ilegal.",
             },

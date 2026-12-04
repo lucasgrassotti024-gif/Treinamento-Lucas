@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 
 import { T } from "@/components/tr";
@@ -59,11 +59,11 @@ export default function ValidarCertificadoPage() {
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col">
       {/* Header Visual */}
-      <section className="bg-gradient-to-b from-blue-900 via-blue-950 to-slate-950 text-white py-14 sm:py-20 px-4 sm:px-6 relative overflow-hidden border-b border-blue-900/60">
+      <section className="bg-gradient-to-b from-emerald-900 via-emerald-950 to-slate-950 text-white py-14 sm:py-20 px-4 sm:px-6 relative overflow-hidden border-b border-emerald-900/60">
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px] pointer-events-none" />
         
         <div className="max-w-4xl mx-auto text-center relative z-10 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-800/60 border border-blue-700/60 text-blue-200 text-xs font-semibold backdrop-blur-xs">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-800/60 border border-emerald-700/60 text-emerald-200 text-xs font-semibold backdrop-blur-xs">
             <ShieldCheck className="w-4 h-4 text-emerald-400" />
             <span><T>Portal de Autenticidade e Conformidade Operacional</T></span>
           </div>
@@ -72,8 +72,8 @@ export default function ValidarCertificadoPage() {
             <T>Validação Pública de Certificados</T>
           </h1>
 
-          <p className="text-sm sm:text-base text-blue-200/90 max-w-2xl mx-auto leading-relaxed">
-            Consulte a autenticidade de certificações teóricas emitidas pela <strong>RSS3 Treinamentos</strong> para comprovação de domínio técnico e conformidade regulatória.
+          <p className="text-sm sm:text-base text-emerald-200/90 max-w-2xl mx-auto leading-relaxed">
+            Consulte a autenticidade de certificações teóricas emitidas pela <strong>ProTreinamentos</strong> para comprovação de domínio técnico e conformidade regulatória.
           </p>
 
           {/* Campo de Busca por Código */}
@@ -87,13 +87,13 @@ export default function ValidarCertificadoPage() {
                 type="text"
                 value={inputCode}
                 onChange={(e) => setInputCode(e.target.value.toUpperCase())}
-                placeholder="Ex: RSS3-5S-A1B2-C3D4-E5F6"
-                className="w-full pl-11 pr-4 py-3.5 rounded-xl bg-white/10 dark:bg-slate-900/80 border border-blue-400/30 text-white placeholder-blue-200/50 text-sm sm:text-base font-mono font-medium focus:outline-none focus:ring-2 focus:ring-orange-500 backdrop-blur"
+                placeholder="Ex: CERT-5S-A1B2-C3D4-E5F6"
+                className="w-full pl-11 pr-4 py-3.5 rounded-xl bg-white/10 dark:bg-slate-900/80 border border-emerald-400/30 text-white placeholder-emerald-200/50 text-sm sm:text-base font-mono font-medium focus:outline-none focus:ring-2 focus:ring-amber-500 backdrop-blur"
               />
             </div>
             <button
               type="submit"
-              className="px-6 py-3.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-bold text-sm sm:text-base transition-colors shadow-lg shadow-orange-600/30 flex items-center justify-center gap-2 shrink-0 cursor-pointer"
+              className="px-6 py-3.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm sm:text-base transition-colors shadow-lg shadow-amber-600/30 flex items-center justify-center gap-2 shrink-0 cursor-pointer"
             >
               <ShieldCheck className="w-5 h-5" />
               <span><T>Verificar Código</T></span>
@@ -127,7 +127,7 @@ export default function ValidarCertificadoPage() {
 
                   <div className="text-left sm:text-right">
                     <span className="text-xs text-slate-400 block font-medium"><T>Código Canônico</T></span>
-                    <span className="text-sm font-mono font-bold text-blue-600 dark:text-blue-400">
+                    <span className="text-sm font-mono font-bold text-emerald-600 dark:text-emerald-400">
                       {result.validationCode}
                     </span>
                   </div>
@@ -151,7 +151,7 @@ export default function ValidarCertificadoPage() {
                     <span className="text-2xs font-bold uppercase tracking-wider text-slate-400">
                       <T>Treinamento Concluído</T>
                     </span>
-                    <p className="text-base sm:text-lg font-extrabold text-blue-600 dark:text-blue-400 mt-0.5">
+                    <p className="text-base sm:text-lg font-extrabold text-emerald-600 dark:text-emerald-400 mt-0.5">
                       {result.courseTitle["pt-BR"]}
                     </p>
                     <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
@@ -165,7 +165,7 @@ export default function ValidarCertificadoPage() {
                     </span>
                     <div className="flex items-center gap-3 text-sm font-semibold text-slate-800 dark:text-slate-200 mt-1">
                       <span className="flex items-center gap-1.5">
-                        <Clock className="w-4 h-4 text-orange-500" />
+                        <Clock className="w-4 h-4 text-amber-500" />
                         {result.workloadHours} Horas
                       </span>
                       <span>•</span>
@@ -197,7 +197,7 @@ export default function ValidarCertificadoPage() {
 
                 {/* Conformidade Regulatória (AGENTS.md) */}
                 <div className="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-900/60 text-amber-900 dark:text-amber-200 text-xs leading-relaxed">
-                  <strong><T>Aviso de Conformidade Regulatória (NRs):</T></strong> <T>Este registro certifica formalmente a conclusão da grade teórica na plataforma RSS3 Treinamentos. Para atividades operacionais de alto risco (ex: NR-35, NR-33, NR-10), a liberação para campo requer a respectiva validação prática presencial e ASO vigente.</T>
+                  <strong><T>Aviso de Conformidade Regulatória (NRs):</T></strong> <T>Este registro certifica formalmente a conclusão da grade teórica na plataforma ProTreinamentos. Para atividades operacionais de alto risco (ex: NR-35, NR-33, NR-10), a liberação para campo requer a respectiva validação prática presencial e ASO vigente.</T>
                 </div>
 
                 {/* Botões de Ação */}
@@ -205,7 +205,7 @@ export default function ValidarCertificadoPage() {
                   <button
                     type="button"
                     onClick={() => setModalOpen(true)}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm transition-all shadow-md cursor-pointer"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-all shadow-md cursor-pointer"
                   >
                     <Award className="w-4 h-4" />
                     <span><T>Visualizar Certificado Completo</T></span>
@@ -253,19 +253,19 @@ export default function ValidarCertificadoPage() {
           /* ESTADO INICIAL: ORIENTAÇÕES DE AUDITORIA */
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6">
             <div className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-blue-100 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center font-bold">
+              <div className="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-bold">
                 1
               </div>
               <h3 className="font-bold text-sm text-slate-900 dark:text-white">
                 <T>Localize o Código</T>
               </h3>
               <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                O código de autenticação está impresso no rodapé do certificado no padrão <code className="text-blue-600 font-mono">RSS3-XXXX-XXXX-XXXX</code>.
+                O código de autenticação está impresso no rodapé do certificado no padrão <code className="text-emerald-600 font-mono">CERT-XXXX-XXXX-XXXX</code>.
               </p>
             </div>
 
             <div className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-orange-100 dark:bg-orange-950/60 text-orange-600 dark:text-orange-400 flex items-center justify-center font-bold">
+              <div className="w-10 h-10 rounded-xl bg-amber-100 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center font-bold">
                 2
               </div>
               <h3 className="font-bold text-sm text-slate-900 dark:text-white">

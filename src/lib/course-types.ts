@@ -1,4 +1,4 @@
-import { Locale } from "@/types";
+﻿import { Locale } from "@/types";
 
 export type CourseTaxonomyType =
   | "all"
@@ -48,9 +48,9 @@ export const COURSE_TAXONOMY_TYPES: CourseTypeDefinition[] = [
       es: "Conformidad regulatoria: NR-06, NR-35, NR-10, NR-11 y NR-09.",
     },
     iconName: "ShieldAlert",
-    badgeBg: "bg-blue-50 dark:bg-blue-950/60",
-    badgeText: "text-blue-700 dark:text-blue-300",
-    borderAccent: "border-blue-500",
+    badgeBg: "bg-emerald-50 dark:bg-emerald-950/60",
+    badgeText: "text-emerald-700 dark:text-emerald-300",
+    borderAccent: "border-emerald-500",
   },
   {
     id: "conhecimento-operacional",
@@ -65,9 +65,9 @@ export const COURSE_TAXONOMY_TYPES: CourseTypeDefinition[] = [
       es: "Especialidades de terreno: Hidrojet, Camión Combinado, Tratamiento de Superficies y Andamios.",
     },
     iconName: "Wrench",
-    badgeBg: "bg-orange-50 dark:bg-orange-950/60",
-    badgeText: "text-orange-700 dark:text-orange-400",
-    borderAccent: "border-orange-500",
+    badgeBg: "bg-amber-50 dark:bg-amber-950/60",
+    badgeText: "text-amber-700 dark:text-amber-400",
+    borderAccent: "border-amber-500",
   },
   {
     id: "gestao-produtividade",

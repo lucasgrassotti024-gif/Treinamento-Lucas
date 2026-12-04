@@ -1,10 +1,10 @@
-import { CourseDemonstration, UserProgressStore, CourseProgressRecord, CertificateDemonstration } from "@/types";
+﻿import { CourseDemonstration, UserProgressStore, CourseProgressRecord, CertificateDemonstration } from "@/types";
 import { awardUserXP, getActiveSessionUser, incrementUserStats, getRegisteredUsers } from "./auth";
 
-const PROGRESS_STORAGE_KEY = "rss3_demo_progress_v1";
-const PROGRESS_EVENT_NAME = "rss3_demo_progress_change";
-const CERTIFICATES_STORAGE_KEY = "rss3_demo_certificates_v1";
-const CERTIFICATES_EVENT_NAME = "rss3_demo_certificates_change";
+const PROGRESS_STORAGE_KEY = "pt_demo_progress_v1";
+const PROGRESS_EVENT_NAME = "pt_demo_progress_change";
+const CERTIFICATES_STORAGE_KEY = "pt_demo_certificates_v1";
+const CERTIFICATES_EVENT_NAME = "pt_demo_certificates_change";
 
 let cachedRaw: string | null = null;
 let cachedStore: UserProgressStore = {};
@@ -72,7 +72,7 @@ export function getCertificateForCourse(courseId: string): CertificateDemonstrat
 }
 
 /**
- * Busca um certificado pelo código público de validação (ex: RSS3-XXXX-XXXX-XXXX-XXXX)
+ * Busca um certificado pelo código público de validação (ex: CERT-XXXX-XXXX-XXXX-XXXX)
  */
 export function getCertificateByValidationCode(code: string): CertificateDemonstration | null {
   if (!code) return null;
@@ -106,7 +106,7 @@ export function issueCourseCertificate(
     if (matchedAccount?.name && matchedAccount.name.trim()) {
       userName = matchedAccount.name.trim();
     } else {
-      userName = sessionUser?.name || "Colaborador RSS3";
+      userName = sessionUser?.name || "Colaborador ProTreinamentos";
     }
   }
 
@@ -114,9 +114,9 @@ export function issueCourseCertificate(
   const operationalBase = sessionUser?.operationalBase || matchedAccount?.operationalBase || "Operação CMPC Guaíba";
   const department = sessionUser?.department || matchedAccount?.department || "Operações Industriais";
 
-  // Gera código canônico com formato RSS3-XXXX-XXXX-XXXX-XXXX
+  // Gera código canônico com formato CERT-XXXX-XXXX-XXXX-XXXX
   const randomHex = () => Math.random().toString(36).substring(2, 6).toUpperCase();
-  const validationCode = `RSS3-${course.badgeCode || "CERT"}-${randomHex()}-${randomHex()}-${randomHex()}`;
+  const validationCode = `CERT-${course.badgeCode || "CERT"}-${randomHex()}-${randomHex()}-${randomHex()}`;
 
   const newCert: CertificateDemonstration = {
     id: `cert-${course.id}-${Date.now()}`,
@@ -385,7 +385,7 @@ export function calculateCourseProgressMetrics(
   };
 }
 
-const LESSON_NOTES_KEY = "rss3_lesson_notes_v1";
+const LESSON_NOTES_KEY = "pt_lesson_notes_v1";
 
 export function getLessonNotes(courseId: string, lessonId: string): string {
   if (typeof window === "undefined") return "";

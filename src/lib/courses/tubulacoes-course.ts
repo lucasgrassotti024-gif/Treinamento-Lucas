@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 /**
  * CURSO: Identificação de Tubulações Industriais: Fluidos, Riscos e Prevenção Operacional
@@ -18,8 +18,8 @@ export const tubulacoesCourseData: CourseDemonstration = {
     "es": "Aprenda a identificar el contenido de tuberías industriales según ABNT NBR 6493 y NR-26, comprendiendo los riesgos de presión, químicos, gases, vapor y efluentes con protocolos de fuga seguros.",
   },
   longDescription: {
-    "pt-BR": "Nas plantas industriais de grande porte e alta criticidade onde a RSS3 opera (incluindo operações em clientes como a CMPC), milhares de metros de tubulações transportam fluidos essenciais e potencialmente perigosos sob diversas condições termodinâmicas. Este treinamento capacita o colaborador a interpretar com clareza o sistema de identificação tríplice (cor de fundo conforme ABNT NBR 6493, rótulo nominal e setas de direção de fluxo), reconhecendo os riscos de queimadura térmica por vapor, desprendimento mecânico por ar comprimido, toxicidade e corrosão química por ácidos e álcalis, asfixia por gases e contaminação por efluentes. O curso estabelece regras inegociáveis de segurança: a obrigatoriedade de consultar a documentação técnica oficial (P&ID) e a proibição absoluta de abrir, bater, manipular ou desconectar qualquer tubulação sem Permissão de Trabalho (PT) e bloqueio LOTO comprovados.",
-    "en": "Across high-criticality industrial plants where RSS3 operates, extensive piping networks convey vital and hazardous fluids under severe pressure and temperatures. This training equips field personnel to interpret the triple identification system (ABNT NBR 6493 base color, fluid name tag, and flow direction arrows), recognizing hazards of thermal burns from steam, mechanical shock from compressed air, chemical corrosion, gas asphyxiation, and effluent contamination. Establishes mandatory rules: never tamper with lines without Work Permits (PT) and LOTO lockout.",
+    "pt-BR": "Nas plantas industriais de grande porte e alta criticidade onde a ProTreinamentos opera (incluindo operações em clientes como a CMPC), milhares de metros de tubulações transportam fluidos essenciais e potencialmente perigosos sob diversas condições termodinâmicas. Este treinamento capacita o colaborador a interpretar com clareza o sistema de identificação tríplice (cor de fundo conforme ABNT NBR 6493, rótulo nominal e setas de direção de fluxo), reconhecendo os riscos de queimadura térmica por vapor, desprendimento mecânico por ar comprimido, toxicidade e corrosão química por ácidos e álcalis, asfixia por gases e contaminação por efluentes. O curso estabelece regras inegociáveis de segurança: a obrigatoriedade de consultar a documentação técnica oficial (P&ID) e a proibição absoluta de abrir, bater, manipular ou desconectar qualquer tubulação sem Permissão de Trabalho (PT) e bloqueio LOTO comprovados.",
+    "en": "Across high-criticality industrial plants where ProTreinamentos operates, extensive piping networks convey vital and hazardous fluids under severe pressure and temperatures. This training equips field personnel to interpret the triple identification system (ABNT NBR 6493 base color, fluid name tag, and flow direction arrows), recognizing hazards of thermal burns from steam, mechanical shock from compressed air, chemical corrosion, gas asphyxiation, and effluent contamination. Establishes mandatory rules: never tamper with lines without Work Permits (PT) and LOTO lockout.",
     "es": "En plantas industriales de alta criticidad, extensas redes de tuberías transportan fluidos bajo diversas presiones y temperaturas. Esta capacitación prepara al trabajador para interpretar la señalización según ABNT NBR 6493 y NR-26, comprendiendo los riesgos de vapor, aire comprimido, químicos y efluentes, con prohibición total de manipular tuberías sin autorización formal.",
   },
   schoolId: "seguranca-epi",
@@ -49,13 +49,13 @@ export const tubulacoesCourseData: CourseDemonstration = {
     "es": "Operadores de campo, técnicos de hidrojet y vacío, mecánicos, tuberos, caldereros, pintores y supervisores.",
   },
   prerequisites: {
-    "pt-BR": "Treinamento de integração de segurança da RSS3 e leitura das diretrizes básicas de prevenção e EPIs.",
-    "en": "RSS3 safety site induction and basic PPE knowledge.",
-    "es": "Inducción de seguridad RSS3 y nociones básicas de EPP.",
+    "pt-BR": "Treinamento de integração de segurança da ProTreinamentos e leitura das diretrizes básicas de prevenção e EPIs.",
+    "en": "ProTreinamentos safety site induction and basic PPE knowledge.",
+    "es": "Inducción de seguridad ProTreinamentos y nociones básicas de EPP.",
   },
   modulesCount: 5,
   lessonsCount: 10,
-  thumbnailGradient: "from-sky-900 via-blue-900 to-slate-950",
+  thumbnailGradient: "from-sky-900 via-emerald-900 to-slate-950",
   coverImage: "/images/courses/hidrojato.jpg",
   categories: ["nr-regulamentar", "conhecimento-operacional"],
   badgeCode: "TUB-01",
@@ -740,9 +740,9 @@ export const tubulacoesCourseData: CourseDemonstration = {
                   "es": "Líneas de Alta Presión en Hidrojet e Hidrovacío",
                 },
                 body: {
-                  "pt-BR": "Nas frentes de hidrojateamento onde a RSS3 é especialista, pressões de trabalho variam de 1.000 a mais de 2.800 bar. Nessas magnitudes, um furo microscópico ('pinhole') emite um jato d'água capaz de cortar aço, concreto e amputar membros humanos instantaneamente. Cabos de segurança anti-chicotear (whipchecks) são obrigatórios em todas as conexões flexíveis.",
-                  "en": "In RSS3 hydroblasting projects, working pressures range from 1,000 to 2,800+ bar. A pinhole leak acts like a laser, cutting steel and amputating limbs instantly. Whipcheck cables are mandatory on all flexible joints.",
-                  "es": "En faenas de hidrojet RSS3, la presión alcanza de 1.000 a 2.800+ bar. Un microorificio corta acero y amputa extremidades. El cable antichicoteo es obligatorio.",
+                  "pt-BR": "Nas frentes de hidrojateamento onde a ProTreinamentos é especialista, pressões de trabalho variam de 1.000 a mais de 2.800 bar. Nessas magnitudes, um furo microscópico ('pinhole') emite um jato d'água capaz de cortar aço, concreto e amputar membros humanos instantaneamente. Cabos de segurança anti-chicotear (whipchecks) são obrigatórios em todas as conexões flexíveis.",
+                  "en": "In ProTreinamentos hydroblasting projects, working pressures range from 1,000 to 2,800+ bar. A pinhole leak acts like a laser, cutting steel and amputating limbs instantly. Whipcheck cables are mandatory on all flexible joints.",
+                  "es": "En faenas de hidrojet ProTreinamentos, la presión alcanza de 1.000 a 2.800+ bar. Un microorificio corta acero y amputa extremidades. El cable antichicoteo es obligatorio.",
                 },
               },
             ],
@@ -969,8 +969,8 @@ export const tubulacoesCourseData: CourseDemonstration = {
           contentType: "text",
           contentDetail: {
             objective: {
-              "pt-BR": "Fixar a diretriz inegociável da RSS3 que proíbe qualquer manipulação de tubulações sem autorização formal e o exercício legal do Direito de Recusa.",
-              "en": "Enforce the non-negotiable RSS3 standard banning pipe tampering and master the statutory Right of Refusal.",
+              "pt-BR": "Fixar a diretriz inegociável da ProTreinamentos que proíbe qualquer manipulação de tubulações sem autorização formal e o exercício legal do Direito de Recusa.",
+              "en": "Enforce the non-negotiable ProTreinamentos standard banning pipe tampering and master the statutory Right of Refusal.",
               "es": "Fijar la regla innegociable de no manipular tuberías sin permiso formal y el ejercicio del Derecho de Rechazo.",
             },
             introduction: {
@@ -998,9 +998,9 @@ export const tubulacoesCourseData: CourseDemonstration = {
                   "es": "Ejercicio del Derecho de Rechazo (NR-01)",
                 },
                 body: {
-                  "pt-BR": "Conforme o item 1.4.3 da NR-01 e as diretrizes do AGENTS.md da RSS3, todo colaborador tem o direito e o dever moral de interromper suas atividades e se recusar a intervir em tubulações quando constatar risco grave e iminente à sua vida ou à integridade de seus colegas (exemplo: linha com vibração anormal, sem identificação, com corrosão severa na parede do tubo ou sem comprovação de bloqueio LOTO).",
-                  "en": "Under statutory regulation NR-01 item 1.4.3 and RSS3 AGENTS.md policy, every worker has the legal right and moral obligation to halt work when facing imminent peril (e.g. vibrating lines, unlabelled pipes, severe corrosion, unverified LOTO).",
-                  "es": "Según la NR-01 y las directrices de RSS3, todo trabajador tiene el derecho y deber de detener la tarea si detecta riesgo grave e inminente.",
+                  "pt-BR": "Conforme o item 1.4.3 da NR-01 e as diretrizes do AGENTS.md da ProTreinamentos, todo colaborador tem o direito e o dever moral de interromper suas atividades e se recusar a intervir em tubulações quando constatar risco grave e iminente à sua vida ou à integridade de seus colegas (exemplo: linha com vibração anormal, sem identificação, com corrosão severa na parede do tubo ou sem comprovação de bloqueio LOTO).",
+                  "en": "Under statutory regulation NR-01 item 1.4.3 and ProTreinamentos AGENTS.md policy, every worker has the legal right and moral obligation to halt work when facing imminent peril (e.g. vibrating lines, unlabelled pipes, severe corrosion, unverified LOTO).",
+                  "es": "Según la NR-01 y las directrices de ProTreinamentos, todo trabajador tiene el derecho y deber de detener la tarea si detecta riesgo grave e inminente.",
                 },
               },
             ],

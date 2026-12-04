@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const wordCourseData: CourseDemonstration = {
   id: "c-word-corporativo",
@@ -9,14 +9,14 @@ export const wordCourseData: CourseDemonstration = {
     "es": "Word Corporativo y Documentación Técnica Industrial",
   },
   description: {
-    "pt-BR": "Curso prático e completo de Microsoft Word voltado à rotina administrativa e operacional da RSS3: formatação de textos segundo normas corporativas e ABNT, sumários automáticos, cabeçalhos e rodapés técnicos, tabelas e ilustrações, Procedimentos Operacionais Padrão (POPs), mala direta, exportação para PDF profissional, senhas de proteção de documentos contratuais e recursos visuais modernos.",
-    "en": "Practical, comprehensive Microsoft Word course for RSS3 industrial and corporate offices: professional formatting, automated tables of contents, technical headers/footers, tables, Standard Operating Procedures (SOPs), mail merge, secure PDF export, document encryption, and modern layout features.",
+    "pt-BR": "Curso prático e completo de Microsoft Word voltado à rotina administrativa e operacional da ProTreinamentos: formatação de textos segundo normas corporativas e ABNT, sumários automáticos, cabeçalhos e rodapés técnicos, tabelas e ilustrações, Procedimentos Operacionais Padrão (POPs), mala direta, exportação para PDF profissional, senhas de proteção de documentos contratuais e recursos visuais modernos.",
+    "en": "Practical, comprehensive Microsoft Word course for ProTreinamentos industrial and corporate offices: professional formatting, automated tables of contents, technical headers/footers, tables, Standard Operating Procedures (SOPs), mail merge, secure PDF export, document encryption, and modern layout features.",
     "es": "Curso integral de Microsoft Word para documentación técnica industrial: formato profesional, tablas de contenido automáticas, Procedimientos Operativos Estandarizados (POE), exportación a PDF, contraseñas de protección y diseño corporativo.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de Word Corporativo & Documentação Técnica Industrial da RSS3 Treinamentos foi concebido para capacitar assistentes administrativos, técnicos de segurança, engenheiros de planejamento e supervisores de frente a produzir documentos com padrão visual impecável, clareza e integridade jurídica. Abrange desde os fundamentos da interface, atalhos de produtividade e formatação de parágrafos, até a criação de modelos institucionais, relatórios técnicos com paginação por seções (quebras de seção), inclusão de matrizes de risco, listas numeradas automáticas, proteção de minutas contratuais por senha e geração de PDFs invioláveis para submissão a clientes industriais de alta criticidade.",
+    "pt-BR": "O treinamento de Word Corporativo & Documentação Técnica Industrial da ProTreinamentos foi concebido para capacitar assistentes administrativos, técnicos de segurança, engenheiros de planejamento e supervisores de frente a produzir documentos com padrão visual impecável, clareza e integridade jurídica. Abrange desde os fundamentos da interface, atalhos de produtividade e formatação de parágrafos, até a criação de modelos institucionais, relatórios técnicos com paginação por seções (quebras de seção), inclusão de matrizes de risco, listas numeradas automáticas, proteção de minutas contratuais por senha e geração de PDFs invioláveis para submissão a clientes industriais de alta criticidade.",
     "en": "Engineered for administrative staff, safety technicians, planning engineers, and project leads. Teaches flawless document authoring, standard company templates, section-break pagination, risk tables, contract password protection, and audit-ready PDF generation.",
-    "es": "Diseñado para administrativos, técnicos de seguridad y líderes de obra de RSS3. Cubre elaboración de informes técnicos, Procedimientos Operativos Estandarizados (POEs), formato corporativo, protección con contraseña y exportación segura a PDF.",
+    "es": "Diseñado para administrativos, técnicos de seguridad y líderes de obra de ProTreinamentos. Cubre elaboración de informes técnicos, Procedimientos Operativos Estandarizados (POEs), formato corporativo, protección con contraseña y exportación segura a PDF.",
   },
   schoolId: "gestao-lideranca",
   schoolName: {
@@ -37,7 +37,7 @@ export const wordCourseData: CourseDemonstration = {
     "Almoxarife",
   ],
   targetAudience: {
-    "pt-BR": "Profissionais administrativos, encarregados de frente, técnicos de segurança, engenheiros e lideranças que elaboram relatórios diários de obra (RDO), procedimentos operacionais (POPs), ordens de serviço e correspondências oficiais da RSS3.",
+    "pt-BR": "Profissionais administrativos, encarregados de frente, técnicos de segurança, engenheiros e lideranças que elaboram relatórios diários de obra (RDO), procedimentos operacionais (POPs), ordens de serviço e correspondências oficiais da ProTreinamentos.",
     "en": "Administrative personnel, field supervisors, HSE technicians, engineers, and site managers authoring daily logs, standard operating procedures, work orders, and official notices.",
     "es": "Personal administrativo, supervisores de obra, técnicos de seguridad y líderes que redactan informes técnicos, procedimientos estándar y contratos.",
   },
@@ -48,10 +48,10 @@ export const wordCourseData: CourseDemonstration = {
   },
   modulesCount: 5,
   lessonsCount: 20,
-  thumbnailGradient: "from-blue-900 via-sky-950 to-slate-950",
+  thumbnailGradient: "from-emerald-900 via-sky-950 to-slate-950",
   coverImage: "/images/courses/word-corporativo.jpg",
   categories: ["gestao-produtividade"],
-  badgeCode: "WORD-RSS3",
+  badgeCode: "WORD-ProTreinamentos",
   updatedAtDate: "2026-10-16",
   modules: [
     {
@@ -123,7 +123,7 @@ export const wordCourseData: CourseDemonstration = {
                 "es": "Selección por palabra, párrafo o línea completa desde el margen.",
               },
               {
-                "pt-BR": "Diferença entre Salvar e Salvar Como para controle de versões de procedimentos da RSS3.",
+                "pt-BR": "Diferença entre Salvar e Salvar Como para controle de versões de procedimentos da ProTreinamentos.",
                 "en": "Distinction between Save and Save As for operational procedure versioning.",
                 "es": "Diferencia entre Guardar y Guardar Como para versionamiento de documentos.",
               },
@@ -343,7 +343,7 @@ export const wordCourseData: CourseDemonstration = {
         "es": "Módulo 3: Diseño de Página, Secciones, Encabezados y Tablas de Contenido (Clases 09 a 12)",
       },
       description: {
-        "pt-BR": "Orientação e margens da página, quebras de página e quebras de seção, cabeçalhos diferenciados com logo da RSS3 e geração de sumário automático com um clique.",
+        "pt-BR": "Orientação e margens da página, quebras de página e quebras de seção, cabeçalhos diferenciados com logo da ProTreinamentos e geração de sumário automático com um clique.",
         "en": "Page orientation and margins, page vs section breaks, differentiated headers with company logos, and one-click automated table of contents.",
         "es": "Orientación de página, saltos de sección, encabezados corporativos con logo y tabla de contenido automática.",
       },
@@ -372,7 +372,7 @@ export const wordCourseData: CourseDemonstration = {
                 "es": "Orientación vertical para informes y horizontal para cronogramas o tablas anchas.",
               },
               {
-                "pt-BR": "Margem de medianiz (encadernação) para manuais e relatórios técnicos impressos da RSS3.",
+                "pt-BR": "Margem de medianiz (encadernação) para manuais e relatórios técnicos impressos da ProTreinamentos.",
                 "en": "Gutter margin setup for printed bound manuals and turnaround Dossiers.",
                 "es": "Margen de encuadernación para manuales y dossieres impresos.",
               },
@@ -423,9 +423,9 @@ export const wordCourseData: CourseDemonstration = {
           videoUrl: "nFhx9v0Huyw",
           contentDetail: {
             objective: {
-              "pt-BR": "Construir cabeçalhos corporativos padronizados com o logo da RSS3, código do procedimento, revisão e data de vigência.",
-              "en": "Build standardized company headers with RSS3 branding, document code, revision number, and issue date.",
-              "es": "Diseñar encabezados corporativos con logo de RSS3, código de documento y versión vigente.",
+              "pt-BR": "Construir cabeçalhos corporativos padronizados com o logo da ProTreinamentos, código do procedimento, revisão e data de vigência.",
+              "en": "Build standardized company headers with ProTreinamentos branding, document code, revision number, and issue date.",
+              "es": "Diseñar encabezados corporativos con logo de ProTreinamentos, código de documento y versión vigente.",
             },
             summaryPoints: [
               {
@@ -460,9 +460,9 @@ export const wordCourseData: CourseDemonstration = {
             },
             summaryPoints: [
               {
-                "pt-BR": "Personalização de Estilos da RSS3: cores institucionais (Azul e Laranja), fontes padronizadas e espaçamentos fixos.",
-                "en": "Customizing RSS3 corporate styles: corporate color accents, brand typography, and fixed spacing.",
-                "es": "Personalización de estilos corporativos de RSS3 con colores institucionales.",
+                "pt-BR": "Personalização de Estilos da ProTreinamentos: cores institucionais (Azul e Laranja), fontes padronizadas e espaçamentos fixos.",
+                "en": "Customizing ProTreinamentos corporate styles: corporate color accents, brand typography, and fixed spacing.",
+                "es": "Personalización de estilos corporativos de ProTreinamentos con colores institucionales.",
               },
               {
                 "pt-BR": "Inserção e atualização do Sumário: 'Atualizar apenas os números de página' vs 'Atualizar o índice inteiro'.",
@@ -512,7 +512,7 @@ export const wordCourseData: CourseDemonstration = {
                 "es": "Repetir filas de encabezado: fundamental para planillas extensas de inspección.",
               },
               {
-                "pt-BR": "Conversão de texto em tabela e formatação de bordas com paleta de cores institucional da RSS3.",
+                "pt-BR": "Conversão de texto em tabela e formatação de bordas com paleta de cores institucional da ProTreinamentos.",
                 "en": "Converting raw text to tables and applying corporate border styling.",
                 "es": "Conversión de texto a tabla y diseño de bordes institucionales.",
               },

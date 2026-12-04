@@ -1,4 +1,4 @@
-import { DEMO_COURSES } from "./mock-data";
+﻿import { DEMO_COURSES } from "./mock-data";
 import { CourseDemonstration } from "@/types";
 import { TECHNICAL_CHALLENGE_TRACKS } from "./challenges-data";
 
@@ -492,13 +492,13 @@ export function getAllCourseExamTracks(): UnifiedCourseExamTrack[] {
       courseId: course.id,
       course,
       slug: course.slug,
-      badgeCode: course.badgeCode || "RSS3",
+      badgeCode: course.badgeCode || "ProTreinamentos",
       title: course.title,
       schoolName: course.schoolName,
       category,
       difficulty: course.level === "advanced" ? "Especialista" : course.level === "intermediate" ? "Avançado" : "Intermediário",
       workloadMinutes: course.finalAssessment?.estimatedMinutes || 50,
-      thumbnailGradient: course.thumbnailGradient || "from-blue-700 to-slate-900",
+      thumbnailGradient: course.thumbnailGradient || "from-emerald-700 to-slate-900",
       coverImage: course.coverImage,
       summary: guide.themeOverview,
       channels: guide.channels,

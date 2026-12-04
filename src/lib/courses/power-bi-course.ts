@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 /**
  * Modelo de dados FICTÍCIO oficial da avaliação final de Power BI & DAX:
@@ -29,12 +29,12 @@ export const powerBiCourseData: CourseDemonstration = {
     "es": "Power BI y Paneles de Control de Indicadores Industriales",
   },
   description: {
-    "pt-BR": "Formação prática e executiva em Power BI aplicada à gestão de operações e paradas industriais da RSS3: conexão com bases de dados (Excel, SAP, ERP), tratamento e modelagem com Power Query, relacionamentos entre tabelas (Star Schema), introdução às medidas e cálculos com DAX, seleção assertiva de recursos visuais e construção de dashboards interativos completos de produtividade, segurança e custos.",
-    "en": "Executive and practical Power BI course tailored for RSS3 industrial plant operations: connecting data sources, ETL modeling with Power Query, star schema relationships, DAX formulas, visual selection, and building turnkey operational KPI dashboards.",
-    "es": "Capacitación práctica en Power BI para operaciones industriales de RSS3: conexión de datos, modelado con Power Query, relaciones entre tablas, fórmulas DAX y diseño de dashboards ejecutivos.",
+    "pt-BR": "Formação prática e executiva em Power BI aplicada à gestão de operações e paradas industriais da ProTreinamentos: conexão com bases de dados (Excel, SAP, ERP), tratamento e modelagem com Power Query, relacionamentos entre tabelas (Star Schema), introdução às medidas e cálculos com DAX, seleção assertiva de recursos visuais e construção de dashboards interativos completos de produtividade, segurança e custos.",
+    "en": "Executive and practical Power BI course tailored for ProTreinamentos industrial plant operations: connecting data sources, ETL modeling with Power Query, star schema relationships, DAX formulas, visual selection, and building turnkey operational KPI dashboards.",
+    "es": "Capacitación práctica en Power BI para operaciones industriales de ProTreinamentos: conexión de datos, modelado con Power Query, relaciones entre tablas, fórmulas DAX y diseño de dashboards ejecutivos.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de Power BI & Dashboards de Indicadores Industriais da RSS3 Treinamentos foi estruturado para capacitar engenheiros de planejamento, coordenadores operacionais, analistas de dados de campo e líderes de contrato a transformar apontamentos brutos de canteiro em relatórios visuais inteligentes e acionáveis. O curso aborda desde o primeiro contato com o Power BI Desktop, passando pela limpeza e transformação de dados com o editor Power Query (ETL), modelagem dimensional e integridade referencial de tabelas fato e dimensão, criação de medidas com a linguagem DAX (fórmulas SUM, CALCULATE, DIVIDE e contagens), princípios de storytelling com dados e boas práticas de escolha gráfica (barras, cartões de KPI, velocímetros e mapas), até a publicação e publicação de painéis interativos com filtros cruzados para acompanhamento de produção e paradas de fábrica em tempo real.",
+    "pt-BR": "O treinamento de Power BI & Dashboards de Indicadores Industriais da ProTreinamentos foi estruturado para capacitar engenheiros de planejamento, coordenadores operacionais, analistas de dados de campo e líderes de contrato a transformar apontamentos brutos de canteiro em relatórios visuais inteligentes e acionáveis. O curso aborda desde o primeiro contato com o Power BI Desktop, passando pela limpeza e transformação de dados com o editor Power Query (ETL), modelagem dimensional e integridade referencial de tabelas fato e dimensão, criação de medidas com a linguagem DAX (fórmulas SUM, CALCULATE, DIVIDE e contagens), princípios de storytelling com dados e boas práticas de escolha gráfica (barras, cartões de KPI, velocímetros e mapas), até a publicação e publicação de painéis interativos com filtros cruzados para acompanhamento de produção e paradas de fábrica em tempo real.",
     "en": "Engineered for planning engineers, contract managers, and field data analysts. Covers Power BI Desktop fundamentals, automated ETL pipeline creation via Power Query, dimensional data modeling (Fact and Dimension tables), essential DAX measures, visual storytelling, and constructing turnkey executive dashboards for turnaround monitoring.",
     "es": "Diseñado para planificadores y líderes de obra. Transforma datos dispersos de planillas en tableros de control ejecutivos mediante Power Query, relaciones dimensionales, cálculos DAX e indicadores industriales.",
   },
@@ -57,8 +57,8 @@ export const powerBiCourseData: CourseDemonstration = {
     "Técnico de Segurança do Trabalho",
   ],
   targetAudience: {
-    "pt-BR": "Engenheiros, planejadores, técnicos de campo, analistas administrativos e lideranças da RSS3 que necessitam consolidar dados operacionais, medições de serviço e indicadores de segurança em painéis executivos automatizados.",
-    "en": "Engineers, site planners, field technicians, and contract leaders at RSS3 managing operational KPIs, service measurements, and safety dashboards.",
+    "pt-BR": "Engenheiros, planejadores, técnicos de campo, analistas administrativos e lideranças da ProTreinamentos que necessitam consolidar dados operacionais, medições de serviço e indicadores de segurança em painéis executivos automatizados.",
+    "en": "Engineers, site planners, field technicians, and contract leaders at ProTreinamentos managing operational KPIs, service measurements, and safety dashboards.",
     "es": "Ingenieros de planta, planificadores, técnicos y supervisores que consolidan datos operativos en paneles de control interactivos.",
   },
   prerequisites: {
@@ -71,7 +71,7 @@ export const powerBiCourseData: CourseDemonstration = {
   thumbnailGradient: "from-amber-600 via-yellow-700 to-slate-950",
   coverImage: "/images/courses/power-bi.jpg",
   categories: ["gestao-produtividade","qualidade-processos"],
-  badgeCode: "PBI-RSS3",
+  badgeCode: "PBI-ProTreinamentos",
   updatedAtDate: "2026-10-16",
   modules: [
     {
@@ -252,8 +252,8 @@ export const powerBiCourseData: CourseDemonstration = {
                 "es": "Evitar gráficos circulares sobrecargados, priorizando gráficos de barras ordenadas.",
               },
               {
-                "pt-BR": "Harmonia visual corporativa: uso da paleta oficial da RSS3, contraste WCAG, alinhamento de elementos e remoção de poluição visual.",
-                "en": "Corporate visual harmony: applying RSS3 brand colors, WCAG contrast, grid alignment, and decluttering.",
+                "pt-BR": "Harmonia visual corporativa: uso da paleta oficial da ProTreinamentos, contraste WCAG, alinhamento de elementos e remoção de poluição visual.",
+                "en": "Corporate visual harmony: applying ProTreinamentos brand colors, WCAG contrast, grid alignment, and decluttering.",
                 "es": "Diseño ejecutivo sobrio con paleta institucional, buen contraste y jerarquía visual clara.",
               },
             ],

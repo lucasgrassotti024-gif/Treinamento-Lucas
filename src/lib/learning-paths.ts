@@ -1,4 +1,4 @@
-import { Locale } from "@/types";
+﻿import { Locale } from "@/types";
 
 export interface LearningPath {
   id: string;
@@ -37,10 +37,10 @@ export const DEMO_LEARNING_PATHS: LearningPath[] = [
       en: "Mandatory qualification covering key regulatory standards applied to plant shutdowns and routine maintenance.",
       es: "Formación obligatoria con las principales normas aplicadas en paradas de planta.",
     },
-    courseIds: ["rss3-nr06-epi", "rss3-nr35-altura", "rss3-nr10-eletrica", "rss3-nr11-cargas"],
+    courseIds: ["CERT-nr06-epi", "CERT-nr35-altura", "CERT-nr10-eletrica", "CERT-nr11-cargas"],
     estimatedTotalHours: 32,
     badgeCode: "SST-CMPC",
-    gradient: "from-blue-900 via-blue-800 to-indigo-900",
+    gradient: "from-emerald-900 via-emerald-800 to-indigo-900",
   },
   {
     id: "trilha-hidrojato-hidrovacuo",
@@ -65,10 +65,10 @@ export const DEMO_LEARNING_PATHS: LearningPath[] = [
       en: "Comprehensive safety and operations training on ultra-high pressure pumps, couplings, and PPE.",
       es: "Capacitación completa en ultracavitación, presión y uso seguro de equipos pesados.",
     },
-    courseIds: ["rss3-hidrojato", "rss3-nr06-epi", "rss3-nr35-altura"],
+    courseIds: ["CERT-hidrojato", "CERT-nr06-epi", "CERT-nr35-altura"],
     estimatedTotalHours: 36,
     badgeCode: "HP-VAC",
-    gradient: "from-slate-900 via-blue-950 to-orange-950",
+    gradient: "from-slate-900 via-emerald-950 to-amber-950",
   },
   {
     id: "trilha-manutencao-pcm",
@@ -93,9 +93,9 @@ export const DEMO_LEARNING_PATHS: LearningPath[] = [
       en: "Hands-on integration of maintenance schedules, MTBF/MTTR metrics, Excel, and Power BI dashboards.",
       es: "Integración práctica de rutinas de mantenimiento, indicadores y tableros analíticos.",
     },
-    courseIds: ["rss3-manutencao-industrial", "rss3-pcm-planejamento", "rss3-excel-365", "rss3-power-bi"],
+    courseIds: ["CERT-manutencao-industrial", "CERT-pcm-planejamento", "CERT-excel-365", "CERT-power-bi"],
     estimatedTotalHours: 54,
-    badgeCode: "PCM-RSS3",
-    gradient: "from-blue-950 via-slate-900 to-emerald-950",
+    badgeCode: "PCM-ProTreinamentos",
+    gradient: "from-emerald-950 via-slate-900 to-emerald-950",
   },
 ];

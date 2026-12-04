@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const gestaoQualidadeCourseData: CourseDemonstration = {
   id: "c-gestao-da-qualidade",
@@ -9,12 +9,12 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
     "es": "Gestión de la Calidad Industrial y Mejora Continua (PDCA)",
   },
   description: {
-    "pt-BR": "Curso fundamental de Gestão da Qualidade aplicado a serviços industriais e manutenção pesada da RSS3: evolução histórica (da inspeção à Qualidade Total), ensinamentos dos grandes mestres (Deming, Juran, Ishikawa, Crosby, Feigenbaum), ferramentas de melhoria contínua, governança de terceirização e aplicação rigorosa do Ciclo PDCA.",
-    "en": "Core Industrial Quality Management course for RSS3 operations: historical evolution (from inspection to TQM), quality gurus (Deming, Juran, Ishikawa, Crosby, Feigenbaum), continuous improvement tools, lean subcontracting, and rigorous PDCA cycle deployment.",
+    "pt-BR": "Curso fundamental de Gestão da Qualidade aplicado a serviços industriais e manutenção pesada da ProTreinamentos: evolução histórica (da inspeção à Qualidade Total), ensinamentos dos grandes mestres (Deming, Juran, Ishikawa, Crosby, Feigenbaum), ferramentas de melhoria contínua, governança de terceirização e aplicação rigorosa do Ciclo PDCA.",
+    "en": "Core Industrial Quality Management course for ProTreinamentos operations: historical evolution (from inspection to TQM), quality gurus (Deming, Juran, Ishikawa, Crosby, Feigenbaum), continuous improvement tools, lean subcontracting, and rigorous PDCA cycle deployment.",
     "es": "Curso fundamental de Gestión de la Calidad Industrial: evolución histórica, gurús de la calidad, mejora continua, control de contratistas y metodología del Ciclo PDCA.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de Gestão da Qualidade Industrial & Melhoria Contínua da RSS3 Treinamentos capacita inspetores de pintura, encarregados de hidrojateamento, técnicos de qualidade (QA/QC) e gestores de contrato a implementar o padrão de zero defeitos em operações fabris de alta severidade. O conteúdo cobre as quatro eras da qualidade, as contribuições dos mestres que transformaram a indústria global (Deming e os 14 princípios, Juran e a trilogia da qualidade, Ishikawa e o diagrama espinha de peixe, Crosby e o zero defeito, Garvin e as dimensões da qualidade), as metodologias de análise e solução de problemas (MASP), enxugamento de processos e a aplicação sistemática do Ciclo PDCA para garantir conformidade em auditorias e satisfação máxima do cliente.",
+    "pt-BR": "O treinamento de Gestão da Qualidade Industrial & Melhoria Contínua da ProTreinamentos capacita inspetores de pintura, encarregados de hidrojateamento, técnicos de qualidade (QA/QC) e gestores de contrato a implementar o padrão de zero defeitos em operações fabris de alta severidade. O conteúdo cobre as quatro eras da qualidade, as contribuições dos mestres que transformaram a indústria global (Deming e os 14 princípios, Juran e a trilogia da qualidade, Ishikawa e o diagrama espinha de peixe, Crosby e o zero defeito, Garvin e as dimensões da qualidade), as metodologias de análise e solução de problemas (MASP), enxugamento de processos e a aplicação sistemática do Ciclo PDCA para garantir conformidade em auditorias e satisfação máxima do cliente.",
     "en": "Empowers QA/QC inspectors, coating supervisors, and contract managers to achieve zero defects in mission-critical industrial maintenance. Covers the 4 quality eras, philosophies of global quality pioneers (Deming, Juran, Ishikawa, Crosby, Feigenbaum), root-cause analysis tools, lean supplier governance, and the iterative PDCA methodology.",
     "es": "Capacitación en control y aseguramiento de calidad (QA/QC) para supervisores y técnicos industriales. Evolución de la calidad, gurús internacionales, análisis de causa raíz, cero defectos y ciclo PDCA aplicado a campo.",
   },
@@ -37,9 +37,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
     "Técnico de Segurança do Trabalho",
   ],
   targetAudience: {
-    "pt-BR": "Inspetores de qualidade, encarregados de frente, supervisores industriais, operadores qualificados e líderes técnicos da RSS3 envolvidos na entrega de serviços sem retrabalho.",
+    "pt-BR": "Inspetores de qualidade, encarregados de frente, supervisores industriais, operadores qualificados e líderes técnicos da ProTreinamentos envolvidos na entrega de serviços sem retrabalho.",
     "en": "QA/QC inspectors, blasting/coating leads, industrial supervisors, and certified technicians focused on first-time-right execution.",
-    "es": "Inspectores de calidad, supervisores de pintura y chorreado, y líderes técnicos de RSS3.",
+    "es": "Inspectores de calidad, supervisores de pintura y chorreado, y líderes técnicos de ProTreinamentos.",
   },
   prerequisites: {
     "pt-BR": "Interesse ou atuação em procedimentos de inspeção técnica, medição de serviços ou liderança operacional.",
@@ -48,10 +48,10 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
   },
   modulesCount: 3,
   lessonsCount: 9,
-  thumbnailGradient: "from-amber-900 via-orange-950 to-slate-950",
+  thumbnailGradient: "from-amber-900 via-amber-950 to-slate-950",
   coverImage: "/images/courses/gestao-qualidade.jpg",
   categories: ["qualidade-processos","gestao-produtividade"],
-  badgeCode: "GQ-RSS3",
+  badgeCode: "GQ-ProTreinamentos",
   updatedAtDate: "2026-10-16",
   modules: [
     {
@@ -330,9 +330,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
           videoUrl: "lw4WlAyZD1o",
           contentDetail: {
             objective: {
-              "pt-BR": "Garantir que subcontratados e fornecedores de insumos críticos atendam aos mesmos padrões de qualidade e segurança da RSS3.",
-              "en": "Ensure critical material suppliers and craft subcontractors meet uncompromising RSS3 QA/QC standards.",
-              "es": "Asegurar que subcontratistas y proveedores cumplan con los mismos estándares de calidad de RSS3.",
+              "pt-BR": "Garantir que subcontratados e fornecedores de insumos críticos atendam aos mesmos padrões de qualidade e segurança da ProTreinamentos.",
+              "en": "Ensure critical material suppliers and craft subcontractors meet uncompromising ProTreinamentos QA/QC standards.",
+              "es": "Asegurar que subcontratistas y proveedores cumplan con los mismos estándares de calidad de ProTreinamentos.",
             },
             summaryPoints: [
               {
@@ -341,9 +341,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
                 "es": "Homologación previa de proveedores de abrasivos de hidrojet y recubrimientos.",
               },
               {
-                "pt-BR": "Auditorias de campo e responsabilidade solidária: o cliente enxerga a RSS3 como garantidora da qualidade final de toda a frente.",
-                "en": "Site audits and joint liability: plant owners hold RSS3 accountable for turnkey excellence.",
-                "es": "Auditorías de campo: el cliente evalúa a RSS3 por la calidad total de la intervención.",
+                "pt-BR": "Auditorias de campo e responsabilidade solidária: o cliente enxerga a ProTreinamentos como garantidora da qualidade final de toda a frente.",
+                "en": "Site audits and joint liability: plant owners hold ProTreinamentos accountable for turnkey excellence.",
+                "es": "Auditorías de campo: el cliente evalúa a ProTreinamentos por la calidad total de la intervención.",
               },
             ],
           },
@@ -433,9 +433,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
           {
             id: "opt-gq-1-b",
             text: {
-              "pt-BR": "Padronizar o novo procedimento através da revisão formal do Procedimento Operacional Padrão (POP), atualizar as folhas de inspeção de pintura (FIP) e treinar 100% dos pintores e inspetores na RSS3 Treinamentos para consolidar o novo padrão e impedir a reincidência da falha.",
-              "en": "Standardize the successful method by revising the Standard Operating Procedure (SOP), updating Coating Inspection Reports (CIR), and training 100% of painters and QC inspectors in RSS3 Treinamentos to lock in the baseline and prevent recurrence.",
-              "es": "Estandarizar el método mediante la actualización formal del Procedimiento Operativo (POP), modificar las hojas de inspección de pintura y capacitar al 100% de los pintores e inspectores en RSS3 Treinamentos para asegurar que la falla no vuelva a repetirse.",
+              "pt-BR": "Padronizar o novo procedimento através da revisão formal do Procedimento Operacional Padrão (POP), atualizar as folhas de inspeção de pintura (FIP) e treinar 100% dos pintores e inspetores na ProTreinamentos para consolidar o novo padrão e impedir a reincidência da falha.",
+              "en": "Standardize the successful method by revising the Standard Operating Procedure (SOP), updating Coating Inspection Reports (CIR), and training 100% of painters and QC inspectors in ProTreinamentos to lock in the baseline and prevent recurrence.",
+              "es": "Estandarizar el método mediante la actualización formal del Procedimiento Operativo (POP), modificar las hojas de inspección de pintura y capacitar al 100% de los pintores e inspectores en ProTreinamentos para asegurar que la falla no vuelva a repetirse.",
             },
             isCorrect: true,
             explanation: {
@@ -545,7 +545,7 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
         id: "q-gq-3",
         order: 3,
         question: {
-          "pt-BR": "Cenário Operacional: Em um projeto de pintura industrial na RSS3, foram registrados 200 apontamentos de retrabalho no mês. O setor de qualidade compilou a frequência dos defeitos e aplicou o Princípio de Pareto (Regra 80/20). Os dados mostraram: Escorridos de tinta = 110 casos (55%); Casca de laranja = 50 casos (25%); Contaminação por poeira = 20 casos (10%); Porosidade/Pinholes = 12 casos (6%); Outros = 8 casos (4%). Qual decisão gerencial deve ser tomada prioritariamente com base no gráfico de Pareto?",
+          "pt-BR": "Cenário Operacional: Em um projeto de pintura industrial na ProTreinamentos, foram registrados 200 apontamentos de retrabalho no mês. O setor de qualidade compilou a frequência dos defeitos e aplicou o Princípio de Pareto (Regra 80/20). Os dados mostraram: Escorridos de tinta = 110 casos (55%); Casca de laranja = 50 casos (25%); Contaminação por poeira = 20 casos (10%); Porosidade/Pinholes = 12 casos (6%); Outros = 8 casos (4%). Qual decisão gerencial deve ser tomada prioritariamente com base no gráfico de Pareto?",
           "en": "Operational Scenario: In an industrial coating project, 200 rework defects were logged in one month. Quality compiled defect frequencies and applied the Pareto Principle (80/20 Rule): Sags & Runs = 110 (55%); Orange Peel = 50 (25%); Dust Contamination = 20 (10%); Pinholes = 12 (6%); Others = 8 (4%). What management decision must be prioritized based on Pareto?",
           "es": "Escenario Operativo: En un proyecto de pintura, se registraron 200 retrabajos en el mes. Aplicando Pareto (80/20): Chorreo de pintura = 110 (55%); Piel de naranja = 50 (25%); Polvo = 20 (10%); Poros = 12 (6%); Otros = 8 (4%). ¿Qué decisión prioritaria debe tomarse según Pareto?",
         },
@@ -612,9 +612,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
         id: "q-gq-4",
         order: 4,
         question: {
-          "pt-BR": "Cenário Operacional: Na implantação do Programa 5S em uma base operacional de montagem de andaimes e manutenção da RSS3, o auditor encontra tubos enferrujados misturados com tubos novos, braçadeiras com rosca espanada armazenadas junto a braçadeiras novas, e ferramentas de medição sem calibrar espalhadas pelo chão. Qual dos sensos do 5S deve ser aplicado imediatamente para sanar esse problema primário?",
-          "en": "Operational Scenario: In a 5S audit at an RSS3 scaffolding and maintenance yard, the auditor spots corroded tubes mixed with brand-new stock, stripped clamps stored together with certified clamps, and uncalibrated gauges strewn on the floor. Which 5S pillar must be deployed first to resolve this?",
-          "es": "Escenario Operativo: En una auditoría 5S en el patio de andamios de RSS3, el auditor encuentra tubos oxidados mezclados con tubos nuevos, abrazaderas dañadas junto a piezas certificadas y herramientas tiradas en el piso. ¿Qué pilar del 5S debe aplicarse de inmediato?",
+          "pt-BR": "Cenário Operacional: Na implantação do Programa 5S em uma base operacional de montagem de andaimes e manutenção da ProTreinamentos, o auditor encontra tubos enferrujados misturados com tubos novos, braçadeiras com rosca espanada armazenadas junto a braçadeiras novas, e ferramentas de medição sem calibrar espalhadas pelo chão. Qual dos sensos do 5S deve ser aplicado imediatamente para sanar esse problema primário?",
+          "en": "Operational Scenario: In a 5S audit at an ProTreinamentos scaffolding and maintenance yard, the auditor spots corroded tubes mixed with brand-new stock, stripped clamps stored together with certified clamps, and uncalibrated gauges strewn on the floor. Which 5S pillar must be deployed first to resolve this?",
+          "es": "Escenario Operativo: En una auditoría 5S en el patio de andamios de ProTreinamentos, el auditor encuentra tubos oxidados mezclados con tubos nuevos, abrazaderas dañadas junto a piezas certificadas y herramientas tiradas en el piso. ¿Qué pilar del 5S debe aplicarse de inmediato?",
         },
         options: [
           {
@@ -668,9 +668,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Incorreto e proibido pelas diretrizes de suprimentos e segurança da RSS3.",
-              "en": "Incorrect. Directly violates RSS3 safety and quality procurement mandates.",
-              "es": "Incorrecto. Viola los estándares de calidad y seguridad de RSS3.",
+              "pt-BR": "Incorreto e proibido pelas diretrizes de suprimentos e segurança da ProTreinamentos.",
+              "en": "Incorrect. Directly violates ProTreinamentos safety and quality procurement mandates.",
+              "es": "Incorrecto. Viola los estándares de calidad y seguridad de ProTreinamentos.",
             },
           },
         ],
@@ -813,9 +813,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
         id: "q-gq-7",
         order: 7,
         question: {
-          "pt-BR": "Cenário Operacional: Em conformidade com a norma ABNT NBR ISO 9001 (Sistemas de Gestão da Qualidade), quando um inspetor de qualidade da RSS3 identifica uma 'Não Conformidade' (NC) grave na preparação de superfície de uma estrutura metálica (rugosidade inferior ao padrão contratual), qual é a sequência correta e mandatória de tratamento?",
-          "en": "Operational Scenario: Under ISO 9001 quality management standards, when an RSS3 quality inspector detects a major Non-Conformance (NC) in surface preparation (profile roughness below contractual spec), what is the mandatory sequence of resolution?",
-          "es": "Escenario Operativo: Bajo la norma ISO 9001, cuando un inspector de calidad de RSS3 detecta una No Conformidad (NC) grave en la preparación superficial (rugosidad por debajo de norma), ¿cuál es la secuencia obligatoria de resolución?",
+          "pt-BR": "Cenário Operacional: Em conformidade com a norma ABNT NBR ISO 9001 (Sistemas de Gestão da Qualidade), quando um inspetor de qualidade da ProTreinamentos identifica uma 'Não Conformidade' (NC) grave na preparação de superfície de uma estrutura metálica (rugosidade inferior ao padrão contratual), qual é a sequência correta e mandatória de tratamento?",
+          "en": "Operational Scenario: Under ISO 9001 quality management standards, when an ProTreinamentos quality inspector detects a major Non-Conformance (NC) in surface preparation (profile roughness below contractual spec), what is the mandatory sequence of resolution?",
+          "es": "Escenario Operativo: Bajo la norma ISO 9001, cuando un inspector de calidad de ProTreinamentos detecta una No Conformidad (NC) grave en la preparación superficial (rugosidad por debajo de norma), ¿cuál es la secuencia obligatoria de resolución?",
         },
         options: [
           {
@@ -841,9 +841,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Incorreto, antiético e contrário às diretrizes da RSS3. Ocupa o topo das causas de falha catastrófica de pintura.",
-              "en": "Incorrect, unethical, and breaches RSS3 core policy. Leading cause of premature coating detachment.",
-              "es": "Incorrecto y contrario a la ética de RSS3. Provoca desprendimiento total de pintura y reclamos contractuales.",
+              "pt-BR": "Incorreto, antiético e contrário às diretrizes da ProTreinamentos. Ocupa o topo das causas de falha catastrófica de pintura.",
+              "en": "Incorrect, unethical, and breaches ProTreinamentos core policy. Leading cause of premature coating detachment.",
+              "es": "Incorrecto y contrario a la ética de ProTreinamentos. Provoca desprendimiento total de pintura y reclamos contractuales.",
             },
           },
           {
@@ -855,9 +855,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Incorreto e ilegal. Viola as regras de integridade corporativa e governança da RSS3.",
+              "pt-BR": "Incorreto e ilegal. Viola as regras de integridade corporativa e governança da ProTreinamentos.",
               "en": "Incorrect and illegal. Severely violates corporate compliance and whistleblower protection standards.",
-              "es": "Incorrecto e inaceptable. Viola la política de integridad de RSS3.",
+              "es": "Incorrecto e inaceptable. Viola la política de integridad de ProTreinamentos.",
             },
           },
           {
@@ -880,9 +880,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
         id: "q-gq-8",
         order: 8,
         question: {
-          "pt-BR": "Cenário Operacional: Na metodologia Kaizen de melhoria contínua aplicada no canteiro de obras e frentes de hidrojato e pintura da RSS3, qual é a premissa central que orienta a atuação dos encarregados e colaboradores operacionais?",
-          "en": "Operational Scenario: In Kaizen continuous improvement methodology applied to site work, scaffolding, and hydroblasting at RSS3, what is the core premise guiding field supervisors and craftspersons?",
-          "es": "Escenario Operativo: En la metodología Kaizen de mejora continua aplicada a obras y frentes de trabajo de RSS3, ¿cuál es la premisa central que orienta a líderes y operarios?",
+          "pt-BR": "Cenário Operacional: Na metodologia Kaizen de melhoria contínua aplicada no canteiro de obras e frentes de hidrojato e pintura da ProTreinamentos, qual é a premissa central que orienta a atuação dos encarregados e colaboradores operacionais?",
+          "en": "Operational Scenario: In Kaizen continuous improvement methodology applied to site work, scaffolding, and hydroblasting at ProTreinamentos, what is the core premise guiding field supervisors and craftspersons?",
+          "es": "Escenario Operativo: En la metodología Kaizen de mejora continua aplicada a obras y frentes de trabajo de ProTreinamentos, ¿cuál es la premisa central que orienta a líderes y operarios?",
         },
         options: [
           {
@@ -947,9 +947,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
         id: "q-gq-9",
         order: 9,
         question: {
-          "pt-BR": "Cenário Operacional: Em mapeamento de processos industriais na RSS3, a coordenação de qualidade utiliza a ferramenta SIPOC (Suppliers, Inputs, Process, Outputs, Customers). Ao mapear a atividade de 'Jateamento e Pintura Anticorrosiva de Tanques', qual elemento representa o 'Output' (Saída) do processo?",
-          "en": "Operational Scenario: In process mapping at RSS3, quality coordination utilizes the SIPOC framework (Suppliers, Inputs, Process, Outputs, Customers). When mapping 'Tank Grit Blasting and Anticorrosion Coating', which element represents the 'Output' of the process?",
-          "es": "Escenario Operativo: Al mapear procesos en RSS3 mediante la matriz SIPOC (Proveedores, Entradas, Proceso, Salidas, Clientes), en la actividad de 'Granallado y Pintura Anticorrosiva de Estanques', ¿qué elemento representa el 'Output' (Salida)?",
+          "pt-BR": "Cenário Operacional: Em mapeamento de processos industriais na ProTreinamentos, a coordenação de qualidade utiliza a ferramenta SIPOC (Suppliers, Inputs, Process, Outputs, Customers). Ao mapear a atividade de 'Jateamento e Pintura Anticorrosiva de Tanques', qual elemento representa o 'Output' (Saída) do processo?",
+          "en": "Operational Scenario: In process mapping at ProTreinamentos, quality coordination utilizes the SIPOC framework (Suppliers, Inputs, Process, Outputs, Customers). When mapping 'Tank Grit Blasting and Anticorrosion Coating', which element represents the 'Output' of the process?",
+          "es": "Escenario Operativo: Al mapear procesos en ProTreinamentos mediante la matriz SIPOC (Proveedores, Entradas, Proceso, Salidas, Clientes), en la actividad de 'Granallado y Pintura Anticorrosiva de Estanques', ¿qué elemento representa el 'Output' (Salida)?",
         },
         options: [
           {
@@ -1014,9 +1014,9 @@ export const gestaoQualidadeCourseData: CourseDemonstration = {
         id: "q-gq-10",
         order: 10,
         question: {
-          "pt-BR": "Diretrizes Permanentes RSS3 e Conformidade Regulatória: Ao ser aprovado nesta Avaliação Final de Gestão da Qualidade Industrial pela plataforma RSS3 Treinamentos, qual é o alcance do certificado emitido frente às normas regulamentadoras e inspeções em campo?",
-          "en": "RSS3 Permanent Guidelines & Regulatory Compliance: Upon passing this Final Exam in Industrial Quality Management on RSS3 Treinamentos, what is the valid scope of the certificate regarding regulatory standards and field inspections?",
-          "es": "Directrices Permanentes de RSS3 y Cumplimiento Normativo: Al aprobar esta Evaluación Final de Gestión de la Calidad Industrial en RSS3 Treinamentos, ¿cuál es el alcance legal del certificado respecto a normas e inspecciones en obra?",
+          "pt-BR": "Diretrizes Permanentes ProTreinamentos e Conformidade Regulatória: Ao ser aprovado nesta Avaliação Final de Gestão da Qualidade Industrial pela plataforma ProTreinamentos, qual é o alcance do certificado emitido frente às normas regulamentadoras e inspeções em campo?",
+          "en": "ProTreinamentos Permanent Guidelines & Regulatory Compliance: Upon passing this Final Exam in Industrial Quality Management on ProTreinamentos, what is the valid scope of the certificate regarding regulatory standards and field inspections?",
+          "es": "Directrices Permanentes de ProTreinamentos y Cumplimiento Normativo: Al aprobar esta Evaluación Final de Gestión de la Calidad Industrial en ProTreinamentos, ¿cuál es el alcance legal del certificado respecto a normas e inspecciones en obra?",
         },
         options: [
           {

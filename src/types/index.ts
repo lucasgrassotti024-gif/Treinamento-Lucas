@@ -1,4 +1,4 @@
-export type Locale = "pt-BR" | "en" | "es";
+﻿export type Locale = "pt-BR" | "en" | "es";
 
 export type ContentType = "video" | "text" | "pdf" | "activity";
 
@@ -209,7 +209,7 @@ export interface CertificateDemonstration {
   userRole?: string;
   operationalBase?: string;
   department?: string;
-  validationCode: string; // Formato RSS3-XXXX-XXXX-XXXX-XXXX
+  validationCode: string; // Formato CERT-XXXX-XXXX-XXXX-XXXX
   issuedAt: string; // ISO string
   scorePercent?: number;
 }

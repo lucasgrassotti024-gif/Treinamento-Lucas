@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const pcmCourseData: CourseDemonstration = {
   id: "c-pcm-planejamento-controle-manutencao",
@@ -14,9 +14,9 @@ export const pcmCourseData: CourseDemonstration = {
     "es": "Capacitación integral en Planificación y Control del Mantenimiento: pilares de gestión, tipologías operacionales, inspección sensitiva, Kanban y programación de paradas.",
   },
   longDescription: {
-    "pt-BR": "O treinamento de PCM (Planejamento e Controle da Manutenção) da RSS3 Treinamentos foi estruturado para capacitar planejadores, programadores de manutenção, analistas técnicos, engenheiros de confiabilidade e encarregados operacionais nos métodos mais eficientes de governança de ativos industriais. O programa cobre detalhadamente as diferenças entre corretiva emergencial e programada, o dimensionamento de planos preventivos e rotinas preditivas, técnicas de inspeção sensitiva através dos 5 sentidos, os 11 pilares da manutenção proativa, a implementação de quadros Kanban para controle de ordens de serviço, a eliminação de erros críticos de cronograma e as competências socioemocionais (soft skills) exigidas para liderar frentes de manutenção com alto alinhamento entre campo e engenharia.",
-    "en": "The RSS3 Maintenance Planning & Control (MPC) training equips planners, schedulers, maintenance analysts, and site supervisors with modern asset governance methodologies. Explores corrective vs planned vs predictive maintenance, 5-senses sensory inspections, 11 proactive maintenance tools, Kanban task tracking, shutdown scheduling pitfall avoidance, and essential communication soft skills.",
-    "es": "El curso de PCM de RSS3 capacita a planificadores, programadores e inspectores en confiabilidad operativa, inspecciones sensitivas, gestión con tableros Kanban y programación de mantenimiento.",
+    "pt-BR": "O treinamento de PCM (Planejamento e Controle da Manutenção) da ProTreinamentos foi estruturado para capacitar planejadores, programadores de manutenção, analistas técnicos, engenheiros de confiabilidade e encarregados operacionais nos métodos mais eficientes de governança de ativos industriais. O programa cobre detalhadamente as diferenças entre corretiva emergencial e programada, o dimensionamento de planos preventivos e rotinas preditivas, técnicas de inspeção sensitiva através dos 5 sentidos, os 11 pilares da manutenção proativa, a implementação de quadros Kanban para controle de ordens de serviço, a eliminação de erros críticos de cronograma e as competências socioemocionais (soft skills) exigidas para liderar frentes de manutenção com alto alinhamento entre campo e engenharia.",
+    "en": "The ProTreinamentos Maintenance Planning & Control (MPC) training equips planners, schedulers, maintenance analysts, and site supervisors with modern asset governance methodologies. Explores corrective vs planned vs predictive maintenance, 5-senses sensory inspections, 11 proactive maintenance tools, Kanban task tracking, shutdown scheduling pitfall avoidance, and essential communication soft skills.",
+    "es": "El curso de PCM de ProTreinamentos capacita a planificadores, programadores e inspectores en confiabilidad operativa, inspecciones sensitivas, gestión con tableros Kanban y programación de mantenimiento.",
   },
   schoolId: "mecanica-industrial",
   schoolName: {
@@ -48,10 +48,10 @@ export const pcmCourseData: CourseDemonstration = {
   },
   modulesCount: 5,
   lessonsCount: 13,
-  thumbnailGradient: "from-blue-900 via-cyan-900 to-slate-950",
+  thumbnailGradient: "from-emerald-900 via-cyan-900 to-slate-950",
   coverImage: "/images/courses/pcm.jpg",
   categories: ["gestao-produtividade", "conhecimento-operacional", "qualidade-processos"],
-  badgeCode: "PCM-RSS3",
+  badgeCode: "PCM-ProTreinamentos",
   updatedAtDate: "2026-10-17",
   modules: [
     {
@@ -699,8 +699,8 @@ finalAssessment: {
         id: "q-pcm-2",
         order: 2,
         question: {
-          "pt-BR": "CENÁRIO 2: A equipe de manutenção da RSS3 possui 8 mecânicos e 2 eletricistas trabalhando em regime de 44 horas semanais com um Fator de Produtividade Médio (Wrench Time / Tempo de Chave na Mão) estimado em 40%. A carteira de Ordens de Serviço pendentes e aprovadas para execução soma 1.408 horas-homem estimadas. Qual é o Backlog dessa equipe em SEMANAS e como esse valor deve ser interpretado pela liderança do PCM?",
-          "en": "SCENARIO 2: RSS3 maintenance team consists of 8 mechanics and 2 electricians working 44 hours/week, with an average Wrench Time (hands-on tool time) of 40%. The approved pending work order backlog totals 1,408 estimated man-hours. What is the team's Backlog in WEEKS and how should MPC leadership interpret this metric?",
+          "pt-BR": "CENÁRIO 2: A equipe de manutenção da ProTreinamentos possui 8 mecânicos e 2 eletricistas trabalhando em regime de 44 horas semanais com um Fator de Produtividade Médio (Wrench Time / Tempo de Chave na Mão) estimado em 40%. A carteira de Ordens de Serviço pendentes e aprovadas para execução soma 1.408 horas-homem estimadas. Qual é o Backlog dessa equipe em SEMANAS e como esse valor deve ser interpretado pela liderança do PCM?",
+          "en": "SCENARIO 2: ProTreinamentos maintenance team consists of 8 mechanics and 2 electricians working 44 hours/week, with an average Wrench Time (hands-on tool time) of 40%. The approved pending work order backlog totals 1,408 estimated man-hours. What is the team's Backlog in WEEKS and how should MPC leadership interpret this metric?",
           "es": "ESCENARIO 2: Equipo de 10 técnicos (44 h/semana cada uno) con Tiempo de Llave en Mano del 40%. Las órdenes aprobadas pendientes suman 1.408 horas-hombre. ¿Cuál es el Backlog en SEMANAS y cuál es su interpretación?",
         },
         options: [
@@ -1235,7 +1235,7 @@ finalAssessment: {
         id: "q-pcm-10",
         order: 10,
         question: {
-          "pt-BR": "CENÁRIO 10: Em conformidade com os princípios de governança do AGENTS.md da RSS3 Treinamentos, a aprovação neste módulo de curso de PCM habilita o colaborador a assumir formalmente a responsabilidade técnica perante o CREA/CFT por projetos e laudos de integridade estrutural de caldeiras e vasos de pressão da CMPC?",
+          "pt-BR": "CENÁRIO 10: Em conformidade com os princípios de governança do AGENTS.md da ProTreinamentos, a aprovação neste módulo de curso de PCM habilita o colaborador a assumir formalmente a responsabilidade técnica perante o CREA/CFT por projetos e laudos de integridade estrutural de caldeiras e vasos de pressão da CMPC?",
           "en": "SCENARIO 10: In compliance with AGENTS.md governance standards, does passing this online MPC course legally authorize a worker to assume statutory engineering responsibility (CREA/CFT) for structural integrity reports of CMPC boilers and pressure vessels?",
           "es": "ESCENARIO 10: Según las directrices del AGENTS.md, ¿aprobar este módulo de PCM autoriza a asumir la responsabilidad técnica legal (CREA/CFT) para firmar laudos de calderas y recipientes a presión?",
         },
@@ -1249,8 +1249,8 @@ finalAssessment: {
             },
             isCorrect: false,
             explanation: {
-              "pt-BR": "Absurdo jurídico e terminantemente proibido pelas diretrizes de integridade da RSS3.",
-              "en": "Legally impossible and forbidden by RSS3 integrity policies.",
+              "pt-BR": "Absurdo jurídico e terminantemente proibido pelas diretrizes de integridade da ProTreinamentos.",
+              "en": "Legally impossible and forbidden by ProTreinamentos integrity policies.",
               "es": "Absurdo e ilegal.",
             },
           },

@@ -1,4 +1,4 @@
-import { CourseDemonstration } from "@/types";
+﻿import { CourseDemonstration } from "@/types";
 
 export const manutencaoIndustrialCourseData: CourseDemonstration = {
   id: "c-manutencao-industrial-completo",
@@ -14,8 +14,8 @@ export const manutencaoIndustrialCourseData: CourseDemonstration = {
     "es": "Fundamentos y prácticas de mantenimiento industrial: confiabilidad, análisis de fallas, mantenimiento correctivo, planes preventivos y técnicas predictivas.",
   },
   longDescription: {
-    "pt-BR": "O curso de Manutenção Industrial da RSS3 Treinamentos foi concebido para capacitar mecânicos industriais, eletromecânicos, técnicos de manutenção, lubrificadores, operadores de hidrojateamento e encarregados de canteiro na excelência técnica da confiabilidade de ativos. O treinamento aborda desde os princípios históricos e objetivos da manutenção moderna, passando pelo diagnóstico de causas-raiz de paradas e falhas mecânicas, procedimentos para execução segura de intervenções corretivas (LOTO, bloqueio de energias e contenção), até a estruturação de cronogramas preventivos baseados no tempo e monitoramento preditivo (termografia, análise de vibrações e análise de óleo) em plantas pesadas como papel e celulose.",
-    "en": "The RSS3 Industrial Maintenance training equips craft mechanics, electromechanical technicians, maintenance planners, and field operators with asset reliability and integrity expertise. Covers failure root-cause analysis, safe corrective intervention protocols (LOTO and energy isolation), systematic preventive maintenance scheduling, and condition-based predictive monitoring.",
+    "pt-BR": "O curso de Manutenção Industrial da ProTreinamentos foi concebido para capacitar mecânicos industriais, eletromecânicos, técnicos de manutenção, lubrificadores, operadores de hidrojateamento e encarregados de canteiro na excelência técnica da confiabilidade de ativos. O treinamento aborda desde os princípios históricos e objetivos da manutenção moderna, passando pelo diagnóstico de causas-raiz de paradas e falhas mecânicas, procedimentos para execução segura de intervenções corretivas (LOTO, bloqueio de energias e contenção), até a estruturação de cronogramas preventivos baseados no tempo e monitoramento preditivo (termografia, análise de vibrações e análise de óleo) em plantas pesadas como papel e celulose.",
+    "en": "The ProTreinamentos Industrial Maintenance training equips craft mechanics, electromechanical technicians, maintenance planners, and field operators with asset reliability and integrity expertise. Covers failure root-cause analysis, safe corrective intervention protocols (LOTO and energy isolation), systematic preventive maintenance scheduling, and condition-based predictive monitoring.",
     "es": "Capacitación integral en mantenimiento industrial para mecánicos, técnicos y operadores. Cubre análisis de causa raíz, protocolos de aislamiento seguro (LOTO), cronogramas preventivos y monitoreo predictivo.",
   },
   schoolId: "mecanica-industrial",
@@ -48,7 +48,7 @@ export const manutencaoIndustrialCourseData: CourseDemonstration = {
   },
   modulesCount: 4,
   lessonsCount: 7,
-  thumbnailGradient: "from-amber-700 via-orange-800 to-slate-950",
+  thumbnailGradient: "from-amber-700 via-amber-800 to-slate-950",
   coverImage: "/images/courses/manutencao.jpg",
   categories: ["conhecimento-operacional", "qualidade-processos"],
   badgeCode: "MANUT-IND",
@@ -467,8 +467,8 @@ finalAssessment: {
         id: "q-manut-2",
         order: 2,
         question: {
-          "pt-BR": "CENÁRIO 2: Na montagem de um rolamento de rolos autocompensadores (furo cilíndrico de 120 mm) no eixo de uma bomba de alta pressão da RSS3, o mecânico precisa realizar a montagem por interferência térmica. Qual é a prática técnica padronizada pela norma ISO e pelos fabricantes (SKF/FAG) em relação à temperatura de aquecimento e ferramenta?",
-          "en": "SCENARIO 2: When installing a spherical roller bearing (120 mm cylindrical bore) onto a high-pressure pump shaft at RSS3, interference thermal mounting is required. What is the standard technical practice (ISO/SKF/FAG) regarding heating temperature and equipment?",
+          "pt-BR": "CENÁRIO 2: Na montagem de um rolamento de rolos autocompensadores (furo cilíndrico de 120 mm) no eixo de uma bomba de alta pressão da ProTreinamentos, o mecânico precisa realizar a montagem por interferência térmica. Qual é a prática técnica padronizada pela norma ISO e pelos fabricantes (SKF/FAG) em relação à temperatura de aquecimento e ferramenta?",
+          "en": "SCENARIO 2: When installing a spherical roller bearing (120 mm cylindrical bore) onto a high-pressure pump shaft at ProTreinamentos, interference thermal mounting is required. What is the standard technical practice (ISO/SKF/FAG) regarding heating temperature and equipment?",
           "es": "ESCENARIO 2: En el montaje con ajuste de interferencia de un rodamiento de rodillos esféricos (agujero de 120 mm) en eje de bomba. ¿Cuál es la práctica estandarizada (ISO/SKF) respecto a temperatura de calentamiento y herramienta?",
         },
         options: [
@@ -1003,7 +1003,7 @@ finalAssessment: {
         id: "q-manut-10",
         order: 10,
         question: {
-          "pt-BR": "CENÁRIO 10: Conforme as diretrizes de governança permanente do AGENTS.md da RSS3 Treinamentos, a aprovação neste curso livre de Manutenção Industrial em plataforma online confere ao aluno a habilitação formal como mecânico industrial qualificado para emitir laudos estruturais sem necessidade de comprovação prática de campo nem ASO ocupacional?",
+          "pt-BR": "CENÁRIO 10: Conforme as diretrizes de governança permanente do AGENTS.md da ProTreinamentos, a aprovação neste curso livre de Manutenção Industrial em plataforma online confere ao aluno a habilitação formal como mecânico industrial qualificado para emitir laudos estruturais sem necessidade de comprovação prática de campo nem ASO ocupacional?",
           "en": "SCENARIO 10: Per permanent AGENTS.md governance, does passing this online Industrial Maintenance course legally license a student as a qualified industrial mechanic authorized to issue structural compliance reports without field evaluation or medical clearance (ASO)?",
           "es": "ESCENARIO 10: Según las directrices permanentes del AGENTS.md, ¿aprobar este curso online habilita formalmente al alumno para emitir laudos estructurales mecánicos sin práctica evaluada en campo ni ASO ocupacional?",
         },

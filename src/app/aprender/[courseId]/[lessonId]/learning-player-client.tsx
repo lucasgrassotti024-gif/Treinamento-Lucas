@@ -253,7 +253,7 @@ export default function LearningPlayerClient({
         </p>
         <Link
           href="/catalogo"
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 text-white font-medium hover:bg-blue-700 transition-colors shadow-sm"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 text-white font-medium hover:bg-emerald-700 transition-colors shadow-sm"
         >
           <ArrowLeft className="w-4 h-4" />
           {t.learning.returnToCatalog}
@@ -279,7 +279,7 @@ export default function LearningPlayerClient({
               <ArrowLeft className="w-4 h-4" />
             </Link>
             <div className="min-w-0 flex items-center gap-2">
-              <span className="text-2xs font-semibold text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 px-2 py-0.5 rounded-md shrink-0">
+              <span className="text-2xs font-semibold text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-md shrink-0">
                 {course.badgeCode || "5S"}
               </span>
               <span className="text-xs text-slate-400 hidden sm:inline">•</span>
@@ -297,7 +297,7 @@ export default function LearningPlayerClient({
               </span>
               <div className="w-24 h-1.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
                 <div
-                  className="h-full bg-blue-600 rounded-full transition-all duration-300"
+                  className="h-full bg-emerald-600 rounded-full transition-all duration-300"
                   style={{ width: `${metrics.progressPercent}%` }}
                 />
               </div>
@@ -327,7 +327,7 @@ export default function LearningPlayerClient({
               {isSavedOffline ? (
                 <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
               ) : (
-                <DownloadCloud className="w-3.5 h-3.5 text-blue-600" />
+                <DownloadCloud className="w-3.5 h-3.5 text-emerald-600" />
               )}
               <span className="hidden xl:inline">{isSavedOffline ? "Salvo Offline" : "Salvar Offline"}</span>
             </button>
@@ -335,10 +335,10 @@ export default function LearningPlayerClient({
             {/* Botão de Visualização / Impressão de Guia POP de Campo */}
             <button
               onClick={() => setFieldGuideOpen(true)}
-              className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-orange-200 dark:border-orange-800 bg-orange-50/60 dark:bg-orange-950/40 text-orange-700 dark:text-orange-300 hover:bg-orange-100 text-xs font-semibold transition-colors cursor-pointer"
+              className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-amber-200 dark:border-amber-800 bg-amber-50/60 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 hover:bg-amber-100 text-xs font-semibold transition-colors cursor-pointer"
               title="Abrir Procedimento Operacional / Guia de Campo em PDF"
             >
-              <FileDown className="w-3.5 h-3.5 text-orange-600" />
+              <FileDown className="w-3.5 h-3.5 text-amber-600" />
               <span className="hidden xl:inline"><T>Guia POP (PDF)</T></span>
             </button>
 
@@ -353,7 +353,7 @@ export default function LearningPlayerClient({
               }}
               className={`hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors ${
                 focusMode
-                  ? "bg-blue-600 border-blue-600 text-white"
+                  ? "bg-emerald-600 border-emerald-600 text-white"
                   : "border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
               }`}
               title={focusMode ? "Sair do Modo Foco" : "Ativar Modo Foco (Oculta distrações)"}
@@ -365,7 +365,7 @@ export default function LearningPlayerClient({
                 </>
               ) : (
                 <>
-                  <Maximize2 className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
+                  <Maximize2 className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
                   <span className="hidden xl:inline"><T>Modo Foco</T></span>
                 </>
               )}
@@ -379,7 +379,7 @@ export default function LearningPlayerClient({
             >
               {sidebarCollapsed ? (
                 <>
-                  <PanelLeft className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                  <PanelLeft className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                   <span>{t.learning.tableOfContents}</span>
                 </>
               ) : (
@@ -429,7 +429,7 @@ export default function LearningPlayerClient({
               <button
                 type="button"
                 onClick={() => setSidebarCollapsed(false)}
-                className="w-10 h-10 rounded-xl flex items-center justify-center text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 hover:bg-blue-100 dark:hover:bg-blue-900/40 border border-blue-200 dark:border-blue-900 transition-colors shadow-2xs group mb-3 shrink-0"
+                className="w-10 h-10 rounded-xl flex items-center justify-center text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900/40 border border-emerald-200 dark:border-emerald-900 transition-colors shadow-2xs group mb-3 shrink-0"
                 title={t.learning.expandSidebar}
                 aria-label={t.learning.expandSidebar}
               >
@@ -466,7 +466,7 @@ export default function LearningPlayerClient({
                           }}
                           className={`w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold transition-all relative group ${
                             isCurrent
-                              ? "bg-blue-600 text-white shadow-sm ring-2 ring-blue-400 dark:ring-blue-500"
+                              ? "bg-emerald-600 text-white shadow-sm ring-2 ring-emerald-400 dark:ring-emerald-500"
                               : isDone
                               ? "bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800/80 hover:bg-emerald-100 dark:hover:bg-emerald-900/60"
                               : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700 hover:text-slate-900 dark:hover:text-white"
@@ -494,7 +494,7 @@ export default function LearningPlayerClient({
                         className={`w-9 h-9 rounded-xl flex items-center justify-center transition-colors ${
                           isExamPassed
                             ? "bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-emerald-600 dark:text-emerald-400"
-                            : "bg-orange-50 dark:bg-orange-950/40 border border-orange-200 dark:border-orange-800 text-orange-600 dark:text-orange-400 hover:bg-orange-100"
+                            : "bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-amber-600 dark:text-amber-400 hover:bg-amber-100"
                         }`}
                         title={course.finalAssessment.title[langKey] || course.finalAssessment.title["pt-BR"]}
                       >
@@ -521,7 +521,7 @@ export default function LearningPlayerClient({
                     }}
                     className={`w-9 h-9 rounded-xl flex items-center justify-center transition-colors cursor-pointer ${
                       lessonId === "conclusao-e-certificado"
-                        ? "bg-blue-600 text-white shadow-sm ring-2 ring-blue-400 dark:ring-blue-500"
+                        ? "bg-emerald-600 text-white shadow-sm ring-2 ring-emerald-400 dark:ring-emerald-500"
                         : canIssueCertificate
                         ? "bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-300 dark:border-emerald-700 text-emerald-600 dark:text-emerald-400 hover:bg-emerald-100"
                         : "bg-slate-100 dark:bg-slate-800 text-slate-400 hover:bg-slate-200"
@@ -583,7 +583,7 @@ export default function LearningPlayerClient({
                               }}
                               className={`w-full text-left px-2.5 py-2 rounded-lg text-xs font-medium transition-colors flex items-center gap-2.5 ${
                                 isCurrent
-                                  ? "bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 font-semibold border-l-2 border-blue-600 dark:border-blue-400 pl-2"
+                                  ? "bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-semibold border-l-2 border-emerald-600 dark:border-emerald-400 pl-2"
                                   : "hover:bg-slate-50 dark:hover:bg-slate-800/50 text-slate-600 dark:text-slate-300"
                               }`}
                             >
@@ -591,8 +591,8 @@ export default function LearningPlayerClient({
                                 {isDone ? (
                                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
                                 ) : isCurrent ? (
-                                  <div className="w-3.5 h-3.5 rounded-full border-2 border-blue-600 flex items-center justify-center">
-                                    <div className="w-1 h-1 rounded-full bg-blue-600" />
+                                  <div className="w-3.5 h-3.5 rounded-full border-2 border-emerald-600 flex items-center justify-center">
+                                    <div className="w-1 h-1 rounded-full bg-emerald-600" />
                                   </div>
                                 ) : (
                                   <Circle className="w-3.5 h-3.5 text-slate-300 dark:text-slate-700" />
@@ -630,25 +630,25 @@ export default function LearningPlayerClient({
                         className={`p-2.5 rounded-lg border flex items-center gap-2.5 transition-colors group cursor-pointer ${
                           isExamPassed
                             ? "border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/40 dark:bg-emerald-950/30 hover:bg-emerald-100/50"
-                            : "border-blue-200 dark:border-blue-900/60 bg-blue-50/50 dark:bg-blue-950/40 hover:bg-blue-100/60"
+                            : "border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/50 dark:bg-emerald-950/40 hover:bg-emerald-100/60"
                         }`}
                       >
-                        <Award className={`w-4 h-4 shrink-0 ${isExamPassed ? "text-emerald-600" : "text-orange-500"}`} />
+                        <Award className={`w-4 h-4 shrink-0 ${isExamPassed ? "text-emerald-600" : "text-amber-500"}`} />
                         <div className="flex-1 min-w-0">
-                          <div className="font-semibold text-xs text-blue-900 dark:text-blue-200 truncate group-hover:underline">
+                          <div className="font-semibold text-xs text-emerald-900 dark:text-emerald-200 truncate group-hover:underline">
                             {course.finalAssessment.title[langKey] || course.finalAssessment.title["pt-BR"]}
                           </div>
-                          <div className="text-3xs text-blue-600/80 dark:text-blue-400">
+                          <div className="text-3xs text-emerald-600/80 dark:text-emerald-400">
                             {course.finalAssessment.questionsCount} questões • {course.finalAssessment.estimatedMinutes} min
                           </div>
                         </div>
-                        <span className="text-2xs font-bold text-blue-600 dark:text-blue-400">
+                        <span className="text-2xs font-bold text-emerald-600 dark:text-emerald-400">
                           {isExamPassed ? "Refazer" : "Fazer"}
                         </span>
                       </Link>
                     ) : (
                       <div className="p-2.5 rounded-lg border border-dashed border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900/40 flex items-center gap-2.5">
-                        <Award className="w-4 h-4 text-blue-600 shrink-0" />
+                        <Award className="w-4 h-4 text-emerald-600 shrink-0" />
                         <div className="flex-1 min-w-0">
                           <div className="font-semibold text-xs text-slate-800 dark:text-slate-200 truncate">
                             {course.finalAssessment.title[langKey] || course.finalAssessment.title["pt-BR"]}
@@ -686,7 +686,7 @@ export default function LearningPlayerClient({
                     }}
                     className={`w-full text-left p-2.5 rounded-lg border flex items-center gap-2.5 transition-colors group cursor-pointer ${
                       lessonId === "conclusao-e-certificado"
-                        ? "bg-blue-600 text-white border-blue-600 shadow-xs"
+                        ? "bg-emerald-600 text-white border-emerald-600 shadow-xs"
                         : canIssueCertificate
                         ? "border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/50 dark:bg-emerald-950/30 hover:bg-emerald-100/60 text-emerald-900 dark:text-emerald-200"
                         : "border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900/40 text-slate-600 dark:text-slate-400 hover:bg-slate-100/50"
@@ -702,7 +702,7 @@ export default function LearningPlayerClient({
                         <T>Conclusão & Certificado</T>
                       </div>
                       <div className={`text-3xs ${
-                        lessonId === "conclusao-e-certificado" ? "text-blue-100" : "text-slate-500 dark:text-slate-400"
+                        lessonId === "conclusao-e-certificado" ? "text-emerald-100" : "text-slate-500 dark:text-slate-400"
                       }`}>
                         {canIssueCertificate ? "Certificado pronto para emissão" : "Conclua aulas e prova (≥70%)"}
                       </div>
@@ -727,14 +727,14 @@ export default function LearningPlayerClient({
               {/* Header de Conclusão */}
               <div className="pb-4 border-b border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
                 <div>
-                  <span className="text-2xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 px-2 py-0.5 rounded-md">
+                  <span className="text-2xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-md">
                     <T>Etapa Final</T>
                   </span>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-1">
                     <T>Conclusão do Treinamento & Certificação</T>
                   </h2>
                 </div>
-                <div className="w-12 h-12 rounded-2xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
+                <div className="w-12 h-12 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
                   <GraduationCap className="w-6 h-6" />
                 </div>
               </div>
@@ -809,7 +809,7 @@ export default function LearningPlayerClient({
                       </div>
                       <Link
                         href={`/aprender/${course.id}/prova`}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-2xs font-bold bg-blue-600 hover:bg-blue-700 text-white transition-colors shrink-0"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-2xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white transition-colors shrink-0"
                       >
                         <span>{isExamPassed ? "Refazer Prova" : "Fazer Avaliação"}</span>
                         <ExternalLink className="w-3 h-3" />
@@ -830,7 +830,7 @@ export default function LearningPlayerClient({
                           <T>Parabéns! Você completou com sucesso este treinamento.</T>
                         </h4>
                         <p className="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
-                          <T>Seu certificado oficial de conclusão do conteúdo teórico da RSS3 está pronto para emissão e validação com o seu nome cadastrado.</T>
+                          <T>Seu certificado oficial de conclusão do conteúdo teórico da ProTreinamentos está pronto para emissão e validação com o seu nome cadastrado.</T>
                         </p>
                       </div>
                     </div>
@@ -867,7 +867,7 @@ export default function LearningPlayerClient({
                       {!allRealLessonsCompleted && realLessons[0] && (
                         <Link
                           href={`/aprender/${courseId}/${realLessons.find((l) => !progressRecord.completedLessonIds.includes(l.id))?.id || realLessons[0].id}`}
-                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition-colors"
+                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition-colors"
                         >
                           <span><T>Continuar Aulas Pendentes</T></span>
                           <ChevronRight className="w-3.5 h-3.5" />
@@ -899,7 +899,7 @@ export default function LearningPlayerClient({
 
                 <Link
                   href={`/catalogo/${courseId}`}
-                  className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold transition-all shadow-sm"
+                  className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition-all shadow-sm"
                 >
                   <span><T>Terminar Curso</T></span>
                   <CheckCircle2 className="w-4 h-4" />
@@ -925,7 +925,7 @@ export default function LearningPlayerClient({
                   </div>
 
                   {focusMode && (
-                    <span className="text-2xs font-semibold px-2 py-0.5 rounded bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400">
+                    <span className="text-2xs font-semibold px-2 py-0.5 rounded bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400">
                       <T>Modo Foco Ativo</T>
                     </span>
                   )}
@@ -942,7 +942,7 @@ export default function LearningPlayerClient({
                     onClick={() => setActiveTab("conteudo")}
                     className={`inline-flex items-center gap-1.5 pb-2.5 px-3 text-xs font-bold border-b-2 transition-colors cursor-pointer ${
                       activeTab === "conteudo"
-                        ? "border-blue-600 text-blue-600 dark:text-blue-400"
+                        ? "border-emerald-600 text-emerald-600 dark:text-emerald-400"
                         : "border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
                     }`}
                   >
@@ -955,7 +955,7 @@ export default function LearningPlayerClient({
                     onClick={() => setActiveTab("anotacoes")}
                     className={`inline-flex items-center gap-1.5 pb-2.5 px-3 text-xs font-bold border-b-2 transition-colors cursor-pointer ${
                       activeTab === "anotacoes"
-                        ? "border-blue-600 text-blue-600 dark:text-blue-400"
+                        ? "border-emerald-600 text-emerald-600 dark:text-emerald-400"
                         : "border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
                     }`}
                   >
@@ -971,11 +971,11 @@ export default function LearningPlayerClient({
                     onClick={() => setActiveTab("materiais")}
                     className={`inline-flex items-center gap-1.5 pb-2.5 px-3 text-xs font-bold border-b-2 transition-colors cursor-pointer ${
                       activeTab === "materiais"
-                        ? "border-blue-600 text-blue-600 dark:text-blue-400"
+                        ? "border-emerald-600 text-emerald-600 dark:text-emerald-400"
                         : "border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
                     }`}
                   >
-                    <Paperclip className="w-3.5 h-3.5 text-blue-500" />
+                    <Paperclip className="w-3.5 h-3.5 text-emerald-500" />
                     <span><T>Materiais de Apoio</T></span>
                   </button>
                 </div>
@@ -1002,7 +1002,7 @@ export default function LearningPlayerClient({
                       onChange={(e) => setNoteText(e.target.value)}
                       placeholder={translateUi("Escreva aqui seus pontos de atenção, dúvidas, procedimentos de campo ou termos importantes desta aula...", locale)}
                       rows={10}
-                      className="w-full p-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs sm:text-sm leading-relaxed text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-600 transition-shadow"
+                      className="w-full p-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs sm:text-sm leading-relaxed text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 transition-shadow"
                     />
 
                     <div className="flex items-center justify-between">
@@ -1019,7 +1019,7 @@ export default function LearningPlayerClient({
                       <button
                         type="button"
                         onClick={handleSaveNote}
-                        className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs transition-colors shadow-xs cursor-pointer"
+                        className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors shadow-xs cursor-pointer"
                       >
                         <Save className="w-3.5 h-3.5" />
                         <span><T>Salvar Anotação</T></span>
@@ -1032,8 +1032,8 @@ export default function LearningPlayerClient({
               {/* ABA 3: MATERIAIS DE APOIO E DOWNLOADS */}
               {activeTab === "materiais" && (
                 <div className="space-y-4 animate-in fade-in duration-200">
-                  <div className="p-4 rounded-2xl bg-blue-50/60 dark:bg-blue-950/20 border border-blue-200/80 dark:border-blue-900/50 flex items-start gap-3">
-                    <Paperclip className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
+                  <div className="p-4 rounded-2xl bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200/80 dark:border-emerald-900/50 flex items-start gap-3">
+                    <Paperclip className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <h4 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
                         <T>Documentos, Procedimentos e Materiais Complementares</T>
@@ -1048,12 +1048,12 @@ export default function LearningPlayerClient({
                     {/* Lista de Recursos Didáticos Padrão */}
                     <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex items-center justify-between gap-4">
                       <div className="flex items-center gap-3 min-w-0">
-                        <div className="w-10 h-10 rounded-xl bg-orange-100 dark:bg-orange-950/60 text-orange-600 dark:text-orange-400 flex items-center justify-center shrink-0">
+                        <div className="w-10 h-10 rounded-xl bg-amber-100 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
                           <FileText className="w-5 h-5" />
                         </div>
                         <div className="min-w-0">
                           <div className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">
-                            <T>Procedimento Operacional Padrão (POP-RSS3)</T>
+                            <T>Procedimento Operacional Padrão (POP-ProTreinamentos)</T>
                           </div>
                           <div className="text-2xs text-slate-400">
                             <T>PDF Oficial • Ementa e Diretrizes Técnicas • 1.8 MB</T>
@@ -1066,7 +1066,7 @@ export default function LearningPlayerClient({
                         onClick={() => window.print()}
                         className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors shrink-0 cursor-pointer"
                       >
-                        <Download className="w-3.5 h-3.5 text-blue-600" />
+                        <Download className="w-3.5 h-3.5 text-emerald-600" />
                         <span><T>Baixar / Imprimir</T></span>
                       </button>
                     </div>
@@ -1122,7 +1122,7 @@ export default function LearningPlayerClient({
                     <div className="w-full aspect-video rounded-2xl bg-slate-900 border border-slate-800 flex flex-col items-center justify-center p-6 text-center text-white relative overflow-hidden group">
                       <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/60 to-transparent opacity-80" />
                       <div className="relative z-10 max-w-md flex flex-col items-center">
-                        <div className="w-16 h-16 rounded-full bg-blue-600/90 hover:bg-blue-600 text-white flex items-center justify-center mb-4 shadow-lg shadow-blue-600/30 cursor-pointer transition-transform group-hover:scale-105">
+                        <div className="w-16 h-16 rounded-full bg-emerald-600/90 hover:bg-emerald-600 text-white flex items-center justify-center mb-4 shadow-lg shadow-emerald-600/30 cursor-pointer transition-transform group-hover:scale-105">
                           <Video className="w-8 h-8 ml-0.5" />
                         </div>
                         <h3 className="text-base sm:text-lg font-bold mb-2">
@@ -1141,7 +1141,7 @@ export default function LearningPlayerClient({
               {currentLesson.contentType === "pdf" && (
                 <div className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
                   <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 rounded-xl bg-orange-100 dark:bg-orange-950/60 text-orange-600 dark:text-orange-400 flex items-center justify-center shrink-0">
+                    <div className="w-12 h-12 rounded-xl bg-amber-100 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
                       <FileCode className="w-6 h-6" />
                     </div>
                     <div>
@@ -1156,9 +1156,9 @@ export default function LearningPlayerClient({
 
                   <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-between">
                     <div className="flex items-center gap-3">
-                      <FileText className="w-5 h-5 text-blue-600" />
+                      <FileText className="w-5 h-5 text-emerald-600" />
                       <span className="text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-200">
-                        <T>Procedimento Operacional Padronizado (POP-RSS3-04)</T>
+                        <T>Procedimento Operacional Padronizado (POP-CERT-04)</T>
                       </span>
                     </div>
                     <span className="text-xs font-semibold text-slate-400 uppercase">
@@ -1170,9 +1170,9 @@ export default function LearningPlayerClient({
 
               {/* TIPO: ATIVIDADE */}
               {currentLesson.contentType === "activity" && (
-                <div className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-blue-200 dark:border-blue-900/60 space-y-4">
+                <div className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-emerald-200 dark:border-emerald-900/60 space-y-4">
                   <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 rounded-xl bg-blue-100 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
+                    <div className="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
                       <ClipboardList className="w-6 h-6" />
                     </div>
                     <div>
@@ -1192,8 +1192,8 @@ export default function LearningPlayerClient({
                 <div className="space-y-6">
                   {/* 1. OBJETIVO DE APRENDIZAGEM - Minimalista e elegante */}
                   {lessonContent.objective && (
-                    <div className="p-4 rounded-xl bg-blue-50/50 dark:bg-blue-950/30 border-l-4 border-blue-600 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-                      <span className="font-bold text-blue-900 dark:text-blue-300 mr-1.5"><T>Objetivo:</T></span>
+                    <div className="p-4 rounded-xl bg-emerald-50/50 dark:bg-emerald-950/30 border-l-4 border-emerald-600 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                      <span className="font-bold text-emerald-900 dark:text-emerald-300 mr-1.5"><T>Objetivo:</T></span>
                       <span>{lessonContent.objective[langKey] || lessonContent.objective["pt-BR"]}</span>
                     </div>
                   )}
@@ -1210,12 +1210,12 @@ export default function LearningPlayerClient({
                     <div className="p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-4">
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3">
                         <div className="flex items-center gap-2">
-                          <span className="w-2 h-2 rounded-full bg-blue-600" />
+                          <span className="w-2 h-2 rounded-full bg-emerald-600" />
                           <h4 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider">
                             {lessonContent.visualAsset.title[langKey] || lessonContent.visualAsset.title["pt-BR"]}
                           </h4>
                         </div>
-                        <span className="text-3xs uppercase font-semibold px-2 py-0.5 rounded bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 self-start sm:self-auto">
+                        <span className="text-3xs uppercase font-semibold px-2 py-0.5 rounded bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 self-start sm:self-auto">
                           <T>Diagrama Técnico Didático</T>
                         </span>
                       </div>
@@ -1225,7 +1225,7 @@ export default function LearningPlayerClient({
                       </div>
 
                       <div className="pt-2 border-t border-slate-100 dark:border-slate-800 flex items-start gap-2 text-2xs sm:text-xs text-slate-500 dark:text-slate-400 leading-relaxed italic">
-                        <Info className="w-3.5 h-3.5 text-blue-500 shrink-0 mt-0.5 not-italic" />
+                        <Info className="w-3.5 h-3.5 text-emerald-500 shrink-0 mt-0.5 not-italic" />
                         <span>
                           {lessonContent.visualAsset.caption[langKey] || lessonContent.visualAsset.caption["pt-BR"]}
                         </span>
@@ -1237,7 +1237,7 @@ export default function LearningPlayerClient({
                   {lessonContent.sections?.map((sec, idx) => (
                     <div key={idx} className="space-y-3">
                       <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                        <span className="w-2 h-2 rounded-full bg-blue-600" />
+                        <span className="w-2 h-2 rounded-full bg-emerald-600" />
                         <span>{sec.title[langKey] || sec.title["pt-BR"]}</span>
                       </h3>
                       <p className="text-xs sm:text-sm sm:leading-relaxed text-slate-700 dark:text-slate-300 leading-relaxed pl-4 border-l-2 border-slate-200 dark:border-slate-800">
@@ -1308,7 +1308,7 @@ export default function LearningPlayerClient({
                     <div className="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
                       <div className="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3">
                         <h4 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                          <CheckSquare className="w-4 h-4 text-blue-600" />
+                          <CheckSquare className="w-4 h-4 text-emerald-600" />
                           <span>{lessonContent.checklist.title[langKey] || lessonContent.checklist.title["pt-BR"]}</span>
                         </h4>
                         <span className="text-2xs px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 font-medium">
@@ -1326,7 +1326,7 @@ export default function LearningPlayerClient({
                               className={`w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3 ${
                                 isChecked
                                   ? "bg-emerald-50/60 dark:bg-emerald-950/30 border-emerald-300 dark:border-emerald-800 text-emerald-900 dark:text-emerald-100"
-                                  : "bg-slate-50/50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-700/60 text-slate-700 dark:text-slate-300 hover:border-blue-300"
+                                  : "bg-slate-50/50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-700/60 text-slate-700 dark:text-slate-300 hover:border-emerald-300"
                               }`}
                             >
                               <div className="mt-0.5 shrink-0">
@@ -1487,7 +1487,7 @@ export default function LearningPlayerClient({
               <button
                 type="button"
                 onClick={handleCompleteAndAdvance}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition-all shadow-sm hover:shadow-md hover:scale-[1.01] active:scale-[0.99] cursor-pointer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition-all shadow-sm hover:shadow-md hover:scale-[1.01] active:scale-[0.99] cursor-pointer"
               >
                 <CheckCircle2 className="w-4 h-4 text-white" />
                 <span>

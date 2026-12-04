@@ -527,7 +527,7 @@ export default function AssistantPage() {
                 }}
                 className={`group flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-xs font-medium cursor-pointer transition-colors ${
                   isActive
-                    ? "bg-slate-200 dark:bg-slate-800 text-white shadow-xs border border-slate-300 dark:border-slate-700"
+                    ? "bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-white shadow-xs border border-slate-300 dark:border-slate-700"
                     : "text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:bg-slate-800/60 hover:text-slate-800 dark:text-slate-200"
                 }`}
               >
@@ -565,7 +565,7 @@ export default function AssistantPage() {
       </aside>
 
       {/* Área Principal de Conversa (Design Limpo e Focado estilo ChatGPT) */}
-      <div className="flex-1 flex flex-col min-w-0 h-full relative bg-[#0d1117]">
+      <div className="flex-1 flex flex-col min-w-0 h-full relative bg-slate-50 dark:bg-[#0d1117]">
         {/* Barra Superior Discreta com Seletor de Idioma e Nova Conversa */}
         <div className="h-11 px-4 border-b border-slate-200 dark:border-slate-800/80 flex items-center justify-between bg-white dark:bg-[#161b22]/90 backdrop-blur-xs">
           <div className="flex items-center gap-2">

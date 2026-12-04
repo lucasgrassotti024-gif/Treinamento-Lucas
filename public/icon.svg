@@ -1,34 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <linearGradient id="rss3_bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1e3a8a" />
-      <stop offset="100%" stop-color="#0f172a" />
+    <linearGradient id="pt_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#065f46" />
+      <stop offset="100%" stop-color="#022c22" />
     </linearGradient>
     <linearGradient id="cap_grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ea580c" />
-      <stop offset="100%" stop-color="#f97316" />
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#fbbf24" />
     </linearGradient>
   </defs>
 
-  <!-- Fundo com cantos arredondados no tom Azul Escuro Institucional -->
-  <rect width="64" height="64" rx="16" fill="url(#rss3_bg)" />
+  <!-- Fundo com cantos arredondados em Verde Institucional -->
+  <rect width="64" height="64" rx="16" fill="url(#pt_bg)" />
 
-  <!-- Borda sutil de destaque -->
-  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="#3b82f6" stroke-width="1.5" stroke-opacity="0.4" />
+  <!-- Borda sutil de destaque em Verde Esmeralda -->
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.45" />
 
-  <!-- Capelo de Formatura / Graduação em Laranja Vibrante RSS3 -->
-  <!-- Topo do Capelo (Losango) -->
-  <polygon points="32,16 52,25 32,34 12,25" fill="url(#cap_grad)" />
+  <!-- Capelo de Formatura / Graduação em Dourado -->
+  <polygon points="32,18 52,27 32,36 12,27" fill="url(#cap_grad)" />
 
   <!-- Base do Capelo -->
-  <path d="M20,29.5 L20,38 C20,43 44,43 44,38 L44,29.5" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" />
+  <path d="M20,31.5 L20,40 C20,45 44,45 44,40 L44,31.5" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" />
 
   <!-- Tassel / Cordão com Pingente -->
-  <path d="M48,27 L50,37 C50,39 47,40 47,40" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
-  <circle cx="47" cy="40" r="1.5" fill="#f97316" />
-
-  <!-- Texto RSS3 na base do ícone -->
-  <text x="32" y="55" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">
-    RSS3
-  </text>
+  <path d="M48,29 L50,39 C50,41 47,42 47,42" fill="none" stroke="#fef3c7" stroke-width="1.5" stroke-linecap="round" />
+  <circle cx="47" cy="42" r="1.8" fill="#fbbf24" />
 </svg>
